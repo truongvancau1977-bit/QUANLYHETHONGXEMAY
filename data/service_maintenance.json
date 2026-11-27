@@ -1,0 +1,60 @@
+{
+  "period": "2026-10",
+  "summary": {
+    "total_repair_orders": 842,
+    "total_service_revenue_vnd": 1120000000,
+    "labor_revenue_vnd": 480000000,
+    "spare_parts_revenue_vnd": 640000000,
+    "csi_score_average": 92.4,
+    "first_time_fix_rate_percent": 94.2,
+    "repeat_repair_rate_percent": 3.8,
+    "warranty_claims_oem_count": 28
+  },
+  "service_centers": [
+    {
+      "center_id": "SVC-HN-01",
+      "location": "Xưởng Dịch vụ Hoàng Cầu (Đống Đa)",
+      "ro_count": 420,
+      "revenue_vnd": 580000000,
+      "csi_score": 93.1,
+      "technicians_count": 8,
+      "avg_turnaround_hours": 2.1
+    },
+    {
+      "center_id": "SVC-HN-02",
+      "location": "Trạm Kỹ thuật Xe Điện Xanh 365 (Cầu Giấy)",
+      "ro_count": 262,
+      "revenue_vnd": 340000000,
+      "csi_score": 94.5,
+      "technicians_count": 5,
+      "avg_turnaround_hours": 1.6
+    },
+    {
+      "center_id": "SVC-HP-01",
+      "location": "Xưởng Dịch vụ Hải Phòng",
+      "ro_count": 160,
+      "revenue_vnd": 200000000,
+      "csi_score": 88.5,
+      "technicians_count": 4,
+      "avg_turnaround_hours": 3.4,
+      "note": "CSI thấp hơn mức bình quân do thời gian chờ linh kiện phụ tùng xe điện vận chuyển từ Hà Nội về Hải Phòng mất 2 ngày"
+    }
+  ],
+  "ev_technical_issues_analyzed": [
+    {
+      "issue": "Lỗi kết nối Bluetooth / eSIM với ứng dụng trên smartphone",
+      "frequency": 14,
+      "solution": "Cập nhật Firmware MCU phiên bản mới nhất, hướng dẫn khách hàng Reset bộ vi xử lý"
+    },
+    {
+      "issue": "Chai hụt dung lượng pin sớm trên dòng xe cũ (sau 2 năm sử dụng)",
+      "frequency": 9,
+      "solution": "Chẩn đoán độ suy hao cell pin bằng máy chuyên dụng, làm thủ tục bảo hành đổi pack pin hãng"
+    },
+    {
+      "issue": "Kẹt phanh đĩa kết hợp (CBS/ABS) do bùn đất sau mưa ngập",
+      "frequency": 18,
+      "solution": "Vệ sinh cùm phanh, tra dầu chịu nhiệt, khuyến cáo khách hàng xịt rửa gầm xe sau khi ngập nước"
+    }
+  ]
+}

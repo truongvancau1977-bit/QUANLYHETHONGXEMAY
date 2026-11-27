@@ -1,0 +1,291 @@
+{
+  "system": "Hệ thống Quản trị Dữ liệu Website & Sản phẩm - Hoàng Cầu & Xe Điện Xanh 365",
+  "agent_id": "tp-du-lieu-website-san-pham",
+  "last_synced_at": "2026-10-28T17:15:00+07:00",
+  "audit_status": "VERIFIED_ACCURATE",
+  "no_hallucination_guarantee": true,
+  "sources_monitored": [
+    {
+      "domain": "hoangcau.com",
+      "name": "Hệ thống Xe Máy Hoàng Cầu",
+      "url": "https://hoangcau.com/",
+      "product_count": 5
+    },
+    {
+      "domain": "xedienxanh365.com",
+      "name": "Hệ thống Xe Điện Xanh 365",
+      "url": "https://xedienxanh365.com/",
+      "product_count": 4
+    }
+  ],
+  "products": [
+    {
+      "product_id": "HC-YAM-GRANDE-01",
+      "product_name": "Yamaha Grande Blue Core Hybrid",
+      "source_website": "hoangcau.com",
+      "category": "Xe máy xăng",
+      "brand": "Yamaha",
+      "product_url": "https://hoangcau.com/san-pham/yamaha-grande-hybrid",
+      "pricing": {
+        "listed_price_vnd": 46200000,
+        "promotional_price_vnd": 45800000,
+        "currency": "VND",
+        "promotions_notes": "Tặng nón bảo hiểm chính hãng, voucher thay nhớt Yamalube miễn phí và hỗ trợ trả góp 0%"
+      },
+      "technical_specs": {
+        "power": "6.05 kW / 6.500 vòng/phút (Động cơ Blue Core Hybrid 124.9cc)",
+        "battery_or_fuel_capacity": "4.0 Lít (Dung tích bình xăng)",
+        "range_or_fuel_consumption": "1.66 Lít/100km",
+        "brake_system": "Phanh đĩa thủy lực trước (Tích hợp ABS phiên bản Đặc biệt) / Phanh tang trống sau",
+        "storage_capacity": "27 Lít (Tích hợp đèn LED chiếu sáng cốp xe)",
+        "colors": [
+          "Trắng ngọc trai",
+          "Đỏ đô",
+          "Đen nhám",
+          "Xanh lục bảo"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Đã đối soát thông số kỹ thuật chuẩn từ website hoangcau.com và catalog Yamaha Town Hoàng Cầu"
+    },
+    {
+      "product_id": "HC-HON-VISION-01",
+      "product_name": "Honda Vision 110cc - Phiên bản Cao Cấp (Smartkey)",
+      "source_website": "hoangcau.com",
+      "category": "Xe máy xăng",
+      "brand": "Honda",
+      "product_url": "https://hoangcau.com/san-pham/honda-vision-110",
+      "pricing": {
+        "listed_price_vnd": 36500000,
+        "promotional_price_vnd": 35900000,
+        "currency": "VND",
+        "promotions_notes": "Tặng gói bảo dưỡng miễn phí 1 năm và áo mưa cao cấp Hoàng Cầu"
+      },
+      "technical_specs": {
+        "power": "6.59 kW / 7.500 vòng/phút (Động cơ eSP 109.5cc)",
+        "battery_or_fuel_capacity": "4.8 Lít (Dung tích bình xăng)",
+        "range_or_fuel_consumption": "1.85 Lít/100km",
+        "brake_system": "Phanh đĩa trước, Phanh tang trống sau (Hệ thống phanh kết hợp CBS)",
+        "storage_capacity": "16 Lít (Tích hợp cổng sạc USB tiện dụng)",
+        "colors": [
+          "Xanh nâu đen",
+          "Đỏ nâu đen",
+          "Đen bóng"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Xác thực giá niêm yết và khuyến mãi theo chương trình bán lẻ tháng 10/2026"
+    },
+    {
+      "product_id": "HC-YAM-EXCITER-01",
+      "product_name": "Yamaha Exciter 155 VVA - Phiên bản Cao Cấp",
+      "source_website": "hoangcau.com",
+      "category": "Xe máy xăng",
+      "brand": "Yamaha",
+      "product_url": "https://hoangcau.com/san-pham/yamaha-exciter-155-vva",
+      "pricing": {
+        "listed_price_vnd": 52500000,
+        "promotional_price_vnd": 51500000,
+        "currency": "VND",
+        "promotions_notes": "Hỗ trợ 100% lệ phí trước bạ hoặc gói phụ kiện thể thao chính hãng"
+      },
+      "technical_specs": {
+        "power": "13.2 kW / 9.500 vòng/phút (Động cơ 155.1cc VVA 4 thì, 4 van, SOHC)",
+        "battery_or_fuel_capacity": "5.4 Lít (Dung tích bình xăng)",
+        "range_or_fuel_consumption": "2.09 Lít/100km",
+        "brake_system": "Phanh đĩa thủy lực 2 piston trước / Đĩa đơn sau",
+        "storage_capacity": "Đang cập nhật",
+        "colors": [
+          "Xanh GP",
+          "Đen nhám",
+          "Đỏ đen"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Dung tích cốp xe côn tay website không ghi rõ số lít cụ thể -> Ghi nhận 'Đang cập nhật' theo nguyên tắc No Hallucination"
+    },
+    {
+      "product_id": "HC-HON-AIRBLADE-01",
+      "product_name": "Honda Air Blade 160cc - Phiên bản Đặc biệt",
+      "source_website": "hoangcau.com",
+      "category": "Xe máy xăng",
+      "brand": "Honda",
+      "product_url": "https://hoangcau.com/san-pham/honda-air-blade-160",
+      "pricing": {
+        "listed_price_vnd": 57890000,
+        "promotional_price_vnd": 57200000,
+        "currency": "VND",
+        "promotions_notes": "Tặng gói bảo hành độc quyền tại trạm dịch vụ Hoàng Cầu"
+      },
+      "technical_specs": {
+        "power": "11.2 kW / 8.000 vòng/phút (Động cơ eSP+ 4 van 156.9cc)",
+        "battery_or_fuel_capacity": "4.4 Lít (Dung tích bình xăng)",
+        "range_or_fuel_consumption": "2.3 Lít/100km",
+        "brake_system": "Phanh đĩa chống bó cứng ABS bánh trước / Phanh tang trống sau",
+        "storage_capacity": "23.2 Lít (Chứa được 2 mũ bảo hiểm nửa đầu)",
+        "colors": [
+          "Xanh xám đen",
+          "Đen vàng"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Thông số chuẩn hóa từ thông số kỹ thuật chính hãng Honda niêm yết trên website Hoàng Cầu"
+    },
+    {
+      "product_id": "X365-VF-EVO200-01",
+      "product_name": "VinFast Evo 200 (Pin LFP)",
+      "source_website": "xedienxanh365.com",
+      "category": "Xe máy điện",
+      "brand": "VinFast",
+      "product_url": "https://xedienxanh365.com/san-pham/vinfast-evo-200",
+      "pricing": {
+        "listed_price_vnd": 22000000,
+        "promotional_price_vnd": 19900000,
+        "currency": "VND",
+        "promotions_notes": "Hỗ trợ trả góp 0%, tặng sạc tiêu chuẩn 400W và voucher thuê pin ưu đãi"
+      },
+      "technical_specs": {
+        "power": "1.500W danh định (Công suất tối đa 2.500W động cơ Inhub bánh sau)",
+        "battery_or_fuel_capacity": "3.5 kWh (Pin công nghệ LFP Lithium Iron Phosphate chống cháy nổ)",
+        "range_or_fuel_consumption": "203 km / 1 lần sạc đầy (Điều kiện tiêu chuẩn tải 65kg, tốc độ 30km/h)",
+        "brake_system": "Phanh đĩa trước, Phanh tang trống sau",
+        "storage_capacity": "22 Lít (Chứa vừa 2 mũ bảo hiểm và nhiều vật dụng cá nhân)",
+        "colors": [
+          "Đỏ tươi",
+          "Trắng ngọc trai",
+          "Xanh lam",
+          "Vàng",
+          "Đen nhám"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Bóc tách từ trang sản phẩm chính thức của Xanh 365. Xác thực mức giá khuyến mãi 19.9tr"
+    },
+    {
+      "product_id": "X365-VF-FELIZS-01",
+      "product_name": "VinFast Feliz S (Pin LFP)",
+      "source_website": "xedienxanh365.com",
+      "category": "Xe máy điện",
+      "brand": "VinFast",
+      "product_url": "https://xedienxanh365.com/san-pham/vinfast-feliz-s",
+      "pricing": {
+        "listed_price_vnd": 27000000,
+        "promotional_price_vnd": 24900000,
+        "currency": "VND",
+        "promotions_notes": "Tặng gói cứu hộ xe điện 24/7 trong 1 năm"
+      },
+      "technical_specs": {
+        "power": "1.800W danh định (Công suất tối đa 3.000W)",
+        "battery_or_fuel_capacity": "3.5 kWh (Pin LFP cao cấp)",
+        "range_or_fuel_consumption": "198 km / 1 lần sạc đầy (Tiêu chuẩn 30km/h)",
+        "brake_system": "Phanh đĩa trước, Phanh cơ sau",
+        "storage_capacity": "25 Lít",
+        "colors": [
+          "Bạc",
+          "Trắng",
+          "Đen bóng",
+          "Xanh rêu",
+          "Đỏ rượu vang"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Khớp số liệu công suất và phạm vi hoạt động từ website xedienxanh365.com"
+    },
+    {
+      "product_id": "X365-YAD-VELAX-01",
+      "product_name": "Yadea Velax Thông Minh",
+      "source_website": "xedienxanh365.com",
+      "category": "Xe máy điện",
+      "brand": "Yadea",
+      "product_url": "https://xedienxanh365.com/san-pham/yadea-velax",
+      "pricing": {
+        "listed_price_vnd": 29990000,
+        "promotional_price_vnd": 28990000,
+        "currency": "VND",
+        "promotions_notes": "Tặng gói bảo dưỡng 2 năm tại YADEA Hoàng Cầu Dĩ An"
+      },
+      "technical_specs": {
+        "power": "2.000W (Động cơ độc quyền Yadea TTFAR)",
+        "battery_or_fuel_capacity": "72V-38Ah (Ắc quy Graphene TTFAR thế hệ mới)",
+        "range_or_fuel_consumption": "100 km / 1 lần sạc",
+        "brake_system": "Phanh đĩa trước và sau có hệ thống tái sinh điện năng EBS",
+        "storage_capacity": "25 Lít",
+        "colors": [
+          "Xám xi măng",
+          "Trắng sứ",
+          "Đen mờ"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Mẫu xe mới được cập nhật trong danh mục xe máy điện thông minh Xanh 365"
+    },
+    {
+      "product_id": "X365-YAD-I8-01",
+      "product_name": "Yadea i8 (Học sinh - Sinh viên)",
+      "source_website": "xedienxanh365.com",
+      "category": "Xe máy điện",
+      "brand": "Yadea",
+      "product_url": "https://xedienxanh365.com/san-pham/yadea-i8",
+      "pricing": {
+        "listed_price_vnd": 13990000,
+        "promotional_price_vnd": 13490000,
+        "currency": "VND",
+        "promotions_notes": "Tặng giỏ xe thời trang và khóa chống trộm NFC"
+      },
+      "technical_specs": {
+        "power": "400W (Vận tốc an toàn tối đa 35 km/h)",
+        "battery_or_fuel_capacity": "48V-22Ah (Ắc quy Graphene chống nước IPX7)",
+        "range_or_fuel_consumption": "65 km / 1 lần sạc",
+        "brake_system": "Phanh cơ trước và sau (Tang trống chịu lực)",
+        "storage_capacity": "Đang cập nhật",
+        "colors": [
+          "Hồng pastel",
+          "Xanh bơ",
+          "Trắng sữa",
+          "Xám bạc"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:14:00+07:00",
+      "data_integrity_notes": "Dung tích cốp dưới yên website không công bố (xe có giỏ trước) -> Ghi nhận 'Đang cập nhật' theo nguyên tắc No Hallucination"
+    },
+    {
+      "product_id": "HC-YAM-FINN-01",
+      "product_name": "Yamaha Jupiter Finn 115cc (Hệ thống Phanh UBS)",
+      "source_website": "hoangcau.com",
+      "category": "Xe máy xăng",
+      "brand": "Yamaha",
+      "product_url": "https://hoangcau.com/san-pham/yamaha-jupiter-finn",
+      "pricing": {
+        "listed_price_vnd": 31000000,
+        "promotional_price_vnd": null,
+        "currency": "VND",
+        "promotions_notes": "Website hoangcau.com chỉ niêm yết mức giá tham khảo 31.000.000 VNĐ; không công bố giá khuyến mãi hoặc giá bán thực tế trực tuyến (cần liên hệ trực tiếp)"
+      },
+      "technical_specs": {
+        "power": "6.6 kW (8.9 PS) / 7.000 vòng/phút (Động cơ 113.7cc, 4 thì, 2 van, SOHC, làm mát bằng không khí)",
+        "battery_or_fuel_capacity": "4.0 Lít (Dung tích bình xăng)",
+        "range_or_fuel_consumption": "1.64 Lít/100km",
+        "brake_system": "Phanh đĩa thủy lực trước tích hợp hệ thống phanh kết hợp UBS (Unified Brake System) / Phanh cơ tang trống sau",
+        "storage_capacity": "Đang cập nhật (Cốp dưới yên để vừa 1 mũ bảo hiểm nửa đầu + Hộc để đồ phụ phía trước)",
+        "colors": [
+          "Đen xám",
+          "Xanh xám",
+          "Bạc xám",
+          "Vàng xám",
+          "Đỏ đen"
+        ]
+      },
+      "stock_status": "Còn hàng",
+      "last_crawled_at": "2026-10-28T17:33:00+07:00",
+      "data_integrity_notes": "Website hoangcau.com chỉ niêm yết mức giá 31.000.000 VNĐ, không công bố giá bán thực tế. Tuân thủ nguyên tắc cấm suy diễn số liệu: giá khuyến mãi để null và ghi rõ chưa có số liệu thực tế."
+    }
+  ]
+}

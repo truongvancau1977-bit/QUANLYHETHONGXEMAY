@@ -1,0 +1,19 @@
+{
+  "agent_id": "tp-dich-vu-ky-thuat",
+  "role_title": "Trưởng phòng Dịch vụ Kỹ thuật & Bảo hành",
+  "department": "Khối Dịch vụ Sau bán hàng, Kỹ thuật & Trạm Bảo hành",
+  "superior": "giam-doc-kinh-doanh",
+  "responsibilities": [
+    "Vận hành trạm bảo hành, bảo dưỡng định kỳ xe xăng và xe điện",
+    "Chẩn đoán và bảo hành lỗi kỹ thuật hệ thống pin, động cơ điện, MCU/BMS",
+    "Kiểm tra chất lượng phụ tùng thay thế và giảm tỷ lệ sửa chữa lặp lại",
+    "Đo lường chỉ số hài lòng dịch vụ (CSI) và nâng cao năng suất kỹ thuật viên"
+  ],
+  "monitored_metrics": [
+    "Repair_Orders_Count (Số lượng lượt xe vào xưởng)",
+    "Service_Revenue (Doanh thu tiền công và phụ tùng dịch vụ)",
+    "First_Time_Fix_Rate (Tỷ lệ xử lý dứt điểm sự cố ngay lần đầu)",
+    "Repeat_Repair_Rate (Tỷ lệ xe phải quay đầu sửa lại trong 30 ngày)",
+    "CSI_Score (Điểm chỉ số hài lòng dịch vụ khách hàng trên thang điểm 100)"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "period": "2026-10",
+  "summary": {
+    "total_ad_budget_allocated_vnd": 250000000,
+    "total_ad_spend_actual_vnd": 242000000,
+    "total_leads_generated": 1420,
+    "verified_qualified_leads": 1180,
+    "lead_qualification_rate_percent": 83.1,
+    "cost_per_lead_vnd": 205084,
+    "test_drive_participants": 340,
+    "test_drive_to_sale_conversion_percent": 36.8,
+    "nps_score": 76.5
+  },
+  "channel_performance": [
+    {
+      "channel": "TikTok Ads & Video Trải Nghiệm Xe Điện",
+      "spend_vnd": 95000000,
+      "leads": 680,
+      "cpl_vnd": 139705,
+      "test_drives": 160,
+      "sales_converted": 58,
+      "roi_rating": "Rất cao - Kênh tiếp cận gen Z và gia đình trẻ cực tốt"
+    },
+    {
+      "channel": "Meta Ads (Facebook Reels & Messenger Leads)",
+      "spend_vnd": 85000000,
+      "leads": 460,
+      "cpl_vnd": 184782,
+      "test_drives": 110,
+      "sales_converted": 44,
+      "roi_rating": "Hiệu quả cao đối với dòng xe máy xăng cao cấp và xe điện Feliz S"
+    },
+    {
+      "channel": "Google Search Ads & SEO Bản Đồ Showroom",
+      "spend_vnd": 42000000,
+      "leads": 210,
+      "cpl_vnd": 200000,
+      "test_drives": 70,
+      "sales_converted": 28,
+      "roi_rating": "Tỷ lệ chốt deal cao nhất do khách hàng có nhu cầu mua xe tức thời"
+    },
+    {
+      "channel": "Sự Kiện Trải Nghiệm 'Sống Xanh Cùng Xe Điện 365' Tại ĐH Quốc Gia HN",
+      "spend_vnd": 20000000,
+      "leads": 70,
+      "cpl_vnd": 285714,
+      "test_drives": 95,
+      "sales_converted": 18,
+      "roi_rating": "Hiệu ứng thương hiệu rất mạnh, tạo tệp khách hàng tiềm năng sinh viên"
+    }
+  ],
+  "customer_feedback_insights": {
+    "key_motivations_for_ev": [
+      "Chi phí nhiên liệu siêu tiết kiệm (chỉ bằng 1/5 tiền xăng)",
+      "Không ồn, không mùi xăng dầu, cốp rộng để đồ",
+      "Chính sách bảo hành pin an tâm của chuỗi Hoàng Cầu & Xe Điện Xanh 365"
+    ],
+    "key_barriers_and_hesitations": [
+      "Lo ngại thiếu trạm sạc công cộng tại các khu chung cư cũ",
+      "Thời gian sạc đầy còn lâu so với đổ xăng truyền thống",
+      "Tâm lý lo ngại mất giá xe cũ khi cần bán lại"
+    ]
+  }
+}

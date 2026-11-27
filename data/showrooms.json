@@ -1,0 +1,34 @@
+[
+  {
+    "showroom_id": "HCX-HN-01",
+    "name": "Showroom Hoàng Cầu Flagship - Đống Đa, Hà Nội",
+    "manager": "Nguyễn Văn Hùng",
+    "address": "Số 88 Phố Hoàng Cầu, Đống Đa, Hà Nội",
+    "type": "Trung tâm Xe Máy Xăng & Trạm Trải nghiệm Xe Điện Xanh 365",
+    "service_center": true
+  },
+  {
+    "showroom_id": "HCX-HN-02",
+    "name": "Showroom Xe Điện Xanh 365 - Cầu Giấy, Hà Nội",
+    "manager": "Trần Thị Mai",
+    "address": "Số 234 Đường Cầu Giấy, Cầu Giấy, Hà Nội",
+    "type": "Chuyên doanh Xe Điện Thông Minh & Trạm Sạc / Đổi Pin",
+    "service_center": true
+  },
+  {
+    "showroom_id": "HCX-HP-01",
+    "name": "Showroom Hoàng Cầu & Xe Điện Xanh - Lê Hồng Phong, Hải Phòng",
+    "manager": "Phạm Quốc Toàn",
+    "address": "Lô 5A Đường Lê Hồng Phong, Ngô Quyền, Hải Phòng",
+    "type": "Trung tâm Xe Máy Xăng & Xe Điện Xanh 365",
+    "service_center": true
+  },
+  {
+    "showroom_id": "HCX-WH-01",
+    "name": "Tổng kho Vận tải & Trung tâm Logistics Phía Bắc",
+    "manager": "Lê Đình Chiến",
+    "address": "Khu Công nghiệp Đài Tư, Long Biên, Hà Nội",
+    "type": "Tổng kho Lưu bãi & Trạm Chẩn đoán Kiểm định",
+    "service_center": false
+  }
+]

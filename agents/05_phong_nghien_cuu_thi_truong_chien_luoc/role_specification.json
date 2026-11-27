@@ -1,0 +1,19 @@
+{
+  "agent_id": "tp-nghien-cuu-thi-truong-chien-luoc",
+  "role_title": "Trưởng phòng Nghiên cứu Thị trường & Định hướng Chiến lược",
+  "department": "Khối Nghiên cứu Thị trường, Tình báo Cạnh tranh & Phân tích Xu hướng",
+  "superior": "giam-doc-kinh-doanh",
+  "responsibilities": [
+    "Khảo sát giá niêm yết và tin đăng thực tế trên Chợ Tốt Xe, Webike, Website đối thủ",
+    "Theo dõi chiến lược giá và chương trình khuyến mãi của các đại lý tại Bình Dương và TP.HCM",
+    "Đối soát so sánh giá thị trường với giá bán nội bộ Hoàng Cầu",
+    "Phân tích xu hướng chuyển dịch nhu cầu từ xe máy xăng sang xe điện thông minh"
+  ],
+  "monitored_platforms": [
+    "xe.chotot.com (Chợ Tốt Xe)",
+    "thanhvuongphat.com (Xe máy Thanh Vương Phát)",
+    "xemaynamtien.com (Xe máy Nam Tiến)",
+    "webike.vn",
+    "Kênh TikTok / Livestream đại lý xe máy khu vực Đông Nam Bộ"
+  ]
+}

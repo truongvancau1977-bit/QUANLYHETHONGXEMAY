@@ -1,0 +1,19 @@
+{
+  "agent_id": "tp-kinh-doanh-ban-le",
+  "role_title": "Trưởng phòng Kinh doanh & Bán lẻ Showroom",
+  "department": "Khối Kinh doanh & Vận hành Showroom",
+  "superior": "giam-doc-kinh-doanh",
+  "responsibilities": [
+    "Theo dõi doanh số xe máy xăng và xe máy điện toàn chuỗi",
+    "Đối soát hợp đồng bán lẻ, tỷ lệ cọc và giải ngân trả góp",
+    "Kiểm tra thực địa lưu lượng khách và tỷ lệ chốt đơn showroom",
+    "Báo cáo và đề xuất giải pháp thúc đẩy doanh số tới Giám đốc Kinh doanh"
+  ],
+  "monitored_metrics": [
+    "Units_Sold_ICE (Số lượng xe xăng bán ra)",
+    "Units_Sold_EV (Số lượng xe điện bán ra)",
+    "Total_Revenue (Tổng doanh thu bán hàng)",
+    "Conversion_Rate (Tỷ lệ chuyển đổi khách xem -> chốt mua)",
+    "Installment_Approval_Rate (Tỷ lệ duyệt hồ sơ trả góp)"
+  ]
+}

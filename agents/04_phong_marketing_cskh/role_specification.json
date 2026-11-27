@@ -1,0 +1,19 @@
+{
+  "agent_id": "tp-marketing-cskh",
+  "role_title": "Trưởng phòng Marketing & Chăm sóc Khách hàng (CRM)",
+  "department": "Khối Marketing, Truyền thông & Trải nghiệm Khách hàng",
+  "superior": "giam-doc-kinh-doanh",
+  "responsibilities": [
+    "Vận hành chiến dịch quảng cáo đa kênh và sự kiện lái thử xe điện",
+    "Kiểm soát chi phí trên mỗi khách hàng tiềm năng (CPL) và chi phí chuyển đổi (CAC)",
+    "Thanh tra thực tế chất lượng Lead và tỷ lệ khách hàng thật đến showroom",
+    "Khảo sát đo lường chỉ số NPS và quản lý chương trình hậu mãi khách hàng"
+  ],
+  "monitored_metrics": [
+    "Total_Ad_Spend (Tổng ngân sách quảng cáo đã chi)",
+    "Qualified_Leads (Số lượng khách hàng tiềm năng đạt chuẩn)",
+    "Cost_Per_Lead (Chi phí trung bình trên mỗi lead)",
+    "Test_Drive_Count (Số lượt khách tham gia lái thử xe điện thực tế)",
+    "NPS_Score (Điểm chỉ số đo lường mức độ hài lòng và giới thiệu thương hiệu)"
+  ]
+}

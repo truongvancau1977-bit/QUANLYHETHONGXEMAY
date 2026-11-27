@@ -1,0 +1,82 @@
+{
+  "audit_date": "2026-10-28",
+  "summary": {
+    "total_physical_count": 418,
+    "wms_system_count": 420,
+    "system_discrepancy": -2,
+    "discrepancy_explanation": "2 xe điện Yadea đang trong quá trình chuyển kho từ Tổng kho sang Showroom Cầu Giấy chưa hoàn tất xác nhận nhập kho",
+    "total_frozen_capital_vnd": 15640000000,
+    "aging_over_45_days_units": 45,
+    "aging_over_45_days_value_vnd": 2180000000,
+    "battery_health_status": {
+      "total_ev_inventory": 242,
+      "soc_good_above_50pct": 218,
+      "soc_warning_below_30pct": 19,
+      "soc_critical_below_15pct": 5,
+      "action_taken": "Đã cách ly 5 xe pin nguy cấp để kích nạp bảo dưỡng khẩn cấp"
+    }
+  },
+  "location_inventory": [
+    {
+      "location_id": "HCX-WH-01",
+      "location_name": "Tổng kho Long Biên",
+      "ice_units": 90,
+      "ev_units": 160,
+      "total_units": 250,
+      "aging_over_45d": 28
+    },
+    {
+      "location_id": "HCX-HN-01",
+      "location_name": "Showroom Hoàng Cầu Flagship",
+      "ice_units": 45,
+      "ev_units": 40,
+      "total_units": 85,
+      "aging_over_45d": 6
+    },
+    {
+      "location_id": "HCX-HN-02",
+      "location_name": "Showroom Cầu Giấy (Xe Điện Xanh 365)",
+      "ice_units": 5,
+      "ev_units": 32,
+      "total_units": 37,
+      "aging_over_45d": 2
+    },
+    {
+      "location_id": "HCX-HP-01",
+      "location_name": "Showroom Hải Phòng",
+      "ice_units": 36,
+      "ev_units": 10,
+      "total_units": 46,
+      "aging_over_45d": 9
+    }
+  ],
+  "critical_aging_models": [
+    {
+      "model": "Yadea G5 (Đời cũ)",
+      "type": "EV",
+      "quantity": 14,
+      "days_in_stock": 72,
+      "unit_cost": 22000000,
+      "total_value": 308000000,
+      "risk": "Lỗi thời công nghệ, pin xuống cấp cần xả hàng giảm giá gấp"
+    },
+    {
+      "model": "Yamaha Janus Tiêu chuẩn (2025)",
+      "type": "ICE",
+      "quantity": 18,
+      "days_in_stock": 58,
+      "unit_cost": 25500000,
+      "total_value": 459000000,
+      "risk": "Sức mua phân khúc xe xăng phổ thông chững lại, cạnh tranh gay gắt từ xe điện học sinh sinh viên"
+    },
+    {
+      "model": "VinFast Theon S (Bản Cao Cấp)",
+      "type": "EV",
+      "quantity": 13,
+      "days_in_stock": 52,
+      "unit_cost": 53000000,
+      "total_value": 689000000,
+      "risk": "Giá cao (>60 triệu), kén khách, đọng vốn lớn tại Tổng kho"
+    }
+  ]
+}

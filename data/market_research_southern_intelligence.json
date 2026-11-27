@@ -1,0 +1,114 @@
+{
+  "system": "Hệ thống Quản trị Dữ liệu Nghiên cứu Thị trường & Định hướng Chiến lược",
+  "agent_id": "tp-nghien-cuu-thi-truong-chien-luoc",
+  "target_market": "Khu vực Miền Nam (Trọng tâm: TP. Hồ Chí Minh)",
+  "period": "2026-W43",
+  "audit_timestamp": "2026-10-28T17:45:00+07:00",
+  "zero_assumption_guarantee": true,
+  "sources_summary": {
+    "specialized_press": {
+      "platform": "xe2banh.com",
+      "status": "ACTIVE_MONITORING",
+      "tracked_models": [
+        {
+          "model": "Honda Vision 110cc Tiêu Chuẩn",
+          "category": "Xe máy xăng",
+          "suggested_retail_price_vnd": 31113818,
+          "market_dealer_price_vnd": 32500000,
+          "hoangcau_price_vnd": 32200000,
+          "price_gap_vnd": -300000,
+          "source_url": "https://xe2banh.com/gia-xe-honda-vision-moi-nhat",
+          "note": "Giá đại lý tư nhân Miền Nam giảm nhẹ 300.000 VND nhằm kích cầu cuối tháng 10"
+        },
+        {
+          "model": "VinFast Feliz S",
+          "category": "Xe máy điện",
+          "suggested_retail_price_vnd": 27000000,
+          "market_dealer_price_vnd": 27000000,
+          "hoangcau_price_vnd": 26800000,
+          "price_gap_vnd": -200000,
+          "source_url": "https://xe2banh.com/bang-gia-xe-may-dien-vinfast",
+          "note": "Hoàng Cầu áp dụng ưu đãi voucher 200.000 VND và tặng nón bảo hiểm"
+        },
+        {
+          "model": "Yadea Orla",
+          "category": "Xe máy điện",
+          "suggested_retail_price_vnd": 20990000,
+          "market_dealer_price_vnd": 20990000,
+          "hoangcau_price_vnd": 20490000,
+          "price_gap_vnd": -500000,
+          "source_url": "https://xe2banh.com/danh-gia-yadea-orla",
+          "note": "Đại lý ngoài giữ nguyên giá niêm yết; Hoàng Cầu có chiết khấu học sinh - sinh viên"
+        }
+      ]
+    },
+    "classifieds_c2c": {
+      "platform": "chotot.com",
+      "region_filter": "TP. Hồ Chí Minh & Bình Dương",
+      "status": "ACTIVE_MONITORING",
+      "tracked_listings": [
+        {
+          "model": "VinFast Klara S / Feliz S (Cũ, Odo < 10.000km)",
+          "market_used_price_range_vnd": "16.500.000 - 18.000.000",
+          "retention_rate_percent": 64.8,
+          "active_listings_count": 86,
+          "liquidity_rating": "CAO",
+          "average_days_to_sell": 6,
+          "source_reference": "chotot.com/tp-ho-chi-minh/mua-ban-xe-may-dien",
+          "insight": "Nhu cầu mua xe máy điện cũ chạy giao hàng công nghệ và sinh viên tại TP.HCM tăng 28% so với quý trước do giá xăng biến động"
+        },
+        {
+          "model": "Honda Vision 2023 - 2024 (Cũ, Odo 8.000km)",
+          "market_used_price_range_vnd": "26.000.000 - 28.500.000",
+          "retention_rate_percent": 84.5,
+          "active_listings_count": 215,
+          "liquidity_rating": "RẤT CAO",
+          "average_days_to_sell": 3,
+          "source_reference": "chotot.com/tp-ho-chi-minh/mua-ban-xe-may-honda-vision",
+          "insight": "Thanh khoản xe xăng phổ thông vẫn đứng đầu, tuy nhiên khoảng cách giữ giá so với xe điện thế hệ mới đang thu hẹp dần"
+        }
+      ]
+    },
+    "ecommerce_accessories": {
+      "platforms": ["Shopee", "Lazada", "Tiki"],
+      "status": "ACTIVE_MONITORING",
+      "trending_categories": [
+        {
+          "category_name": "Bộ sạc nhanh xe máy điện di động (60V - 72V / 10A - 15A)",
+          "monthly_sold_units": 4200,
+          "price_range_vnd": "650.000 - 1.250.000",
+          "top_platforms": "Shopee (72%), Lazada (24%)",
+          "customer_behavior": "Người dùng xe điện tại TP.HCM có xu hướng tự mua thêm 1 sạc nhanh dự phòng để cốp đi làm/đi học thay vì chỉ dùng sạc tiêu chuẩn 3A-5A theo xe"
+        },
+        {
+          "category_name": "Giá đỡ điện thoại chống rung kèm cổng sạc nhanh USB gắn chân gương",
+          "monthly_sold_units": 11500,
+          "price_range_vnd": "120.000 - 290.000",
+          "top_platforms": "Shopee Mall",
+          "customer_behavior": "Phụ kiện thiết yếu cho tệp khách hàng trẻ tuổi và tài xế công nghệ tại khu vực đô thị Miền Nam"
+        }
+      ]
+    },
+    "social_trends": {
+      "platform": "TikTok",
+      "region_focus": "Gen Z & Khách hàng trẻ Miền Nam",
+      "status": "ACTIVE_MONITORING",
+      "trending_topics": [
+        {
+          "hashtag": "#xedienhocsinh",
+          "total_video_views": "48.2M",
+          "weekly_growth_percent": 18.5,
+          "core_preference": "Học sinh THPT và sinh viên TP.HCM cực kỳ chuộng tone màu pastel (xanh bơ, hồng phấn nhạt, be retro) và kiểu dáng cổ điển phong cách Ý",
+          "actionable_alert": "Showroom Miền Nam hiện còn thiếu các phiên bản màu Pastel của dòng Yadea và VinFast; khách hàng trẻ đến hỏi màu này nhưng phải đợi hàng"
+        },
+        {
+          "hashtag": "#reviewxedien",
+          "total_video_views": "92.6M",
+          "weekly_growth_percent": 12.0,
+          "core_concern": "Các clip test khả năng chống nước khi đi qua điểm ngập triều cường tại TP.HCM (đường Nguyễn Hữu Cảnh, Huỳnh Tấn Phát, Thảo Điền) đạt tương tác rất cao",
+          "actionable_alert": "Marketing và Showroom cần làm video/thử nghiệm thực tế chứng minh tiêu chuẩn chống nước IP67 của xe điện để đập tan nỗi sợ ngập nước của người dân Nam Bộ"
+        }
+      ]
+    }
+  }
+}

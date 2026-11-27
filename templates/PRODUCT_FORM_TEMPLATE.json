@@ -1,0 +1,121 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HoangCauGroup_ProductSpecificationForm",
+  "description": "Cấu trúc Form JSON chuẩn hóa sản phẩm và thông số kỹ thuật áp dụng cho toàn chuỗi Hoàng Cầu & Xe Điện Xanh 365",
+  "type": "object",
+  "required": [
+    "product_id",
+    "product_name",
+    "source_website",
+    "category",
+    "brand",
+    "pricing",
+    "technical_specs",
+    "stock_status",
+    "product_url",
+    "last_crawled_at"
+  ],
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Mã định danh sản phẩm duy nhất trong hệ thống (ví dụ: HC-YAM-GRANDE-01, X365-VF-EVO200-01)"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Tên thương mại đầy đủ và chính xác của xe trên website"
+    },
+    "source_website": {
+      "type": "string",
+      "enum": ["hoangcau.com", "xedienxanh365.com"],
+      "description": "Tên miền website nguồn trích xuất dữ liệu"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["Xe máy xăng", "Xe máy điện", "Xe 50cc", "Khác"],
+      "description": "Phân loại phương tiện"
+    },
+    "brand": {
+      "type": "string",
+      "description": "Hãng sản xuất (Honda, Yamaha, VinFast, Yadea, Kymco, SYM...)"
+    },
+    "product_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Đường dẫn liên kết chi tiết tới sản phẩm trên website"
+    },
+    "pricing": {
+      "type": "object",
+      "required": ["listed_price_vnd", "promotional_price_vnd", "currency"],
+      "properties": {
+        "listed_price_vnd": {
+          "type": ["integer", "string"],
+          "description": "Giá niêm yết chính hãng (VND). Nếu chưa có ghi rõ 'Đang cập nhật'"
+        },
+        "promotional_price_vnd": {
+          "type": ["integer", "string"],
+          "description": "Giá bán thực tế / giá khuyến mãi (VND). Nếu không có khuyến mãi ghi bằng niêm yết hoặc 'Đang cập nhật'"
+        },
+        "currency": {
+          "type": "string",
+          "default": "VND"
+        },
+        "promotions_notes": {
+          "type": "string",
+          "description": "Quà tặng hoặc voucher kèm theo nếu website có ghi rõ"
+        }
+      }
+    },
+    "technical_specs": {
+      "type": "object",
+      "required": [
+        "power",
+        "battery_or_fuel_capacity",
+        "range_or_fuel_consumption",
+        "brake_system",
+        "storage_capacity",
+        "colors"
+      ],
+      "properties": {
+        "power": {
+          "type": "string",
+          "description": "Công suất động cơ (kW / Mã lực / Dung tích xi lanh cc). Ghi 'Đang cập nhật' nếu không có"
+        },
+        "battery_or_fuel_capacity": {
+          "type": "string",
+          "description": "Dung lượng pin (kWh / Ah) hoặc Dung tích bình xăng (Lít). Ghi 'Đang cập nhật' nếu không có"
+        },
+        "range_or_fuel_consumption": {
+          "type": "string",
+          "description": "Quãng đường 1 lần sạc (km) hoặc Mức tiêu hao nhiên liệu (Lít/100km). Ghi 'Đang cập nhật' nếu không có"
+        },
+        "brake_system": {
+          "type": "string",
+          "description": "Hệ thống phanh trước/sau (Phanh đĩa, Phanh cơ, ABS, CBS). Ghi 'Đang cập nhật' nếu không có"
+        },
+        "storage_capacity": {
+          "type": "string",
+          "description": "Dung tích cốp xe (Lít) hoặc khả năng chứa mũ bảo hiểm. Ghi 'Đang cập nhật' nếu không có"
+        },
+        "colors": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Danh sách các phiên bản màu sắc có sẵn trên website"
+        }
+      }
+    },
+    "stock_status": {
+      "type": "string",
+      "enum": ["Còn hàng", "Hết hàng", "Đặt trước", "Liên hệ", "Đang cập nhật"],
+      "description": "Trạng thái tình trạng sẵn có của hàng hóa"
+    },
+    "last_crawled_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Thời gian quét và trích xuất dữ liệu (ISO 8601)"
+    },
+    "data_integrity_notes": {
+      "type": "string",
+      "description": "Ghi chú kiểm tra tính toàn vẹn (Xác nhận No Hallucination)"
+    }
+  }
+}

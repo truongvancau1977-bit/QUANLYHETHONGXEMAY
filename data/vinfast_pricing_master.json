@@ -1,0 +1,1334 @@
+{
+  "system": "Hệ thống Quản trị & Điều hành - Hoàng Cầu & Xe Điện Xanh 365",
+  "department": "Phòng Quản trị Dữ liệu & Bán lẻ Showroom",
+  "source_file": "Bảng giá nhập & phân bổ VinFast 2025-2027",
+  "created_at": "2026-11-09T19:50:00+07:00",
+  "summary_metrics": {
+    "total_models": 27,
+    "total_skus": 117,
+    "discount_tiers": [
+      "7% (0.07)",
+      "9% (0.09)",
+      "Chưa niêm yết / Dòng mới"
+    ],
+    "total_order_qty_xanh365": 102,
+    "total_order_amount_vnd": 2227290997,
+    "order_ratio_status": "KHÔNG ĐẠT TỈ LỆ"
+  },
+  "models": [
+    {
+      "model_name": "FELIZ 2027",
+      "listed_price_vnd": null,
+      "discount_rate": null,
+      "discount_percent": null,
+      "dealer_import_price_vnd": 23180000,
+      "nominal_gross_profit_per_unit_vnd": null,
+      "markup_on_cost_percent": null,
+      "pricing_notes": "Giá niêm yết và tỷ lệ CK không công bố trong bảng; đơn giá nhập thực tế theo thành tiền phân bổ Xanh 365 là 23.180.000 đ/xe.",
+      "total_allocated_qty": 12,
+      "total_allocated_amount_vnd": 278160000,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNE6LHHHTBAU2",
+          "classification": "Dòng xe mới",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 3,
+          "allocated_amount_vnd": 69540000
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE6LHHHTWHR2",
+          "classification": "Dòng xe mới",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 3,
+          "allocated_amount_vnd": 69540000
+        },
+        {
+          "color_name": "Xám Xi Măng",
+          "sku": "ESNE6LHHHTGRC2",
+          "classification": "Dòng xe mới",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 3,
+          "allocated_amount_vnd": 69540000
+        },
+        {
+          "color_name": "Xanh Cẩm Thạch",
+          "sku": "ESNE6LHHHTGNW2",
+          "classification": "Dòng xe mới",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 3,
+          "allocated_amount_vnd": 69540000
+        }
+      ]
+    },
+    {
+      "model_name": "FELIZ 2025",
+      "listed_price_vnd": 26000000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 23180000,
+      "nominal_gross_profit_per_unit_vnd": 2820000,
+      "markup_on_cost_percent": 12.17,
+      "pricing_notes": "Bảng ghi chiết khấu 0.07 nhưng Giá CK đại lý ghi nhận thực tế là 23.180.000 đ (thay vì 24.180.000 đ nếu tính 7% chuẩn), biên chênh lệch thực tế là 2.820.000 đ (10.85%).",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen bóng",
+          "sku": "ESNE6LHHBAU",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNE6LHHGNV",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "10",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh rêu",
+          "sku": "ESNE6LHHGNQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE6LHHWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "28",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Vàng cát",
+          "sku": "ESNE6LHHYES",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Evo Premia Limited",
+      "listed_price_vnd": 29900000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 27807000,
+      "nominal_gross_profit_per_unit_vnd": 2093000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 20,
+      "total_allocated_amount_vnd": 556140000,
+      "colors": [
+        {
+          "color_name": "Trắng Sữa",
+          "sku": "ESMF1LHHHPWHVVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "27",
+          "allocated_qty": 10,
+          "allocated_amount_vnd": 278070000
+        },
+        {
+          "color_name": "Xanh Cẩm Thạch",
+          "sku": "ESMF1LHHHPGNWVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "58",
+          "allocated_qty": 10,
+          "allocated_amount_vnd": 278070000
+        }
+      ]
+    },
+    {
+      "model_name": "Evo Premia",
+      "listed_price_vnd": 27900000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 25947000,
+      "nominal_gross_profit_per_unit_vnd": 1953000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 19,
+      "total_allocated_amount_vnd": 492993000,
+      "colors": [
+        {
+          "color_name": "Đen Bóng Mới",
+          "sku": "ESMF1LHHHPBAUVN",
+          "classification": "Chuyển HT sx",
+          "inventory_truong_lam_dong": "73",
+          "allocated_qty": 15,
+          "allocated_amount_vnd": 389205000
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESMF1LHHHPGNVVN",
+          "classification": "Chuyển HT sx",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 3,
+          "allocated_amount_vnd": 77841000
+        },
+        {
+          "color_name": "Nâu Titanium",
+          "sku": "ESMF1LHHHPBRSVN",
+          "classification": "Chuyển HT sx",
+          "inventory_truong_lam_dong": "71",
+          "allocated_qty": 1,
+          "allocated_amount_vnd": 25947000
+        }
+      ]
+    },
+    {
+      "model_name": "Evo Grand",
+      "listed_price_vnd": 22500000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 20925000,
+      "nominal_gross_profit_per_unit_vnd": 1575000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNE2LHHBAR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNE2LHHGNV",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNE2LHHREQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE2LHHWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Vàng cát",
+          "sku": "ESNE2LHHYES",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Evo Grand II",
+      "listed_price_vnd": 25900000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 24087000,
+      "nominal_gross_profit_per_unit_vnd": 1813000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 6,
+      "total_allocated_amount_vnd": 144522000,
+      "colors": [
+        {
+          "color_name": "Đỏ Tươi",
+          "sku": "ESMF1LHHHPREQVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "12",
+          "allocated_qty": 2,
+          "allocated_amount_vnd": 48174000
+        },
+        {
+          "color_name": "Xanh Rêu",
+          "sku": "ESMF1LHHHPGNQVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "7",
+          "allocated_qty": 2,
+          "allocated_amount_vnd": 48174000
+        },
+        {
+          "color_name": "Trắng Ngọc Trai",
+          "sku": "ESMF1LHHHPWHRVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "32",
+          "allocated_qty": 2,
+          "allocated_amount_vnd": 48174000
+        }
+      ]
+    },
+    {
+      "model_name": "Evo Grand +1",
+      "listed_price_vnd": 22500000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 20925000,
+      "nominal_gross_profit_per_unit_vnd": 1575000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNE2LHHBAR2",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNE2LHHGNV1",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "5",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNE2LHHREQ1",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE2LHHWHR1",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "42",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Vàng cát",
+          "sku": "ESNE2LHHYES1",
+          "classification": "Màu dừng sx",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Evo Grand Lite",
+      "listed_price_vnd": 16500000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 15344999,
+      "nominal_gross_profit_per_unit_vnd": 1155001,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNE2LHLBAR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "237",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Tím",
+          "sku": "ESNE2LHLPUL",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "110",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE2LHLWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "165",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Vàng cát",
+          "sku": "ESNE2LHLYER",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Evo Grand Lite +1",
+      "listed_price_vnd": 16500000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 15344999,
+      "nominal_gross_profit_per_unit_vnd": 1155001,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 25,
+      "total_allocated_amount_vnd": 383624997,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNE2LHLBAR2",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 15,
+          "allocated_amount_vnd": 230174999
+        },
+        {
+          "color_name": "Tím",
+          "sku": "ESNE2LHLPUL1",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "32",
+          "allocated_qty": 5,
+          "allocated_amount_vnd": 76724999
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE2LHLWHR1",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 5,
+          "allocated_amount_vnd": 76724999
+        },
+        {
+          "color_name": "Vàng cát",
+          "sku": "ESNE2LHLYES1",
+          "classification": "Màu dừng sx",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "ZGO HT",
+      "listed_price_vnd": 13300000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 12369000,
+      "nominal_gross_profit_per_unit_vnd": 931000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNECLHLHTGNV",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đen",
+          "sku": "ESNECLHLHTBAU",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNECLHLHTREQ",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNECLHLHTWHR",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "ZGO",
+      "listed_price_vnd": 13300000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 12369000,
+      "nominal_gross_profit_per_unit_vnd": 931000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNECLHLGNV",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đen",
+          "sku": "ESNECLHLBAU",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNECLHLREQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNECLHLWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "FLASH HT",
+      "listed_price_vnd": 14200000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 13206000,
+      "nominal_gross_profit_per_unit_vnd": 994000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNEDLHLHTBAU",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "42",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNEDLHLHTREQ",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNEDLHLHTGNQ",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "47",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNEDLHLHTWHR",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "35",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "FLASH",
+      "listed_price_vnd": 14200000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 13206000,
+      "nominal_gross_profit_per_unit_vnd": 994000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNEDLHLBAU",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNEDLHLREQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNEDLHLGNQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNEDLHLWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Amio HT",
+      "listed_price_vnd": 11600000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 10788000,
+      "nominal_gross_profit_per_unit_vnd": 812000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen bóng",
+          "sku": "EBNF1LHBHTBAU",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "82",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "EBNF1LHBHTREQ",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "4",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng Ngọc Trai",
+          "sku": "EBNF1LHBHTWHR",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "44",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Ngọc",
+          "sku": "EBNF1LHBHTBUW",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "48",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xám Xi Măng",
+          "sku": "EBNF1LHBHTGRC",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "103",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Amio S2 HT",
+      "listed_price_vnd": 12000000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 11160000,
+      "nominal_gross_profit_per_unit_vnd": 840000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen bóng",
+          "sku": "EBNF1LHLHTBAU2",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "122",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Ngọc",
+          "sku": "EBNF1LHLHTBUW2",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "63",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ Tươi",
+          "sku": "EBNF1LHLHTREQ2",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "4",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng đen",
+          "sku": "EBNF1LHLHTWHRX2",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "30",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng tím",
+          "sku": "EBNF1LHLHTWHRY2",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "14",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Amio S2",
+      "listed_price_vnd": 12000000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 11160000,
+      "nominal_gross_profit_per_unit_vnd": 840000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 2,
+      "total_allocated_amount_vnd": 22320000,
+      "colors": [
+        {
+          "color_name": "Đen bóng",
+          "sku": "EBNF1LHLHPBAU2",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "7",
+          "allocated_qty": 1,
+          "allocated_amount_vnd": 11160000
+        },
+        {
+          "color_name": "Xanh Ngọc",
+          "sku": "EBNF1LHLHPBUW2",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "13",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ Tươi",
+          "sku": "EBNF1LHLHPREQ2",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "2",
+          "allocated_qty": 1,
+          "allocated_amount_vnd": 11160000
+        },
+        {
+          "color_name": "Trắng đen",
+          "sku": "EBNF1LHLHPWHRX2",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "2",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng tím",
+          "sku": "EBNF1LHLHPWHRY2",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Amio",
+      "listed_price_vnd": 11600000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 10788000,
+      "nominal_gross_profit_per_unit_vnd": 812000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen bóng",
+          "sku": "EBNF1LHBHPBAU",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "EBNF1LHBHPREQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "5",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng Ngọc Trai",
+          "sku": "EBNF1LHBHPWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "1",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Ngọc",
+          "sku": "EBNF1LHBHPBUW",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "4",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xám Xi Măng",
+          "sku": "EBNF1LHBHPGRC",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "8",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Hồng",
+          "sku": "EBNF1LHBHPPIQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "79",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Amio S (mẫu mới)",
+      "listed_price_vnd": 11600000,
+      "discount_rate": 0.07,
+      "discount_percent": "7%",
+      "dealer_import_price_vnd": 10788000,
+      "nominal_gross_profit_per_unit_vnd": 812000,
+      "markup_on_cost_percent": 7.53,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen bóng",
+          "sku": "EBNF1LHLHPBAU",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "52",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "EBNF1LHLHPREQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "4",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng Ngọc Trai",
+          "sku": "EBNF1LHLHPWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "17",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Ngọc",
+          "sku": "EBNF1LHLHPBUW",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "43",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xám Xi Măng",
+          "sku": "EBNF1LHLHPGRC",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "5",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "FLASH MAX (Mẫu mới)",
+      "listed_price_vnd": 12500000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 11375000,
+      "nominal_gross_profit_per_unit_vnd": 1125000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNF2LHLHTREQVN",
+          "classification": "Màu không sản xuất",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đen",
+          "sku": "ESNF2LHLHTBAUVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "82",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Chưa đặt tên màu",
+          "sku": "ESNF2LHLHTBUZVN",
+          "classification": "Màu dừng sx",
+          "inventory_truong_lam_dong": "41",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNF2LHLHTWHRVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "362",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "EVO LITE (MAX)",
+      "listed_price_vnd": 14300000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 13013000,
+      "nominal_gross_profit_per_unit_vnd": 1287000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 7,
+      "total_allocated_amount_vnd": 91091000,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNE9LHLHPBAR",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "704",
+          "allocated_qty": 5,
+          "allocated_amount_vnd": 65065000
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNE9LHLREQ",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "202",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNE9LHLGNV",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "484",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE9LHLWHR",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "296",
+          "allocated_qty": 2,
+          "allocated_amount_vnd": 26026000
+        }
+      ]
+    },
+    {
+      "model_name": "EVO (MAX)",
+      "listed_price_vnd": 18800000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 17108000,
+      "nominal_gross_profit_per_unit_vnd": 1692000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNE9LHHREQ1",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "97",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNE9LHHWHR1",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "51",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNE9LHHGNV1",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "311",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đen",
+          "sku": "ESNE9LHHBAU1",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "149",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Feliz II HT",
+      "listed_price_vnd": 23000000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 20930000,
+      "nominal_gross_profit_per_unit_vnd": 2070000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 8,
+      "total_allocated_amount_vnd": 167440000,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNEFLHHHTBAU",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "323",
+          "allocated_qty": 8,
+          "allocated_amount_vnd": 167440000
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNEFLHHHTREQ",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "235",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh Oliu",
+          "sku": "ESNEFLHHHTGNV",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "209",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNEFLHHHTWHR",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "122",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "Feliz II",
+      "listed_price_vnd": 23000000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 20930000,
+      "nominal_gross_profit_per_unit_vnd": 2070000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNEFLHHHPBAU",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xanh olive",
+          "sku": "ESNEFLHHHPGNV",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNEFLHHHPREQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNEFLHHHPWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "KYO",
+      "listed_price_vnd": 30000000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 27300000,
+      "nominal_gross_profit_per_unit_vnd": 2700000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 2,
+      "total_allocated_amount_vnd": 54600000,
+      "colors": [
+        {
+          "color_name": "ĐEN",
+          "sku": "ESNF3LHHHTBAUVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "181",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "XANH",
+          "sku": "ESNF3LHHHTGNVVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "167",
+          "allocated_qty": 2,
+          "allocated_amount_vnd": 54600000
+        },
+        {
+          "color_name": "ĐỎ",
+          "sku": "ESNF3LHHHTREQVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "30",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "TRẮNG",
+          "sku": "ESNF3LHHHTWHRVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "160",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "NÂU",
+          "sku": "ESNF3LHHHTBRQVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "231",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "KINET",
+      "listed_price_vnd": 40000000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 36400000,
+      "nominal_gross_profit_per_unit_vnd": 3600000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 1,
+      "total_allocated_amount_vnd": 36400000,
+      "colors": [
+        {
+          "color_name": "XÁM; ĐEN",
+          "sku": "ESNF4LHHHTGRCVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "47",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "ĐEN",
+          "sku": "ESNF4LHHHTBAUVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "102",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "ĐỎ; ĐEN",
+          "sku": "ESNF4LHHHTREQVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "66",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "TRẮNG; ĐEN",
+          "sku": "ESNF4LHHHTWHRVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "96",
+          "allocated_qty": 1,
+          "allocated_amount_vnd": 36400000
+        },
+        {
+          "color_name": "NÂU ĐEN",
+          "sku": "ESNF4LHHHTBRQVN",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "134",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "VIPER HT",
+      "listed_price_vnd": 35000000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 31850000,
+      "nominal_gross_profit_per_unit_vnd": 3150000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNEALHHHTBAU",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "130",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xám",
+          "sku": "ESNEALHHHTGRC",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "127",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNEALHHHTREQ",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "64",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNEALHHHTWHR",
+          "classification": "Xe đang sản xuất",
+          "inventory_truong_lam_dong": "85",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Vàng",
+          "sku": "ESNEALHHHTYES",
+          "classification": "Màu dừng sx",
+          "inventory_truong_lam_dong": "40",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    },
+    {
+      "model_name": "VIPER",
+      "listed_price_vnd": 35000000,
+      "discount_rate": 0.09,
+      "discount_percent": "9%",
+      "dealer_import_price_vnd": 31850000,
+      "nominal_gross_profit_per_unit_vnd": 3150000,
+      "markup_on_cost_percent": 9.89,
+      "pricing_notes": "",
+      "total_allocated_qty": 0,
+      "total_allocated_amount_vnd": 0,
+      "colors": [
+        {
+          "color_name": "Đen",
+          "sku": "ESNEALHHBAU",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "5",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Xám",
+          "sku": "ESNEALHHGRC",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "1",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Đỏ",
+          "sku": "ESNEALHHREQ",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "-",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Trắng",
+          "sku": "ESNEALHHWHR",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "8",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        },
+        {
+          "color_name": "Vàng",
+          "sku": "ESNEALHHYES",
+          "classification": "Xe dừng SX",
+          "inventory_truong_lam_dong": "3",
+          "allocated_qty": 0,
+          "allocated_amount_vnd": 0
+        }
+      ]
+    }
+  ]
+}

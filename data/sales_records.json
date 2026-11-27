@@ -1,0 +1,64 @@
+{
+  "period": "2026-10",
+  "currency": "VND",
+  "summary": {
+    "total_target_units": 350,
+    "system_recorded_units": 328,
+    "verified_actual_units": 312,
+    "unverified_or_pending_cancellation": 16,
+    "total_verified_revenue": 12850000000,
+    "ice_sales_units": 142,
+    "ev_sales_units": 170,
+    "ev_ratio_percent": 54.49
+  },
+  "showroom_breakdown": [
+    {
+      "showroom_id": "HCX-HN-01",
+      "target_units": 150,
+      "system_units": 145,
+      "verified_units": 138,
+      "ice_units": 68,
+      "ev_units": 70,
+      "revenue": 5790000000,
+      "foot_traffic": 980,
+      "conversion_rate_percent": 14.08,
+      "installment_ratio_percent": 42.5
+    },
+    {
+      "showroom_id": "HCX-HN-02",
+      "target_units": 120,
+      "system_units": 118,
+      "verified_units": 114,
+      "ice_units": 12,
+      "ev_units": 102,
+      "revenue": 4560000000,
+      "foot_traffic": 850,
+      "conversion_rate_percent": 13.41,
+      "installment_ratio_percent": 51.0
+    },
+    {
+      "showroom_id": "HCX-HP-01",
+      "target_units": 80,
+      "system_units": 65,
+      "verified_units": 60,
+      "ice_units": 62,
+      "ev_units": -2,
+      "note": "Kinh doanh Hải Phòng bán thực tế: 42 xe xăng, 18 xe điện",
+      "ice_actual": 42,
+      "ev_actual": 18,
+      "revenue": 2500000000,
+      "foot_traffic": 520,
+      "conversion_rate_percent": 11.54,
+      "installment_ratio_percent": 35.0
+    }
+  ],
+  "top_selling_models": [
+    { "model": "VinFast Feliz S (Pin LFP)", "type": "EV", "units_sold": 68, "price": 27000000 },
+    { "model": "VinFast Evo 200 Lite", "type": "EV", "units_sold": 52, "price": 19400000 },
+    { "model": "Honda Vision 110cc", "type": "ICE", "units_sold": 48, "price": 36500000 },
+    { "model": "Honda SH 125i ABS", "type": "ICE", "units_sold": 35, "price": 84500000 },
+    { "model": "DatBike Quantum S", "type": "EV", "units_sold": 30, "price": 39900000 },
+    { "model": "Yamaha Grande Hybrid", "type": "ICE", "units_sold": 29, "price": 49000000 },
+    { "model": "Yadea Voltguard", "type": "EV", "units_sold": 20, "price": 25900000 }
+  ]
+}

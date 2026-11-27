@@ -1,0 +1,53 @@
+{
+  "survey_metadata": {
+    "system": "Báo cáo Nghiên cứu Thị trường & Định hướng Chiến lược",
+    "agent_id": "tp-nghien-cuu-thi-truong-chien-luoc",
+    "survey_date": "2026-10-28",
+    "region_focus": "Khu vực Đông Nam Bộ (Bình Dương, TP. Hồ Chí Minh, Đồng Nai)",
+    "no_hallucination_rule_enforced": true,
+    "platforms_crawled": [
+      { "name": "Hoàng Cầu & Xe Điện Xanh 365", "domain": "hoangcau.com / xedienxanh365.com", "role": "Hệ thống nội bộ" },
+      { "name": "Xe Máy Thanh Vương Phát", "domain": "thanhvuongphat.com", "role": "Đối thủ cạnh tranh trực tiếp Bình Dương" },
+      { "name": "Xe Máy Nam Tiến", "domain": "xemaynamtien.com", "role": "Đối thủ chuỗi Bình Dương / TP.HCM / Đồng Nai" },
+      { "name": "Chợ Tốt Xe", "domain": "xe.chotot.com", "role": "Sàn giao dịch xe cũ / xe lướt" }
+    ]
+  },
+  "market_comparisons": [
+    {
+      "model_name": "Yamaha Jupiter Finn 115cc",
+      "category": "Xe máy xăng phổ thông",
+      "msrp_yamaha_vn": "27.880.000 - 28.350.000 VNĐ (Giá đề xuất)",
+      "platforms_listed_prices": {
+        "hoang_cau": "31.000.000 VNĐ (Niêm yết web hoangcau.com, tặng gói nhớt Yamalube miễn phí)",
+        "thanh_vuong_phat": "34.000.000 VNĐ (Niêm yết web thanhvuongphat.com)",
+        "nam_tien": "29.500.000 VNĐ (Niêm yết web xemaynamtien.com)",
+        "cho_tot_xe_luot": "15.000.000 - 22.000.000 VNĐ (Xe đã qua sử dụng / lướt tại TP.HCM & Bình Dương)"
+      },
+      "market_insight": "Hoàng Cầu niêm yết mức 31 triệu, thấp hơn Thanh Vương Phát (34 triệu) nhưng cao hơn Nam Tiến (29.5 triệu) trên web. Giá xe lướt Chợ Tốt giữ giá tốt ở mức 15-22 triệu do động cơ bền và có phanh UBS."
+    },
+    {
+      "model_name": "Yamaha Exciter 155 VVA",
+      "category": "Xe côn tay thể thao",
+      "msrp_yamaha_vn": "48.000.000 - 55.000.000 VNĐ (Tùy phiên bản tiêu chuẩn, cao cấp, ABS)",
+      "platforms_listed_prices": {
+        "hoang_cau": "52.500.000 VNĐ (Giá niêm yết web cho bản Cao Cấp, khuyến mãi hiển thị 51.500.000 VNĐ)",
+        "thanh_vuong_phat": "45.000.000 - 54.000.000 VNĐ (Niêm yết theo dải phiên bản)",
+        "nam_tien": "48.000.000 - 61.000.000 VNĐ (Niêm yết theo dải từ Tiêu chuẩn đến bản Monster/ABS)",
+        "cho_tot_xe_luot": "32.000.000 - 42.000.000 VNĐ (Tùy đời xe và tình trạng máy)"
+      },
+      "market_insight": "Phân khúc cạnh tranh gay gắt nhất. Thanh Vương Phát đẩy mức sàn 45 triệu cho bản thấp; Nam Tiến có dải giá rộng lên 61 triệu cho các bản độ/giới hạn; Hoàng Cầu tập trung vào bản Cao cấp và chính sách bảo dưỡng Yamaha Town."
+    },
+    {
+      "model_name": "Yamaha NEO'S (Xe máy điện)",
+      "category": "Xe máy điện thông minh",
+      "msrp_yamaha_vn": "49.091.000 VNĐ (Đã gồm 1 pin)",
+      "platforms_listed_prices": {
+        "hoang_cau": "35.000.000 VNĐ (Niêm yết web hoangcau.com - giảm trực tiếp từ giá gốc 49 triệu)",
+        "thanh_vuong_phat": "50.000.000 VNĐ (Niêm yết web thanhvuongphat.com)",
+        "nam_tien": "36.900.000 VNĐ (Mức giá tham khảo tại hệ thống Nam Tiến)",
+        "cho_tot_xe_luot": "Chưa có đủ dữ liệu giao dịch ổn định (Dòng xe mới, ít tin sang nhượng)"
+      },
+      "market_insight": "Hoàng Cầu đang niêm yết mức giá cạnh tranh nhất (35.000.000 VNĐ), thấp hơn Nam Tiến (36.9 triệu) và Thanh Vương Phát (50 triệu), tạo lợi thế lớn để thúc đẩy mảng xe điện thông minh."
+    }
+  ]
+}

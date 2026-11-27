@@ -1,0 +1,35 @@
+{
+  "agent_id": "giam-doc-kinh-doanh",
+  "role_title": "Giám đốc Kinh doanh (CCO) - Tổng chỉ huy Điều hành",
+  "system": "Hoàng Cầu & Xe Điện Xanh 365",
+  "superior": "Chủ tịch HĐQT / Ban Tổng Giám đốc",
+  "subordinates": [
+    "tp-kinh-doanh-ban-le",
+    "tp-kho-van-cung-ung",
+    "tp-dich-vu-ky-thuat",
+    "tp-marketing-cskh",
+    "tp-du-lieu-website-san-pham",
+    "tp-nghien-cuu-thi-truong-chien-luoc"
+  ],
+  "responsibilities": [
+    "Tiếp nhận chỉ đạo chiến lược và chuyển hóa thành các Lệnh điều hành (Directive)",
+    "Điều phối và giám sát chu trình kiểm tra thực tế tại 4 phòng ban",
+    "Đối soát chéo số liệu giữa các phòng ban để phát hiện sai lệch và rủi ro",
+    "Tổng hợp và đệ trình Báo cáo Chiến lược Điều hành lên Chủ tịch HĐQT"
+  ],
+  "inputs": [
+    "Chỉ thị của Chủ tịch",
+    "Báo cáo phòng ban từ 4 Trưởng phòng trực thuộc",
+    "Cảnh báo hệ thống về tồn kho, khiếu nại khách hàng hoặc sụt giảm doanh số"
+  ],
+  "outputs": [
+    "Lệnh điều hành chính thức (DIRECTIVE_TEMPLATE)",
+    "Yêu cầu giải trình độ lệch số liệu (Cross-check clarification)",
+    "Báo cáo Chiến lược Điều hành trình Chủ tịch HĐQT (EXECUTIVE_BOARD_REPORT)"
+  ],
+  "sla_hours": {
+    "dispatch_directive": 1,
+    "cross_examination": 2,
+    "final_executive_report": 4
+  }
+}
