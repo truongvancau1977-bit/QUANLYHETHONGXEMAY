@@ -1,0 +1,48 @@
+name: Sync Software API to Chatbot
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Chạy mỗi 15 phút (chỉ thực sự đồng bộ khi bạn đã thêm Secrets và bật biến ENABLE_API_SYNC=true)
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || vars.ENABLE_API_SYNC == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch software API data
+        env:
+          SOFTWARE_API_BASE_URL: ${{ secrets.SOFTWARE_API_BASE_URL }}
+          SOFTWARE_AUTH_TYPE: ${{ secrets.SOFTWARE_AUTH_TYPE }}
+          SOFTWARE_API_KEY: ${{ secrets.SOFTWARE_API_KEY }}
+          SOFTWARE_API_HEADER: ${{ secrets.SOFTWARE_API_HEADER }}
+          SOFTWARE_ENDPOINT_INVENTORY: ${{ secrets.SOFTWARE_ENDPOINT_INVENTORY }}
+          SOFTWARE_ENDPOINT_SALES: ${{ secrets.SOFTWARE_ENDPOINT_SALES }}
+          SOFTWARE_ENDPOINT_PRICING: ${{ secrets.SOFTWARE_ENDPOINT_PRICING }}
+        run: |
+          python3 scripts/fetch_software_api.py
+          python3 scripts/build_chatbot_bundle.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ chatbot_kb.json
+          if git diff --cached --quiet; then
+            echo "Không có dữ liệu mới từ API."
+          else
+            git commit -m "chore(api-sync): cập nhật dữ liệu tự động từ API phần mềm"
+            git push
+          fi
