@@ -9,14 +9,19 @@
       "account_number": "37386666",
       "bank_name": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam - Chi nhánh Chợ Lớn"
     },
-    "extracted_at": "2026-12-16T10:06:20.794772+00:00",
+    "extracted_at": "2026-12-16T10:18:00.470762+00:00",
     "source_files": [
-      "DATA/IMG_3479.JPG"
+      "DATA/IMG_3479.JPG",
+      "Bao_cao_tai_chinh 2025-NB.xlsx",
+      "Bao_cao_tai_chinh 2025-QT.xlsx",
+      "Bao_cao_tai_chinh 2025-TC.xlsx",
+      "TheoDoiCont Hang 2026 (updated to Cont 30).xlsx",
+      "TheoDoiCont Hang moi.xlsx"
     ],
-    "zero_assumption_rule": "Tuyệt đối không suy diễn số liệu. Chỉ sử dụng dữ liệu đã được xác thực từ các tệp trong QUẢN LÝ CTY VINATRADE/DATA/. Các hạng mục chưa có chứng từ được ghi nhận rõ là 'Chưa có số liệu thực tế'."
+    "zero_assumption_rule": "Tuyệt đối không suy diễn số liệu. Chỉ sử dụng dữ liệu đã được xác thực từ các tệp trong QUẢN LÝ CTY VINATRADE/. Các hạng mục chưa có chứng từ được ghi nhận rõ là 'Chưa có số liệu thực tế'."
   },
   "data_inventory": {
-    "total_source_files": 1,
+    "total_source_files": 6,
     "files": [
       {
         "relative_path": "DATA/IMG_3479.JPG",
@@ -24,6 +29,4470 @@
         "extension": ".jpg",
         "size_bytes": 118849,
         "modified_at": "2026-12-16T09:57:29+00:00"
+      },
+      {
+        "relative_path": "Bao_cao_tai_chinh 2025-NB.xlsx",
+        "file_name": "Bao_cao_tai_chinh 2025-NB.xlsx",
+        "extension": ".xlsx",
+        "size_bytes": 20811,
+        "modified_at": "2026-12-16T10:12:03.336484+00:00"
+      },
+      {
+        "relative_path": "Bao_cao_tai_chinh 2025-QT.xlsx",
+        "file_name": "Bao_cao_tai_chinh 2025-QT.xlsx",
+        "extension": ".xlsx",
+        "size_bytes": 22652,
+        "modified_at": "2026-12-16T10:11:59.020730+00:00"
+      },
+      {
+        "relative_path": "Bao_cao_tai_chinh 2025-TC.xlsx",
+        "file_name": "Bao_cao_tai_chinh 2025-TC.xlsx",
+        "extension": ".xlsx",
+        "size_bytes": 21238,
+        "modified_at": "2026-12-16T10:12:07.018595+00:00"
+      },
+      {
+        "relative_path": "TheoDoiCont Hang 2026 (updated to Cont 30).xlsx",
+        "file_name": "TheoDoiCont Hang 2026 (updated to Cont 30).xlsx",
+        "extension": ".xlsx",
+        "size_bytes": 23929,
+        "modified_at": "2026-12-16T10:11:22.660972+00:00"
+      },
+      {
+        "relative_path": "TheoDoiCont Hang moi.xlsx",
+        "file_name": "TheoDoiCont Hang moi.xlsx",
+        "extension": ".xlsx",
+        "size_bytes": 21623,
+        "modified_at": "2026-12-16T10:11:51.299599+00:00"
+      }
+    ]
+  },
+  "tong_hop_kqkd": {
+    "doanh_thu_2025_qt": 88567406623.69,
+    "loi_nhuan_2025_qt": 5789360445.84,
+    "so_cont_2025": 17,
+    "doanh_thu_2026_den_cont_30": 73599164362.0,
+    "loi_nhuan_tam_tinh_2026": 4907000543.4777775,
+    "so_cont_2026": 13,
+    "tong_doanh_thu_luy_ke": 162166570985.69,
+    "tong_loi_nhuan_luy_ke": 10696360989.317778,
+    "tong_so_cont": 30
+  },
+  "bctc_2025": {
+    "QT": {
+      "source_file": "Bao_cao_tai_chinh 2025-QT.xlsx",
+      "summary": {
+        "doanh_thu_thuan": 88567406623.69,
+        "dt_ban_xe": 41521586777.0,
+        "dt_ban_phu_tung": 47045819846.69,
+        "gia_von": 79672644684.41,
+        "loi_nhuan_gop": 8894761939.28,
+        "doanh_thu_tai_chinh": 523771251.16,
+        "chi_phi_tai_chinh": 105690858.38,
+        "chi_phi_ban_hang": 3312669709.72,
+        "chi_phi_qldn": 241082176.5,
+        "ln_thuan_hdkd": 5759090445.84,
+        "thu_nhap_khac": 30270000.0,
+        "loi_nhuan_truoc_thue": 5789360445.84,
+        "thue_tndn": 0.0,
+        "loi_nhuan_sau_thue": 5789360445.84,
+        "tong_tai_san": 28262796462.64,
+        "tien_cuoi_ky": 4607543948.0,
+        "phai_thu_ngan_han": 7381533548.42,
+        "hang_ton_kho": 8825911122.59,
+        "thue_gtgt_duoc_khau_tru": 7363486277.88,
+        "tai_san_dai_han": 52020202.5,
+        "no_phai_tra": 8687944016.8,
+        "nguoi_mua_tra_tien_truoc": 7468856583.8,
+        "phai_tra_nguoi_ban": 449591183.0,
+        "von_chu_so_huu": 19574852445.84,
+        "von_gop": 13785492000.0,
+        "lnst_chua_phan_phoi": 5789360445.84,
+        "lctt_hdkd": -9178757331.0,
+        "lctt_hdtc": 13785492000.0,
+        "lctt_cuoi_ky": 4607543948.0
+      },
+      "cdkt_rows": [
+        {
+          "chi_tieu": "A. TÀI SẢN NGẮN HẠN",
+          "ma_so": "100",
+          "nam_nay": 28210776260.14,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Tiền và các khoản tương đương tiền",
+          "ma_so": "110",
+          "nam_nay": 4607543948.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền",
+          "ma_so": "111",
+          "nam_nay": 4607543948.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Các khoản tương đương tiền",
+          "ma_so": "112",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Đầu tư tài chính ngắn hạn",
+          "ma_so": "120",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chứng khoán kinh doanh",
+          "ma_so": "121",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Dự phòng giảm giá chứng khoán kinh doanh (*)",
+          "ma_so": "122",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Đầu tư nắm giữ đến ngày đáo hạn",
+          "ma_so": "123",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "III. Các khoản phải thu ngắn hạn",
+          "ma_so": "130",
+          "nam_nay": 7381533548.42,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải thu ngắn hạn của khách hàng",
+          "ma_so": "131",
+          "nam_nay": 4388494971.42,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Trả trước cho người bán ngắn hạn",
+          "ma_so": "132",
+          "nam_nay": 2993038577.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Phải thu nội bộ ngắn hạn",
+          "ma_so": "133",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải thu theo tiến độ kế hoạch hợp đồng xây dựng",
+          "ma_so": "134",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải thu về cho vay ngắn hạn",
+          "ma_so": "135",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải thu ngắn hạn khác",
+          "ma_so": "136",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Dự phòng phải thu ngắn hạn khó đòi (*)",
+          "ma_so": "137",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Tài sản thiếu chờ xử lý",
+          "ma_so": "139",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "IV. Hàng tồn kho",
+          "ma_so": "140",
+          "nam_nay": 8825911122.59,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Hàng tồn kho",
+          "ma_so": "141",
+          "nam_nay": 8825911122.59,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Dự phòng giảm giá hàng tồn kho (*)",
+          "ma_so": "149",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "V. Tài sản ngắn hạn khác",
+          "ma_so": "150",
+          "nam_nay": 7395787641.13,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí trả trước ngắn hạn",
+          "ma_so": "151",
+          "nam_nay": 32301363.25,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Thuế GTGT được khấu trừ",
+          "ma_so": "152",
+          "nam_nay": 7363486277.88,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thuế và các khoản khác phải thu Nhà nước",
+          "ma_so": "153",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Giao dịch mua bán lại trái phiếu Chính phủ",
+          "ma_so": "154",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tài sản ngắn hạn khác",
+          "ma_so": "155",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "B. TÀI SẢN DÀI HẠN",
+          "ma_so": "200",
+          "nam_nay": 52020202.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Các khoản phải thu dài hạn",
+          "ma_so": "210",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải thu dài hạn của khách hàng",
+          "ma_so": "211",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Trả trước cho người bán dài hạn",
+          "ma_so": "212",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Vốn kinh doanh ở đơn vị trực thuộc",
+          "ma_so": "213",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải thu nội bộ dài hạn",
+          "ma_so": "214",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải thu về cho vay dài hạn",
+          "ma_so": "215",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải thu dài hạn khác",
+          "ma_so": "216",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Dự phòng phải thu dài hạn khó đòi (*)",
+          "ma_so": "219",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Tài sản cố định",
+          "ma_so": "220",
+          "nam_nay": 52020202.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tài sản cố định hữu hình",
+          "ma_so": "221",
+          "nam_nay": 52020202.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "222",
+          "nam_nay": 72727273.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "223",
+          "nam_nay": -20707070.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tài sản cố định thuê tài chính",
+          "ma_so": "224",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "225",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "226",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tài sản cố định vô hình",
+          "ma_so": "227",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "228",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "229",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "III. Bất động sản đầu tư",
+          "ma_so": "230",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "231",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "232",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "IV. Tài sản dở dang dài hạn",
+          "ma_so": "240",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí sản xuất, kinh doanh dở dang dài hạn",
+          "ma_so": "241",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Chi phí xây dựng cơ bản dở dang",
+          "ma_so": "242",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "V. Đầu tư tài chính dài hạn",
+          "ma_so": "250",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Đầu tư vào công ty con",
+          "ma_so": "251",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Đầu tư vào công ty liên doanh, liên kết",
+          "ma_so": "252",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "253",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Dự phòng đầu tư tài chính dài hạn (*)",
+          "ma_so": "254",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Đầu tư nắm giữ đến ngày đáo hạn",
+          "ma_so": "255",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "VI. Tài sản dài hạn khác",
+          "ma_so": "260",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí trả trước dài hạn",
+          "ma_so": "261",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tài sản thuế thu nhập hoãn lại",
+          "ma_so": "262",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thiết bị, vật tư, phụ tùng thay thế dài hạn",
+          "ma_so": "263",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tài sản dài hạn khác",
+          "ma_so": "268",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "TỔNG CỘNG TÀI SẢN (270 = 100 + 200)",
+          "ma_so": "270",
+          "nam_nay": 28262796462.64,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "C - NỢ PHẢI TRẢ",
+          "ma_so": "300",
+          "nam_nay": 8687944016.8,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Nợ ngắn hạn",
+          "ma_so": "310",
+          "nam_nay": 8687944016.8,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải trả người bán ngắn hạn",
+          "ma_so": "311",
+          "nam_nay": 449591183.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Người mua trả tiền trước ngắn hạn",
+          "ma_so": "312",
+          "nam_nay": 7468856583.8,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thuế và các khoản phải nộp Nhà nước",
+          "ma_so": "313",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải trả người lao động",
+          "ma_so": "314",
+          "nam_nay": 68616250.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Chi phí phải trả ngắn hạn",
+          "ma_so": "315",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải trả nội bộ ngắn hạn",
+          "ma_so": "316",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Phải trả theo tiến độ kế hoạch hợp đồng xây dựng",
+          "ma_so": "317",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Doanh thu chưa thực hiện ngắn hạn",
+          "ma_so": "318",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Phải trả ngắn hạn khác",
+          "ma_so": "319",
+          "nam_nay": 700880000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Vay và nợ thuê tài chính ngắn hạn",
+          "ma_so": "320",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Dự phòng phải trả ngắn hạn",
+          "ma_so": "321",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Quỹ khen thưởng, phúc lợi",
+          "ma_so": "322",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Quỹ bình ổn giá",
+          "ma_so": "323",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "14. Giao dịch mua bán lại trái phiếu Chính phủ",
+          "ma_so": "324",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Nợ dài hạn",
+          "ma_so": "330",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải trả người bán dài hạn",
+          "ma_so": "331",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Người mua trả tiền trước dài hạn",
+          "ma_so": "332",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Chi phí phải trả dài hạn",
+          "ma_so": "333",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải trả nội bộ về vốn kinh doanh",
+          "ma_so": "334",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải trả nội bộ dài hạn",
+          "ma_so": "335",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Doanh thu chưa thực hiện dài hạn",
+          "ma_so": "336",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Phải trả dài hạn khác",
+          "ma_so": "337",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Vay và nợ thuê tài chính dài hạn",
+          "ma_so": "338",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Trái phiếu chuyển đổi",
+          "ma_so": "339",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Cổ phiếu ưu đãi",
+          "ma_so": "340",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Thuế thu nhập hoãn lại phải trả",
+          "ma_so": "341",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Dự phòng phải trả dài hạn",
+          "ma_so": "342",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Quỹ phát triển khoa học và công nghệ",
+          "ma_so": "343",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "D - VỐN CHỦ SỞ HỮU",
+          "ma_so": "400",
+          "nam_nay": 19574852445.84,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Vốn chủ sở hữu",
+          "ma_so": "410",
+          "nam_nay": 19574852445.84,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Vốn góp của chủ sở hữu",
+          "ma_so": "411",
+          "nam_nay": 13785492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Cổ phiếu phổ thông có quyền biểu quyết",
+          "ma_so": "411a",
+          "nam_nay": 13785492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Cổ phiếu ưu đãi",
+          "ma_so": "411b",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Thặng dư vốn cổ phần",
+          "ma_so": "412",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Quyền chọn chuyển đổi trái phiếu",
+          "ma_so": "413",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Vốn khác của chủ sở hữu",
+          "ma_so": "414",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Cổ phiếu quỹ (*)",
+          "ma_so": "415",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Chênh lệch đánh giá lại tài sản",
+          "ma_so": "416",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Chênh lệch tỷ giá hối đoái",
+          "ma_so": "417",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Quỹ đầu tư phát triển",
+          "ma_so": "418",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Quỹ hỗ trợ sắp xếp doanh nghiệp",
+          "ma_so": "419",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Quỹ khác thuộc vốn chủ sở hữu",
+          "ma_so": "420",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Lợi nhuận sau thuế chưa phân phối",
+          "ma_so": "421",
+          "nam_nay": 5789360445.84,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- LNST chưa phân phối lũy kế đến cuối kỳ trước",
+          "ma_so": "421a",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- LNST chưa phân phối kỳ này",
+          "ma_so": "421b",
+          "nam_nay": 5789360445.84,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Nguồn vốn đầu tư XDCB",
+          "ma_so": "422",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Nguồn kinh phí và quỹ khác",
+          "ma_so": "430",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Nguồn kinh phí",
+          "ma_so": "431",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Nguồn kinh phí đã hình thành TSCĐ",
+          "ma_so": "432",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "TỔNG CỘNG NGUỒN VỐN (440 = 300 + 400)",
+          "ma_so": "440",
+          "nam_nay": 28262796462.64,
+          "nam_truoc": 0.0
+        }
+      ],
+      "kqhdkd_rows": [
+        {
+          "chi_tieu": "1. Doanh thu bán hàng và cung cấp dịch vụ",
+          "ma_so": "01",
+          "nam_nay": 88567406623.69,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.1 Doanh thu bán xe",
+          "ma_so": "01.1",
+          "nam_nay": 41521586777.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.2 Doanh thu bán phụ tùng",
+          "ma_so": "01.2",
+          "nam_nay": 47045819846.69,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.3 Doanh thu bán dịch vụ",
+          "ma_so": "01.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.4 Doanh thu chênh lệch hóa đơn",
+          "ma_so": "01.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Các khoản giảm trừ doanh thu",
+          "ma_so": "02",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)",
+          "ma_so": "10",
+          "nam_nay": 88567406623.69,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Giá vốn hàng bán",
+          "ma_so": "11",
+          "nam_nay": 79672644684.41,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.1 Giá vốn bán xe",
+          "ma_so": "11.1",
+          "nam_nay": 36327931367.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.2 Gia vốn bán phụ tùng",
+          "ma_so": "11.2",
+          "nam_nay": 42071934317.41,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.3. Giá vốn bán dịch vụ",
+          "ma_so": "11.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.4 Giá vốn chênh lệch hóa đơn",
+          "ma_so": "11.4",
+          "nam_nay": 1272779000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10 - 11)",
+          "ma_so": "20",
+          "nam_nay": 8894761939.28,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.1 Lợi nhuận bán xe",
+          "ma_so": "20.1",
+          "nam_nay": 5193655410.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.2 Lợi nhuận bán phụ tùng",
+          "ma_so": "20.2",
+          "nam_nay": 4973885529.28,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.3 Lợi nhuận bán dịch vụ",
+          "ma_so": "20.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.4 Lợi nhuận chênh lệch hóa đơn",
+          "ma_so": "20.4",
+          "nam_nay": -1272779000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Doanh thu hoạt động tài chính",
+          "ma_so": "21",
+          "nam_nay": 523771251.16,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6.1. Chênh lệch tỷ giá bán USD",
+          "ma_so": "21.1",
+          "nam_nay": 523166409.16,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6.1.2. Lãi tiền gửi",
+          "ma_so": "21.2",
+          "nam_nay": 604842.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Chi phí tài chính",
+          "ma_so": "22",
+          "nam_nay": 105690858.38,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7.1. Chênh lệch bán USD",
+          "ma_so": "22.1",
+          "nam_nay": 105690858.38,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7.2. Chi phí lãi vay ngân hàng",
+          "ma_so": "22.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Trong đó: Chi phí lãi vay",
+          "ma_so": "23",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Lợi nhuận hoạt động tài chính",
+          "ma_so": "24",
+          "nam_nay": 417475550.78,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.1. Lợi nhuận chênh lệch tỷ giá",
+          "ma_so": "24.1",
+          "nam_nay": 604842.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.2. Lợi nhuận lãi tiền gửi",
+          "ma_so": "24.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Chi phí bán hàng",
+          "ma_so": "25",
+          "nam_nay": 3312669709.72,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.1. Chi phí lương và phụ cấp",
+          "ma_so": "25.1",
+          "nam_nay": 206578695.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.2. Chi phí hoa hồng, môi giới, CKTM",
+          "ma_so": "25.2",
+          "nam_nay": 381272000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "93. Chi phí quảng cáo, tiếp thị",
+          "ma_so": "25.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.4. Chi phí tiếp khách, giao dịch với khách hàng",
+          "ma_so": "25.4",
+          "nam_nay": 16120000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.5. Chi phí phân bổ CCDC",
+          "ma_so": "25.5",
+          "nam_nay": 98102357.27,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.6. Chi phí vận chuyển, bốc xếp, tháo lắp hàng bán",
+          "ma_so": "25.6",
+          "nam_nay": 331558626.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.7. Chi phí làm thủ tục hải quan, cước tàu quốc tế",
+          "ma_so": "25.7",
+          "nam_nay": 2222894352.1,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.8. Chi phí bảo hiểm hàng hóa",
+          "ma_so": "25.8",
+          "nam_nay": 10263000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.9. Chi phí chuyển khoản trừ vào công nợ",
+          "ma_so": "25.9",
+          "nam_nay": 45880679.35,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Chi phí quản lý doanh nghiệp",
+          "ma_so": "26",
+          "nam_nay": 241082176.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.1. Chi phí lương và PC theo lương văn phòng",
+          "ma_so": "26.1",
+          "nam_nay": 78094000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.2. Chi phí BHXH, BHYT,BHTN nhân viên quản lý",
+          "ma_so": "26.2",
+          "nam_nay": 14953250.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.3. Chi phí điện, nước, điện thoại, internet, VPP",
+          "ma_so": "26.3",
+          "nam_nay": 15299325.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.4. Chi phí thuê văn phòng, kho bãi",
+          "ma_so": "26.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.5. Thuế, phí và lệ phí",
+          "ma_so": "26.5",
+          "nam_nay": 6423115.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.6. Chi phí hội nghị, tiếp khách quản lý",
+          "ma_so": "26.6",
+          "nam_nay": 13526189.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.7. Chi phí dịch vụ mua ngoài",
+          "ma_so": "26.7",
+          "nam_nay": 19712785.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.8. Chi phí khấu hao TSCĐ, CCDC",
+          "ma_so": "26.8",
+          "nam_nay": 90423512.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.9. Chi phí khác liên quan quản lý",
+          "ma_so": "26.9",
+          "nam_nay": 2650000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Lợi nhuận thuần từ hoạt động kinh doanh (30 = 20 + (21 -22) - 25 - 26)",
+          "ma_so": "30",
+          "nam_nay": 5759090445.84,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Thu nhập khác",
+          "ma_so": "31",
+          "nam_nay": 30270000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.1. Thu nhập lãi từ thanh lý TSCĐ",
+          "ma_so": "31.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.2. Thu nhập hóa giải chi phí TC sang NB",
+          "ma_so": "31.2",
+          "nam_nay": 30270000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.3 Thu nhập bán phế liệu",
+          "ma_so": "31.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Chi phí khác",
+          "ma_so": "32",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13.1. Chi phí lỗ từ thanh lý TSCĐ",
+          "ma_so": "32.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13.2. Chi phí khác",
+          "ma_so": "32.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "14. Lợi nhuận khác (40 = 31 - 32)",
+          "ma_so": "40",
+          "nam_nay": 30270000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "15. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)",
+          "ma_so": "50",
+          "nam_nay": 5789360445.84,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "16. Chi phí thuế TNDN hiện hành",
+          "ma_so": "51",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "17. Chi phí thuế TNDN hoãn lại",
+          "ma_so": "52",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "18. Lợi nhuận sau thuế thu nhập doanh nghiệp (60 = 50 - 51 - 52)",
+          "ma_so": "60",
+          "nam_nay": 5789360445.84,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "19. Lãi cơ bản trên cổ phiếu (*)",
+          "ma_so": "70",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "20. Lãi suy giảm trên cổ phiếu (*)",
+          "ma_so": "71",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        }
+      ],
+      "lctt_rows": [
+        {
+          "chi_tieu": "1. Tiền thu từ bán hàng, cung cấp dịch vụ và doanh thu khác",
+          "ma_so": "01",
+          "nam_nay": 92083723980.25,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền chi trả cho người cung cấp hàng hóa và dịch vụ",
+          "ma_so": "02",
+          "nam_nay": -101162704910.2,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền chi trả cho người lao động",
+          "ma_so": "03",
+          "nam_nay": -352564195.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền lãi vay đã trả",
+          "ma_so": "04",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Thuế thu nhập doanh nghiệp đã nộp",
+          "ma_so": "05",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Tiền thu khác từ hoạt động kinh doanh",
+          "ma_so": "06",
+          "nam_nay": 856074465.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Tiền chi khác cho hoạt động kinh doanh",
+          "ma_so": "07",
+          "nam_nay": -603286671.05,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+          "ma_so": "20",
+          "nam_nay": -9178757331.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+          "ma_so": "21",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác",
+          "ma_so": "22",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác",
+          "ma_so": "23",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác",
+          "ma_so": "24",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tiền chi đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "25",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "26",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",
+          "ma_so": "27",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+          "ma_so": "30",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",
+          "ma_so": "31",
+          "nam_nay": 13785492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu của doanh nghiệp đã phát hành",
+          "ma_so": "32",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền thu từ đi vay",
+          "ma_so": "33",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền trả nợ gốc vay",
+          "ma_so": "34",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tiền trả nợ gốc thuê tài chính",
+          "ma_so": "35",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+          "ma_so": "36",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+          "ma_so": "40",
+          "nam_nay": 13785492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần trong kỳ (50 = 20 + 30 + 40)",
+          "ma_so": "50",
+          "nam_nay": 4606734669.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Tiền và tương đương tiền đầu kỳ",
+          "ma_so": "60",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ",
+          "ma_so": "61",
+          "nam_nay": 809279.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Tiền và tương đương tiền cuối kỳ (70 = 50 + 60 + 61)",
+          "ma_so": "70",
+          "nam_nay": 4607543948.0,
+          "nam_truoc": 0.0
+        }
+      ]
+    },
+    "TC": {
+      "source_file": "Bao_cao_tai_chinh 2025-TC.xlsx",
+      "summary": {
+        "doanh_thu_thuan": 88567406623.69,
+        "dt_ban_xe": 41521586777.0,
+        "dt_ban_phu_tung": 47045819846.69,
+        "gia_von": 78399865684.41,
+        "loi_nhuan_gop": 10167540939.28,
+        "doanh_thu_tai_chinh": 523671330.16,
+        "chi_phi_tai_chinh": 105690858.38,
+        "chi_phi_ban_hang": 2742371709.71,
+        "chi_phi_qldn": 85418876.5,
+        "ln_thuan_hdkd": 7757730824.85,
+        "thu_nhap_khac": 0.0,
+        "loi_nhuan_truoc_thue": 7757730824.85,
+        "thue_tndn": 0.0,
+        "loi_nhuan_sau_thue": 7757730824.85,
+        "tong_tai_san": 28203362841.65,
+        "tien_cuoi_ky": 4550365327.0,
+        "phai_thu_ngan_han": 7381533548.42,
+        "hang_ton_kho": 8825911122.59,
+        "thue_gtgt_duoc_khau_tru": 7363486277.88,
+        "tai_san_dai_han": 52020202.5,
+        "no_phai_tra": 7895632016.8,
+        "nguoi_mua_tra_tien_truoc": 7468856583.8,
+        "phai_tra_nguoi_ban": 358159183.0,
+        "von_chu_so_huu": 20307730824.85,
+        "von_gop": 12550000000.0,
+        "lnst_chua_phan_phoi": 7757730824.85,
+        "lctt_hdkd": -8000443952.0,
+        "lctt_hdtc": 12550000000.0,
+        "lctt_cuoi_ky": 4550365327.0
+      },
+      "cdkt_rows": [
+        {
+          "chi_tieu": "A. TÀI SẢN NGẮN HẠN",
+          "ma_so": "100",
+          "nam_nay": 28151342639.15,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Tiền và các khoản tương đương tiền",
+          "ma_so": "110",
+          "nam_nay": 4550365327.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền",
+          "ma_so": "111",
+          "nam_nay": 4550365327.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Các khoản tương đương tiền",
+          "ma_so": "112",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Đầu tư tài chính ngắn hạn",
+          "ma_so": "120",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chứng khoán kinh doanh",
+          "ma_so": "121",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Dự phòng giảm giá chứng khoán kinh doanh (*)",
+          "ma_so": "122",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Đầu tư nắm giữ đến ngày đáo hạn",
+          "ma_so": "123",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "III. Các khoản phải thu ngắn hạn",
+          "ma_so": "130",
+          "nam_nay": 7381533548.42,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải thu ngắn hạn của khách hàng",
+          "ma_so": "131",
+          "nam_nay": 4388494971.42,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Trả trước cho người bán ngắn hạn",
+          "ma_so": "132",
+          "nam_nay": 2993038577.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Phải thu nội bộ ngắn hạn",
+          "ma_so": "133",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải thu theo tiến độ kế hoạch hợp đồng xây dựng",
+          "ma_so": "134",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải thu về cho vay ngắn hạn",
+          "ma_so": "135",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải thu ngắn hạn khác",
+          "ma_so": "136",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Dự phòng phải thu ngắn hạn khó đòi (*)",
+          "ma_so": "137",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Tài sản thiếu chờ xử lý",
+          "ma_so": "139",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "IV. Hàng tồn kho",
+          "ma_so": "140",
+          "nam_nay": 8825911122.59,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Hàng tồn kho",
+          "ma_so": "141",
+          "nam_nay": 8825911122.59,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Dự phòng giảm giá hàng tồn kho (*)",
+          "ma_so": "149",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "V. Tài sản ngắn hạn khác",
+          "ma_so": "150",
+          "nam_nay": 7393532641.14,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí trả trước ngắn hạn",
+          "ma_so": "151",
+          "nam_nay": 30046363.26,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Thuế GTGT được khấu trừ",
+          "ma_so": "152",
+          "nam_nay": 7363486277.88,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thuế và các khoản khác phải thu Nhà nước",
+          "ma_so": "153",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Giao dịch mua bán lại trái phiếu Chính phủ",
+          "ma_so": "154",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tài sản ngắn hạn khác",
+          "ma_so": "155",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "B. TÀI SẢN DÀI HẠN",
+          "ma_so": "200",
+          "nam_nay": 52020202.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Các khoản phải thu dài hạn",
+          "ma_so": "210",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải thu dài hạn của khách hàng",
+          "ma_so": "211",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Trả trước cho người bán dài hạn",
+          "ma_so": "212",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Vốn kinh doanh ở đơn vị trực thuộc",
+          "ma_so": "213",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải thu nội bộ dài hạn",
+          "ma_so": "214",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải thu về cho vay dài hạn",
+          "ma_so": "215",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải thu dài hạn khác",
+          "ma_so": "216",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Dự phòng phải thu dài hạn khó đòi (*)",
+          "ma_so": "219",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Tài sản cố định",
+          "ma_so": "220",
+          "nam_nay": 52020202.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tài sản cố định hữu hình",
+          "ma_so": "221",
+          "nam_nay": 52020202.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "222",
+          "nam_nay": 72727273.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "223",
+          "nam_nay": -20707070.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tài sản cố định thuê tài chính",
+          "ma_so": "224",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "225",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "226",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tài sản cố định vô hình",
+          "ma_so": "227",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "228",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "229",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "III. Bất động sản đầu tư",
+          "ma_so": "230",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "231",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "232",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "IV. Tài sản dở dang dài hạn",
+          "ma_so": "240",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí sản xuất, kinh doanh dở dang dài hạn",
+          "ma_so": "241",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Chi phí xây dựng cơ bản dở dang",
+          "ma_so": "242",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "V. Đầu tư tài chính dài hạn",
+          "ma_so": "250",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Đầu tư vào công ty con",
+          "ma_so": "251",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Đầu tư vào công ty liên doanh, liên kết",
+          "ma_so": "252",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "253",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Dự phòng đầu tư tài chính dài hạn (*)",
+          "ma_so": "254",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Đầu tư nắm giữ đến ngày đáo hạn",
+          "ma_so": "255",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "VI. Tài sản dài hạn khác",
+          "ma_so": "260",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí trả trước dài hạn",
+          "ma_so": "261",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tài sản thuế thu nhập hoãn lại",
+          "ma_so": "262",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thiết bị, vật tư, phụ tùng thay thế dài hạn",
+          "ma_so": "263",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tài sản dài hạn khác",
+          "ma_so": "268",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "TỔNG CỘNG TÀI SẢN (270 = 100 + 200)",
+          "ma_so": "270",
+          "nam_nay": 28203362841.65,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "C - NỢ PHẢI TRẢ",
+          "ma_so": "300",
+          "nam_nay": 7895632016.8,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Nợ ngắn hạn",
+          "ma_so": "310",
+          "nam_nay": 7895632016.8,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải trả người bán ngắn hạn",
+          "ma_so": "311",
+          "nam_nay": 358159183.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Người mua trả tiền trước ngắn hạn",
+          "ma_so": "312",
+          "nam_nay": 7468856583.8,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thuế và các khoản phải nộp Nhà nước",
+          "ma_so": "313",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải trả người lao động",
+          "ma_so": "314",
+          "nam_nay": 68616250.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Chi phí phải trả ngắn hạn",
+          "ma_so": "315",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải trả nội bộ ngắn hạn",
+          "ma_so": "316",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Phải trả theo tiến độ kế hoạch hợp đồng xây dựng",
+          "ma_so": "317",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Doanh thu chưa thực hiện ngắn hạn",
+          "ma_so": "318",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Phải trả ngắn hạn khác",
+          "ma_so": "319",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Vay và nợ thuê tài chính ngắn hạn",
+          "ma_so": "320",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Dự phòng phải trả ngắn hạn",
+          "ma_so": "321",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Quỹ khen thưởng, phúc lợi",
+          "ma_so": "322",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Quỹ bình ổn giá",
+          "ma_so": "323",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "14. Giao dịch mua bán lại trái phiếu Chính phủ",
+          "ma_so": "324",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Nợ dài hạn",
+          "ma_so": "330",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải trả người bán dài hạn",
+          "ma_so": "331",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Người mua trả tiền trước dài hạn",
+          "ma_so": "332",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Chi phí phải trả dài hạn",
+          "ma_so": "333",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải trả nội bộ về vốn kinh doanh",
+          "ma_so": "334",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải trả nội bộ dài hạn",
+          "ma_so": "335",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Doanh thu chưa thực hiện dài hạn",
+          "ma_so": "336",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Phải trả dài hạn khác",
+          "ma_so": "337",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Vay và nợ thuê tài chính dài hạn",
+          "ma_so": "338",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Trái phiếu chuyển đổi",
+          "ma_so": "339",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Cổ phiếu ưu đãi",
+          "ma_so": "340",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Thuế thu nhập hoãn lại phải trả",
+          "ma_so": "341",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Dự phòng phải trả dài hạn",
+          "ma_so": "342",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Quỹ phát triển khoa học và công nghệ",
+          "ma_so": "343",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "D - VỐN CHỦ SỞ HỮU",
+          "ma_so": "400",
+          "nam_nay": 20307730824.85,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Vốn chủ sở hữu",
+          "ma_so": "410",
+          "nam_nay": 20307730824.85,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Vốn góp của chủ sở hữu",
+          "ma_so": "411",
+          "nam_nay": 12550000000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Cổ phiếu phổ thông có quyền biểu quyết",
+          "ma_so": "411a",
+          "nam_nay": 12550000000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Cổ phiếu ưu đãi",
+          "ma_so": "411b",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Thặng dư vốn cổ phần",
+          "ma_so": "412",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Quyền chọn chuyển đổi trái phiếu",
+          "ma_so": "413",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Vốn khác của chủ sở hữu",
+          "ma_so": "414",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Cổ phiếu quỹ (*)",
+          "ma_so": "415",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Chênh lệch đánh giá lại tài sản",
+          "ma_so": "416",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Chênh lệch tỷ giá hối đoái",
+          "ma_so": "417",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Quỹ đầu tư phát triển",
+          "ma_so": "418",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Quỹ hỗ trợ sắp xếp doanh nghiệp",
+          "ma_so": "419",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Quỹ khác thuộc vốn chủ sở hữu",
+          "ma_so": "420",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Lợi nhuận sau thuế chưa phân phối",
+          "ma_so": "421",
+          "nam_nay": 7757730824.85,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- LNST chưa phân phối lũy kế đến cuối kỳ trước",
+          "ma_so": "421a",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- LNST chưa phân phối kỳ này",
+          "ma_so": "421b",
+          "nam_nay": 7757730824.85,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Nguồn vốn đầu tư XDCB",
+          "ma_so": "422",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Nguồn kinh phí và quỹ khác",
+          "ma_so": "430",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Nguồn kinh phí",
+          "ma_so": "431",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Nguồn kinh phí đã hình thành TSCĐ",
+          "ma_so": "432",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "TỔNG CỘNG NGUỒN VỐN (440 = 300 + 400)",
+          "ma_so": "440",
+          "nam_nay": 28203362841.65,
+          "nam_truoc": 0.0
+        }
+      ],
+      "kqhdkd_rows": [
+        {
+          "chi_tieu": "1. Doanh thu bán hàng và cung cấp dịch vụ",
+          "ma_so": "01",
+          "nam_nay": 88567406623.69,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.1 Doanh thu bán xe",
+          "ma_so": "01.1",
+          "nam_nay": 41521586777.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.2 Doanh thu bán phụ tùng",
+          "ma_so": "01.2",
+          "nam_nay": 47045819846.69,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.3 Doanh thu bán dịch vụ",
+          "ma_so": "01.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.4 Doanh thu chênh lệch hóa đơn",
+          "ma_so": "01.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Các khoản giảm trừ doanh thu",
+          "ma_so": "02",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)",
+          "ma_so": "10",
+          "nam_nay": 88567406623.69,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Giá vốn hàng bán",
+          "ma_so": "11",
+          "nam_nay": 78399865684.41,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.1 Giá vốn bán xe",
+          "ma_so": "11.1",
+          "nam_nay": 36327931367.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.2 Gia vốn bán phụ tùng",
+          "ma_so": "11.2",
+          "nam_nay": 42071934317.41,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.3. Giá vốn bán dịch vụ",
+          "ma_so": "11.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.4 Giá vốn chênh lệch hóa đơn",
+          "ma_so": "11.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10 - 11)",
+          "ma_so": "20",
+          "nam_nay": 10167540939.28,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.1 Lợi nhuận bán xe",
+          "ma_so": "20.1",
+          "nam_nay": 5193655410.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.2 Lợi nhuận bán phụ tùng",
+          "ma_so": "20.2",
+          "nam_nay": 4973885529.28,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.3 Lợi nhuận bán dịch vụ",
+          "ma_so": "20.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.4 Lợi nhuận chênh lệch hóa đơn",
+          "ma_so": "20.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Doanh thu hoạt động tài chính",
+          "ma_so": "21",
+          "nam_nay": 523671330.16,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6.1. Chênh lệch tỷ giá bán USD",
+          "ma_so": "21.1",
+          "nam_nay": 523166409.16,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6.1.2. Lãi tiền gửi",
+          "ma_so": "21.2",
+          "nam_nay": 504921.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Chi phí tài chính",
+          "ma_so": "22",
+          "nam_nay": 105690858.38,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7.1. Chênh lệch bán USD",
+          "ma_so": "22.1",
+          "nam_nay": 105690858.38,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7.2. Chi phí lãi vay ngân hàng",
+          "ma_so": "22.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Trong đó: Chi phí lãi vay",
+          "ma_so": "23",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Lợi nhuận hoạt động tài chính",
+          "ma_so": "24",
+          "nam_nay": 417475550.78,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.1. Lợi nhuận chênh lệch tỷ giá",
+          "ma_so": "24.1",
+          "nam_nay": 504921.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.2. Lợi nhuận lãi tiền gửi",
+          "ma_so": "24.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Chi phí bán hàng",
+          "ma_so": "25",
+          "nam_nay": 2742371709.71,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.1. Chi phí lương và phụ cấp",
+          "ma_so": "25.1",
+          "nam_nay": 206578695.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.2. Chi phí hoa hồng, môi giới, CKTM",
+          "ma_so": "25.2",
+          "nam_nay": 164060000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "93. Chi phí quảng cáo, tiếp thị",
+          "ma_so": "25.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.4. Chi phí tiếp khách, giao dịch với khách hàng",
+          "ma_so": "25.4",
+          "nam_nay": 10120000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.5. Chi phí phân bổ CCDC",
+          "ma_so": "25.5",
+          "nam_nay": 82807357.26,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.6. Chi phí vận chuyển, bốc xếp, tháo lắp hàng bán",
+          "ma_so": "25.6",
+          "nam_nay": 233898626.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.7. Chi phí làm thủ tục hải quan, cước tàu quốc tế",
+          "ma_so": "25.7",
+          "nam_nay": 1988763352.1,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.8. Chi phí bảo hiểm hàng hóa",
+          "ma_so": "25.8",
+          "nam_nay": 10263000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.9. Chi phí chuyển khoản trừ vào công nợ",
+          "ma_so": "25.9",
+          "nam_nay": 45880679.35,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Chi phí quản lý doanh nghiệp",
+          "ma_so": "26",
+          "nam_nay": 85418876.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.1. Chi phí lương và PC theo lương văn phòng",
+          "ma_so": "26.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.2. Chi phí BHXH, BHYT,BHTN nhân viên quản lý",
+          "ma_so": "26.2",
+          "nam_nay": 14953250.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.3. Chi phí điện, nước, điện thoại, internet, VPP",
+          "ma_so": "26.3",
+          "nam_nay": 1356325.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.4. Chi phí thuê văn phòng, kho bãi",
+          "ma_so": "26.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.5. Thuế, phí và lệ phí",
+          "ma_so": "26.5",
+          "nam_nay": 5543115.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.6. Chi phí hội nghị, tiếp khách quản lý",
+          "ma_so": "26.6",
+          "nam_nay": 8888889.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.7. Chi phí dịch vụ mua ngoài",
+          "ma_so": "26.7",
+          "nam_nay": 4318785.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.8. Chi phí khấu hao TSCĐ, CCDC",
+          "ma_so": "26.8",
+          "nam_nay": 50358512.5,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10.9. Chi phí khác liên quan quản lý",
+          "ma_so": "26.9",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Lợi nhuận thuần từ hoạt động kinh doanh (30 = 20 + (21 -22) - 25 - 26)",
+          "ma_so": "30",
+          "nam_nay": 7757730824.85,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Thu nhập khác",
+          "ma_so": "31",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.1. Thu nhập lãi từ thanh lý TSCĐ",
+          "ma_so": "31.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.2. Thu nhập hóa giải chi phí TC sang NB",
+          "ma_so": "31.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.3 Thu nhập bán phế liệu",
+          "ma_so": "31.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Chi phí khác",
+          "ma_so": "32",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13.1. Chi phí lỗ từ thanh lý TSCĐ",
+          "ma_so": "32.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13.2. Chi phí khác",
+          "ma_so": "32.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "14. Lợi nhuận khác (40 = 31 - 32)",
+          "ma_so": "40",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "15. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)",
+          "ma_so": "50",
+          "nam_nay": 7757730824.85,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "16. Chi phí thuế TNDN hiện hành",
+          "ma_so": "51",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "17. Chi phí thuế TNDN hoãn lại",
+          "ma_so": "52",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "18. Lợi nhuận sau thuế thu nhập doanh nghiệp (60 = 50 - 51 - 52)",
+          "ma_so": "60",
+          "nam_nay": 7757730824.85,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "19. Lãi cơ bản trên cổ phiếu (*)",
+          "ma_so": "70",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "20. Lãi suy giảm trên cổ phiếu (*)",
+          "ma_so": "71",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        }
+      ],
+      "lctt_rows": [
+        {
+          "chi_tieu": "1. Tiền thu từ bán hàng, cung cấp dịch vụ và doanh thu khác",
+          "ma_so": "01",
+          "nam_nay": 92083624059.25,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền chi trả cho người cung cấp hàng hóa và dịch vụ",
+          "ma_so": "02",
+          "nam_nay": -99643707910.2,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền chi trả cho người lao động",
+          "ma_so": "03",
+          "nam_nay": -276870195.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền lãi vay đã trả",
+          "ma_so": "04",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Thuế thu nhập doanh nghiệp đã nộp",
+          "ma_so": "05",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Tiền thu khác từ hoạt động kinh doanh",
+          "ma_so": "06",
+          "nam_nay": 57052665.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Tiền chi khác cho hoạt động kinh doanh",
+          "ma_so": "07",
+          "nam_nay": -220542571.05,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+          "ma_so": "20",
+          "nam_nay": -8000443952.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+          "ma_so": "21",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác",
+          "ma_so": "22",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác",
+          "ma_so": "23",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác",
+          "ma_so": "24",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tiền chi đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "25",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "26",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",
+          "ma_so": "27",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+          "ma_so": "30",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",
+          "ma_so": "31",
+          "nam_nay": 12550000000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu của doanh nghiệp đã phát hành",
+          "ma_so": "32",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền thu từ đi vay",
+          "ma_so": "33",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền trả nợ gốc vay",
+          "ma_so": "34",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tiền trả nợ gốc thuê tài chính",
+          "ma_so": "35",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+          "ma_so": "36",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+          "ma_so": "40",
+          "nam_nay": 12550000000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần trong kỳ (50 = 20 + 30 + 40)",
+          "ma_so": "50",
+          "nam_nay": 4549556048.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Tiền và tương đương tiền đầu kỳ",
+          "ma_so": "60",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ",
+          "ma_so": "61",
+          "nam_nay": 809279.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Tiền và tương đương tiền cuối kỳ (70 = 50 + 60 + 61)",
+          "ma_so": "70",
+          "nam_nay": 4550365327.0,
+          "nam_truoc": 0.0
+        }
+      ]
+    },
+    "NB": {
+      "source_file": "Bao_cao_tai_chinh 2025-NB.xlsx",
+      "summary": {
+        "doanh_thu_thuan": 0.0,
+        "dt_ban_xe": 0.0,
+        "dt_ban_phu_tung": 0.0,
+        "gia_von": 1272779000.0,
+        "loi_nhuan_gop": -1272779000.0,
+        "doanh_thu_tai_chinh": 99921.0,
+        "chi_phi_tai_chinh": 0.0,
+        "chi_phi_ban_hang": 570298000.01,
+        "chi_phi_qldn": 155663300.0,
+        "ln_thuan_hdkd": -1998640379.01,
+        "thu_nhap_khac": 30270000.0,
+        "loi_nhuan_truoc_thue": -1968370379.01,
+        "thue_tndn": 0.0,
+        "loi_nhuan_sau_thue": -1968370379.01,
+        "tong_tai_san": 59433620.99,
+        "tien_cuoi_ky": 57178621.0,
+        "phai_thu_ngan_han": 0.0,
+        "hang_ton_kho": 0.0,
+        "thue_gtgt_duoc_khau_tru": 0.0,
+        "tai_san_dai_han": 0.0,
+        "no_phai_tra": 792312000.0,
+        "nguoi_mua_tra_tien_truoc": 0.0,
+        "phai_tra_nguoi_ban": 91432000.0,
+        "von_chu_so_huu": -732878379.01,
+        "von_gop": 1235492000.0,
+        "lnst_chua_phan_phoi": -1968370379.01,
+        "lctt_hdkd": -1178313379.0,
+        "lctt_hdtc": 1235492000.0,
+        "lctt_cuoi_ky": 57178621.0
+      },
+      "cdkt_rows": [
+        {
+          "chi_tieu": "A. TÀI SẢN NGẮN HẠN",
+          "ma_so": "100",
+          "nam_nay": 59433620.99,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Tiền và các khoản tương đương tiền",
+          "ma_so": "110",
+          "nam_nay": 57178621.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền",
+          "ma_so": "111",
+          "nam_nay": 57178621.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Các khoản tương đương tiền",
+          "ma_so": "112",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Đầu tư tài chính ngắn hạn",
+          "ma_so": "120",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chứng khoán kinh doanh",
+          "ma_so": "121",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Dự phòng giảm giá chứng khoán kinh doanh (*)",
+          "ma_so": "122",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Đầu tư nắm giữ đến ngày đáo hạn",
+          "ma_so": "123",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "III. Các khoản phải thu ngắn hạn",
+          "ma_so": "130",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải thu ngắn hạn của khách hàng",
+          "ma_so": "131",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Trả trước cho người bán ngắn hạn",
+          "ma_so": "132",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Phải thu nội bộ ngắn hạn",
+          "ma_so": "133",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải thu theo tiến độ kế hoạch hợp đồng xây dựng",
+          "ma_so": "134",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải thu về cho vay ngắn hạn",
+          "ma_so": "135",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải thu ngắn hạn khác",
+          "ma_so": "136",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Dự phòng phải thu ngắn hạn khó đòi (*)",
+          "ma_so": "137",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Tài sản thiếu chờ xử lý",
+          "ma_so": "139",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "IV. Hàng tồn kho",
+          "ma_so": "140",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Hàng tồn kho",
+          "ma_so": "141",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Dự phòng giảm giá hàng tồn kho (*)",
+          "ma_so": "149",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "V. Tài sản ngắn hạn khác",
+          "ma_so": "150",
+          "nam_nay": 2254999.99,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí trả trước ngắn hạn",
+          "ma_so": "151",
+          "nam_nay": 2254999.99,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Thuế GTGT được khấu trừ",
+          "ma_so": "152",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thuế và các khoản khác phải thu Nhà nước",
+          "ma_so": "153",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Giao dịch mua bán lại trái phiếu Chính phủ",
+          "ma_so": "154",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tài sản ngắn hạn khác",
+          "ma_so": "155",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "B. TÀI SẢN DÀI HẠN",
+          "ma_so": "200",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Các khoản phải thu dài hạn",
+          "ma_so": "210",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải thu dài hạn của khách hàng",
+          "ma_so": "211",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Trả trước cho người bán dài hạn",
+          "ma_so": "212",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Vốn kinh doanh ở đơn vị trực thuộc",
+          "ma_so": "213",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải thu nội bộ dài hạn",
+          "ma_so": "214",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải thu về cho vay dài hạn",
+          "ma_so": "215",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải thu dài hạn khác",
+          "ma_so": "216",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Dự phòng phải thu dài hạn khó đòi (*)",
+          "ma_so": "219",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Tài sản cố định",
+          "ma_so": "220",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tài sản cố định hữu hình",
+          "ma_so": "221",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "222",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "223",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tài sản cố định thuê tài chính",
+          "ma_so": "224",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "225",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "226",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tài sản cố định vô hình",
+          "ma_so": "227",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "228",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "229",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "III. Bất động sản đầu tư",
+          "ma_so": "230",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Nguyên giá",
+          "ma_so": "231",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Giá trị hao mòn lũy kế (*)",
+          "ma_so": "232",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "IV. Tài sản dở dang dài hạn",
+          "ma_so": "240",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí sản xuất, kinh doanh dở dang dài hạn",
+          "ma_so": "241",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Chi phí xây dựng cơ bản dở dang",
+          "ma_so": "242",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "V. Đầu tư tài chính dài hạn",
+          "ma_so": "250",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Đầu tư vào công ty con",
+          "ma_so": "251",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Đầu tư vào công ty liên doanh, liên kết",
+          "ma_so": "252",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "253",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Dự phòng đầu tư tài chính dài hạn (*)",
+          "ma_so": "254",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Đầu tư nắm giữ đến ngày đáo hạn",
+          "ma_so": "255",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "VI. Tài sản dài hạn khác",
+          "ma_so": "260",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Chi phí trả trước dài hạn",
+          "ma_so": "261",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tài sản thuế thu nhập hoãn lại",
+          "ma_so": "262",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thiết bị, vật tư, phụ tùng thay thế dài hạn",
+          "ma_so": "263",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tài sản dài hạn khác",
+          "ma_so": "268",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "TỔNG CỘNG TÀI SẢN (270 = 100 + 200)",
+          "ma_so": "270",
+          "nam_nay": 59433620.99,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "C - NỢ PHẢI TRẢ",
+          "ma_so": "300",
+          "nam_nay": 792312000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Nợ ngắn hạn",
+          "ma_so": "310",
+          "nam_nay": 792312000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải trả người bán ngắn hạn",
+          "ma_so": "311",
+          "nam_nay": 91432000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Người mua trả tiền trước ngắn hạn",
+          "ma_so": "312",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Thuế và các khoản phải nộp Nhà nước",
+          "ma_so": "313",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải trả người lao động",
+          "ma_so": "314",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Chi phí phải trả ngắn hạn",
+          "ma_so": "315",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Phải trả nội bộ ngắn hạn",
+          "ma_so": "316",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Phải trả theo tiến độ kế hoạch hợp đồng xây dựng",
+          "ma_so": "317",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Doanh thu chưa thực hiện ngắn hạn",
+          "ma_so": "318",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Phải trả ngắn hạn khác",
+          "ma_so": "319",
+          "nam_nay": 700880000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Vay và nợ thuê tài chính ngắn hạn",
+          "ma_so": "320",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Dự phòng phải trả ngắn hạn",
+          "ma_so": "321",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Quỹ khen thưởng, phúc lợi",
+          "ma_so": "322",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Quỹ bình ổn giá",
+          "ma_so": "323",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "14. Giao dịch mua bán lại trái phiếu Chính phủ",
+          "ma_so": "324",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Nợ dài hạn",
+          "ma_so": "330",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Phải trả người bán dài hạn",
+          "ma_so": "331",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Người mua trả tiền trước dài hạn",
+          "ma_so": "332",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Chi phí phải trả dài hạn",
+          "ma_so": "333",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Phải trả nội bộ về vốn kinh doanh",
+          "ma_so": "334",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Phải trả nội bộ dài hạn",
+          "ma_so": "335",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Doanh thu chưa thực hiện dài hạn",
+          "ma_so": "336",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Phải trả dài hạn khác",
+          "ma_so": "337",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Vay và nợ thuê tài chính dài hạn",
+          "ma_so": "338",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Trái phiếu chuyển đổi",
+          "ma_so": "339",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Cổ phiếu ưu đãi",
+          "ma_so": "340",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Thuế thu nhập hoãn lại phải trả",
+          "ma_so": "341",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Dự phòng phải trả dài hạn",
+          "ma_so": "342",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Quỹ phát triển khoa học và công nghệ",
+          "ma_so": "343",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "D - VỐN CHỦ SỞ HỮU",
+          "ma_so": "400",
+          "nam_nay": -732878379.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "I. Vốn chủ sở hữu",
+          "ma_so": "410",
+          "nam_nay": -732878379.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Vốn góp của chủ sở hữu",
+          "ma_so": "411",
+          "nam_nay": 1235492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Cổ phiếu phổ thông có quyền biểu quyết",
+          "ma_so": "411a",
+          "nam_nay": 1235492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Cổ phiếu ưu đãi",
+          "ma_so": "411b",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Thặng dư vốn cổ phần",
+          "ma_so": "412",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Quyền chọn chuyển đổi trái phiếu",
+          "ma_so": "413",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Vốn khác của chủ sở hữu",
+          "ma_so": "414",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Cổ phiếu quỹ (*)",
+          "ma_so": "415",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Chênh lệch đánh giá lại tài sản",
+          "ma_so": "416",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Chênh lệch tỷ giá hối đoái",
+          "ma_so": "417",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Quỹ đầu tư phát triển",
+          "ma_so": "418",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Quỹ hỗ trợ sắp xếp doanh nghiệp",
+          "ma_so": "419",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Quỹ khác thuộc vốn chủ sở hữu",
+          "ma_so": "420",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Lợi nhuận sau thuế chưa phân phối",
+          "ma_so": "421",
+          "nam_nay": -1968370379.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- LNST chưa phân phối lũy kế đến cuối kỳ trước",
+          "ma_so": "421a",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- LNST chưa phân phối kỳ này",
+          "ma_so": "421b",
+          "nam_nay": -1968370379.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Nguồn vốn đầu tư XDCB",
+          "ma_so": "422",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "II. Nguồn kinh phí và quỹ khác",
+          "ma_so": "430",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Nguồn kinh phí",
+          "ma_so": "431",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Nguồn kinh phí đã hình thành TSCĐ",
+          "ma_so": "432",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "TỔNG CỘNG NGUỒN VỐN (440 = 300 + 400)",
+          "ma_so": "440",
+          "nam_nay": 59433620.99,
+          "nam_truoc": 0.0
+        }
+      ],
+      "kqhdkd_rows": [
+        {
+          "chi_tieu": "1. Doanh thu bán hàng và cung cấp dịch vụ",
+          "ma_so": "01",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.1 Doanh thu bán xe",
+          "ma_so": "01.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.2 Doanh thu bán phụ tùng",
+          "ma_so": "01.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.3 Doanh thu bán dịch vụ",
+          "ma_so": "01.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1.4 Doanh thu chênh lệch hóa đơn",
+          "ma_so": "01.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Các khoản giảm trừ doanh thu",
+          "ma_so": "02",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 - 02)",
+          "ma_so": "10",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Giá vốn hàng bán",
+          "ma_so": "11",
+          "nam_nay": 1272779000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.1 Giá vốn bán xe",
+          "ma_so": "11.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.2 Gia vốn bán phụ tùng",
+          "ma_so": "11.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.3. Giá vốn bán dịch vụ",
+          "ma_so": "11.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4.4 Giá vốn chênh lệch hóa đơn",
+          "ma_so": "11.4",
+          "nam_nay": 1272779000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10 - 11)",
+          "ma_so": "20",
+          "nam_nay": -1272779000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.1 Lợi nhuận bán xe",
+          "ma_so": "20.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.2 Lợi nhuận bán phụ tùng",
+          "ma_so": "20.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.3 Lợi nhuận bán dịch vụ",
+          "ma_so": "20.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5.4 Lợi nhuận chênh lệch hóa đơn",
+          "ma_so": "20.4",
+          "nam_nay": -1272779000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Doanh thu hoạt động tài chính",
+          "ma_so": "21",
+          "nam_nay": 99921.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6.1. Chênh lệch tỷ giá bán USD",
+          "ma_so": "21.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6.1.2. Lãi tiền gửi",
+          "ma_so": "21.2",
+          "nam_nay": 99921.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Chi phí tài chính",
+          "ma_so": "22",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7.1. Chênh lệch bán USD",
+          "ma_so": "22.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7.2. Chi phí lãi vay ngân hàng",
+          "ma_so": "22.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "- Trong đó: Chi phí lãi vay",
+          "ma_so": "23",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8. Chi phí bán hàng",
+          "ma_so": "25",
+          "nam_nay": 570298000.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.1. Chi phí lương và phụ cấp",
+          "ma_so": "25.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.2. Chi phí hoa hồng, môi giới, CKTM",
+          "ma_so": "25.2",
+          "nam_nay": 217212000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.3. Chi phí quảng cáo, tiếp thị",
+          "ma_so": "25.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.4. Chi phí tiếp khách, giao dịch với khách hàng",
+          "ma_so": "25.4",
+          "nam_nay": 6000000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.5. Chi phí phân bổ CCDC",
+          "ma_so": "25.5",
+          "nam_nay": 15295000.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.6. Chi phí vận chuyển, bốc xếp, tháo lắp hàng bán",
+          "ma_so": "25.6",
+          "nam_nay": 97660000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.7. Chi phí làm thủ tục hải quan, cước tàu quốc tế",
+          "ma_so": "25.7",
+          "nam_nay": 234131000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.8. Chi phí bảo hiểm hàng hóa",
+          "ma_so": "25.8",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "8.9. Chi phí chuyển khoản trừ vào công nợ",
+          "ma_so": "25.9",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9. Chi phí quản lý doanh nghiệp",
+          "ma_so": "26",
+          "nam_nay": 155663300.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.1. Chi phí lương và PC theo lương văn phòng",
+          "ma_so": "26.1",
+          "nam_nay": 78094000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.2. Chi phí BHXH, BHYT,BHTN nhân viên quản lý",
+          "ma_so": "26.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.3. Chi phí điện, nước, điện thoại, internet, VPP",
+          "ma_so": "26.3",
+          "nam_nay": 13943000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.4. Chi phí thuê văn phòng, kho bãi",
+          "ma_so": "26.4",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.5. Thuế, phí và lệ phí",
+          "ma_so": "26.5",
+          "nam_nay": 880000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.6. Chi phí hội nghị, tiếp khách quản lý",
+          "ma_so": "26.6",
+          "nam_nay": 4637300.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.7. Chi phí dịch vụ mua ngoài",
+          "ma_so": "26.7",
+          "nam_nay": 15394000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.8. Chi phí khấu hao TSCĐ, CCDC",
+          "ma_so": "26.8",
+          "nam_nay": 40065000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "9.9. Chi phí khác liên quan quản lý",
+          "ma_so": "26.9",
+          "nam_nay": 2650000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "10. Lợi nhuận thuần từ hoạt động kinh doanh (30 = 20 + (21 -22) - 25 - 26)",
+          "ma_so": "30",
+          "nam_nay": -1998640379.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11. Thu nhập khác",
+          "ma_so": "31",
+          "nam_nay": 30270000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11.1. Thu nhập lãi từ thanh lý TSCĐ",
+          "ma_so": "31.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11.2. Thu nhập hóa giải chi phí TC sang NB",
+          "ma_so": "31.2",
+          "nam_nay": 30270000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "11.3 Thu nhập bán phế liệu",
+          "ma_so": "31.3",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12. Chi phí khác",
+          "ma_so": "32",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.1. Chi phí lỗ từ thanh lý TSCĐ",
+          "ma_so": "32.1",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "12.2. Chi phí khác",
+          "ma_so": "32.2",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "13. Lợi nhuận khác (40 = 31 - 32)",
+          "ma_so": "40",
+          "nam_nay": 30270000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "14. Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)",
+          "ma_so": "50",
+          "nam_nay": -1968370379.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "15. Chi phí thuế TNDN hiện hành",
+          "ma_so": "51",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "16. Chi phí thuế TNDN hoãn lại",
+          "ma_so": "52",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "17. Lợi nhuận sau thuế thu nhập doanh nghiệp (60 = 50 - 51 - 52)",
+          "ma_so": "60",
+          "nam_nay": -1968370379.01,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "18. Lãi cơ bản trên cổ phiếu (*)",
+          "ma_so": "70",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "19. Lãi suy giảm trên cổ phiếu (*)",
+          "ma_so": "71",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        }
+      ],
+      "lctt_rows": [
+        {
+          "chi_tieu": "1. Tiền thu từ bán hàng, cung cấp dịch vụ và doanh thu khác",
+          "ma_so": "01",
+          "nam_nay": 99921.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền chi trả cho người cung cấp hàng hóa và dịch vụ",
+          "ma_so": "02",
+          "nam_nay": -1518997000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền chi trả cho người lao động",
+          "ma_so": "03",
+          "nam_nay": -75694000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền lãi vay đã trả",
+          "ma_so": "04",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Thuế thu nhập doanh nghiệp đã nộp",
+          "ma_so": "05",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Tiền thu khác từ hoạt động kinh doanh",
+          "ma_so": "06",
+          "nam_nay": 799021800.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Tiền chi khác cho hoạt động kinh doanh",
+          "ma_so": "07",
+          "nam_nay": -382744100.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+          "ma_so": "20",
+          "nam_nay": -1178313379.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+          "ma_so": "21",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền thu từ thanh lý, nhượng bán TSCĐ và các tài sản dài hạn khác",
+          "ma_so": "22",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác",
+          "ma_so": "23",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác",
+          "ma_so": "24",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tiền chi đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "25",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác",
+          "ma_so": "26",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",
+          "ma_so": "27",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+          "ma_so": "30",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",
+          "ma_so": "31",
+          "nam_nay": 1235492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu của doanh nghiệp đã phát hành",
+          "ma_so": "32",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "3. Tiền thu từ đi vay",
+          "ma_so": "33",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "4. Tiền trả nợ gốc vay",
+          "ma_so": "34",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "5. Tiền trả nợ gốc thuê tài chính",
+          "ma_so": "35",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+          "ma_so": "36",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+          "ma_so": "40",
+          "nam_nay": 1235492000.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Lưu chuyển tiền thuần trong kỳ (50 = 20 + 30 + 40)",
+          "ma_so": "50",
+          "nam_nay": 57178621.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Tiền và tương đương tiền đầu kỳ",
+          "ma_so": "60",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ",
+          "ma_so": "61",
+          "nam_nay": 0.0,
+          "nam_truoc": 0.0
+        },
+        {
+          "chi_tieu": "Tiền và tương đương tiền cuối kỳ (70 = 50 + 60 + 61)",
+          "ma_so": "70",
+          "nam_nay": 57178621.0,
+          "nam_truoc": 0.0
+        }
+      ]
+    }
+  },
+  "theo_doi_cont_2025": {
+    "source_file": "TheoDoiCont Hang moi.xlsx",
+    "summary": {
+      "so_cont_phat_sinh": 17,
+      "tong_doanh_thu": 88567406623.23999,
+      "dt_xuat_xe_may": 41400223142.0,
+      "dt_xuat_phu_tung": 47045819846.24,
+      "dt_ban_trong_nuoc": 121363635.0,
+      "tong_gia_von": 79672644682.09999,
+      "loi_nhuan_gop": 8894761941.14,
+      "doanh_thu_tai_chinh": 523671330.0,
+      "chi_phi_tai_chinh": 68388199.0,
+      "loi_nhuan_tai_chinh": 417980477.0,
+      "tong_chi_phi_cont": 3523381972.077693,
+      "tong_chi_phi_chung": 0.0,
+      "loi_nhuan_tam_tinh": 5789360446.062307
+    },
+    "chi_phi_cont_items": [
+      {
+        "khoan_muc": "Chi phí thao rả xe",
+        "so_tien": 43417000.0
+      },
+      {
+        "khoan_muc": "Chi phí đóng cont",
+        "so_tien": 100340000.0
+      },
+      {
+        "khoan_muc": "Chi phí quấn hàng tháo xe",
+        "so_tien": 12052500.0
+      },
+      {
+        "khoan_muc": "Chi phí CCDC phân bổ",
+        "so_tien": 117598976.08999999
+      },
+      {
+        "khoan_muc": "Chi phí khấu hao TSCĐ",
+        "so_tien": 25769185.954615384
+      },
+      {
+        "khoan_muc": "Chi phí làm thủ tục thông quan, chứng từ xuất khẩu",
+        "so_tien": 357031780.50000006
+      },
+      {
+        "khoan_muc": "Chi phí keo cont từ kho hảng tàu về kho, từ kho keo ra cảng",
+        "so_tien": 58300000.0
+      },
+      {
+        "khoan_muc": "Chi phí dịch vụ mua ngoài",
+        "so_tien": 6723059.0
+      },
+      {
+        "khoan_muc": "Chi phí dđiện sinh hoạt",
+        "so_tien": 13943000.0
+      },
+      {
+        "khoan_muc": "Thuế, phí, lệ phí",
+        "so_tien": 1538880.0
+      },
+      {
+        "khoan_muc": "Chi phí vận tải hàng hóa mua về",
+        "so_tien": 24600000.0
+      },
+      {
+        "khoan_muc": "Chi phí giấy CTN(Nếu có)",
+        "so_tien": 38646843.0
+      },
+      {
+        "khoan_muc": "Chi phí Local change, cước tàu quốc tế",
+        "so_tien": 1947321437.0
+      },
+      {
+        "khoan_muc": "Khấu hao ván gỗ, màng quấn, băng keo, dây dù, tâm vông, dầu máy",
+        "so_tien": 45337144.923076935
+      },
+      {
+        "khoan_muc": "Chi phí hoa hồng giới thiệu bán hàng(nếu có)",
+        "so_tien": 381290000.0
+      },
+      {
+        "khoan_muc": "Chi phí chuyển khoản cấn trừ vào công nợ khách thanh toán",
+        "so_tien": 19209187.950000003
+      },
+      {
+        "khoan_muc": "Lương và các khoản BH trích theo lương phân bổ",
+        "so_tien": 313464061.65999997
+      },
+      {
+        "khoan_muc": "Chi phí tiếp khách",
+        "so_tien": 16798916.0
+      }
+    ],
+    "chi_phi_chung_items": [],
+    "chi_phi_sua_kho": null,
+    "conts": [
+      {
+        "cont": "Cont Thứ 1",
+        "doanh_thu": 4579675259.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 4458311624.0,
+        "dt_trong_nuoc": 121363635.0,
+        "gia_von": 4085439412.45,
+        "loi_nhuan_gop": 494235846.5500002,
+        "chi_phi_cont": 197190488.87420118,
+        "loi_nhuan_tam_tinh": 321602738.675799,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 2",
+        "doanh_thu": 4516784674.0,
+        "dt_xe_may": 4240374708.0,
+        "dt_phu_tung": 276409966.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4123024646.43,
+        "loi_nhuan_gop": 393760027.57,
+        "chi_phi_cont": 249010404.87420118,
+        "loi_nhuan_tam_tinh": 169307007.6957988,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 3",
+        "doanh_thu": 4440420326.0,
+        "dt_xe_may": 3541835616.0,
+        "dt_phu_tung": 898584710.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 3957289243.68,
+        "loi_nhuan_gop": 483131082.32000005,
+        "chi_phi_cont": 215664583.87420118,
+        "loi_nhuan_tam_tinh": 292023884.4457989,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 4",
+        "doanh_thu": 4618209498.0,
+        "dt_xe_may": 1645868523.0,
+        "dt_phu_tung": 2972340975.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4175341349.2,
+        "loi_nhuan_gop": 442868148.8000002,
+        "chi_phi_cont": 199663733.02420118,
+        "loi_nhuan_tam_tinh": 267761801.775799,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 5",
+        "doanh_thu": 5757781976.4,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 5757781976.4,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5063298552.02,
+        "loi_nhuan_gop": 694483424.3799992,
+        "chi_phi_cont": 192177481.8242012,
+        "loi_nhuan_tam_tinh": 526863328.55579793,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 6",
+        "doanh_thu": 6043334878.8,
+        "dt_xe_may": 5367035970.0,
+        "dt_phu_tung": 676298908.8,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5343102990.0,
+        "loi_nhuan_gop": 700231888.8,
+        "chi_phi_cont": 322732102.02420115,
+        "loi_nhuan_tam_tinh": 402057172.7757988,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 7",
+        "doanh_thu": 5992779512.0,
+        "dt_xe_may": 5980304600.0,
+        "dt_phu_tung": 12474912.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5372230648.6,
+        "loi_nhuan_gop": 620548863.4,
+        "chi_phi_cont": 323125690.3318935,
+        "loi_nhuan_tam_tinh": 321980559.0681065,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 8",
+        "doanh_thu": 6228092849.0,
+        "dt_xe_may": 6221852050.0,
+        "dt_phu_tung": 6240799.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5524179595.8,
+        "loi_nhuan_gop": 703913253.2,
+        "chi_phi_cont": 311895396.6618935,
+        "loi_nhuan_tam_tinh": 416575242.53810656,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 9",
+        "doanh_thu": 6966021480.15,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 6966021480.15,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 6238124418.58,
+        "loi_nhuan_gop": 727897061.5699997,
+        "chi_phi_cont": 167102487.66189352,
+        "loi_nhuan_tam_tinh": 585351959.9081062,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 10",
+        "doanh_thu": 4570380494.75,
+        "dt_xe_may": 3598673175.0,
+        "dt_phu_tung": 971707319.75,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4147990895.2,
+        "loi_nhuan_gop": 422389599.54999995,
+        "chi_phi_cont": 173253205.77420118,
+        "loi_nhuan_tam_tinh": 273693779.7757988,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 11",
+        "doanh_thu": 5572596906.0,
+        "dt_xe_may": 5386505700.0,
+        "dt_phu_tung": 186091206.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5115326850.6,
+        "loi_nhuan_gop": 457270055.4,
+        "chi_phi_cont": 176341870.77420118,
+        "loi_nhuan_tam_tinh": 305485570.6257988,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 12",
+        "doanh_thu": 5613972953.6,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 5613972953.6,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5057262730.22,
+        "loi_nhuan_gop": 556710223.3800001,
+        "chi_phi_cont": 155927982.77420118,
+        "loi_nhuan_tam_tinh": 425339626.60579896,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 13",
+        "doanh_thu": 5417772800.0,
+        "dt_xe_may": 5417772800.0,
+        "dt_phu_tung": 0.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5109475430.0,
+        "loi_nhuan_gop": 308297370.0,
+        "chi_phi_cont": 161656685.77420118,
+        "loi_nhuan_tam_tinh": 171198070.22579882,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 14",
+        "doanh_thu": 4806238810.31,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 4806238810.31,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4271001708.71,
+        "loi_nhuan_gop": 535237101.6000004,
+        "chi_phi_cont": 215494638.95000002,
+        "loi_nhuan_tam_tinh": 344299848.65000033,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 15",
+        "doanh_thu": 4779037401.03,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 4779037401.03,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4291754350.61,
+        "loi_nhuan_gop": 487283050.4199996,
+        "chi_phi_cont": 167762607.88,
+        "loi_nhuan_tam_tinh": 344077828.5399996,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 16",
+        "doanh_thu": 3647441844.2,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 3647441844.2,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 3279760434.0,
+        "loi_nhuan_gop": 367681410.1999998,
+        "chi_phi_cont": 137798295.0,
+        "loi_nhuan_tam_tinh": 254440501.1999998,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 17",
+        "doanh_thu": 5016864960.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 5016864960.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4518041426.0,
+        "loi_nhuan_gop": 498823534.0,
+        "chi_phi_cont": 156584316.0,
+        "loi_nhuan_tam_tinh": 367301525.0,
+        "da_phat_sinh": true
+      }
+    ]
+  },
+  "theo_doi_cont_2026": {
+    "source_file": "TheoDoiCont Hang 2026 (updated to Cont 30).xlsx",
+    "summary": {
+      "so_cont_phat_sinh": 13,
+      "tong_doanh_thu": 73599164362.0,
+      "dt_xuat_xe_may": 24381744887.0,
+      "dt_xuat_phu_tung": 48857142924.0,
+      "dt_ban_trong_nuoc": 360276551.0,
+      "tong_gia_von": 65982719085.0,
+      "loi_nhuan_gop": 7616445277.0,
+      "doanh_thu_tai_chinh": 413056968.0,
+      "chi_phi_tai_chinh": 139072549.0,
+      "loi_nhuan_tai_chinh": 273984419.0,
+      "tong_chi_phi_cont": 1651607503.522222,
+      "tong_chi_phi_chung": 1331821649.0,
+      "loi_nhuan_tam_tinh": 4907000543.4777775
+    },
+    "chi_phi_cont_items": [
+      {
+        "khoan_muc": "Chi phí đóng cont, Chi phí thao rả xe, Chi phí quấn hàng",
+        "so_tien": 88739722.22222221
+      },
+      {
+        "khoan_muc": "Chi phí làm thủ tục thông quan, chứng từ xuất khẩu",
+        "so_tien": 117476296.0
+      },
+      {
+        "khoan_muc": "Chi phí keo cont từ kho hảng tàu về kho, từ kho keo ra cảng",
+        "so_tien": 51846296.3
+      },
+      {
+        "khoan_muc": "Chi phí vận tải hàng hóa mua về",
+        "so_tien": 5020000.0
+      },
+      {
+        "khoan_muc": "Chi phí giấy ECTN(Nếu có)",
+        "so_tien": 6876975.0
+      },
+      {
+        "khoan_muc": "Chi phí Local change, cước tàu quốc tế",
+        "so_tien": 1230865990.0
+      },
+      {
+        "khoan_muc": "Chi phí hoa hồng giới thiệu bán hàng(nếu có)",
+        "so_tien": 137302159.46
+      },
+      {
+        "khoan_muc": "Chi phí chuyển khoản cấn trừ vào công nợ khách thanh toán",
+        "so_tien": 13480064.54
+      }
+    ],
+    "chi_phi_chung_items": [
+      {
+        "khoan_muc": "Chi phí CCDC phân bổ",
+        "so_tien": 69234599.0
+      },
+      {
+        "khoan_muc": "Chi phí khấu hao TSCĐ",
+        "so_tien": 18181818.0
+      },
+      {
+        "khoan_muc": "Chi phí dịch vụ mua ngoài",
+        "so_tien": 8566597.0
+      },
+      {
+        "khoan_muc": "Chi phí điện,nước, điện thoại sinh hoạt",
+        "so_tien": 7861835.0
+      },
+      {
+        "khoan_muc": "Thuế, phí, lệ phí",
+        "so_tien": 12281441.0
+      },
+      {
+        "khoan_muc": "Vật liệu đóng cont",
+        "so_tien": 21395301.0
+      },
+      {
+        "khoan_muc": "Chi phí lương",
+        "so_tien": 381771837.0
+      },
+      {
+        "khoan_muc": "Các khoản trịch BHXH",
+        "so_tien": 27974500.0
+      },
+      {
+        "khoan_muc": "Chi phí VPP",
+        "so_tien": 1886000.0
+      },
+      {
+        "khoan_muc": "Chi phí tiếp khách",
+        "so_tien": 11708004.0
+      },
+      {
+        "khoan_muc": "Chi phí thuê kho bãi",
+        "so_tien": 63000000.0
+      },
+      {
+        "khoan_muc": "Chi phí môi giới mặt bằng thuê kho",
+        "so_tien": 200000000.0
+      },
+      {
+        "khoan_muc": "Chi phí phục vụ chuyển kho cũ , sang kho mới",
+        "so_tien": 31728000.0
+      },
+      {
+        "khoan_muc": "Chi phí sửa kho",
+        "so_tien": 470265717.0
+      },
+      {
+        "khoan_muc": "Chi phí phát sinh khác(nếu có)",
+        "so_tien": 5966000.0
+      }
+    ],
+    "chi_phi_sua_kho": {
+      "tong_co_hoa_don": 358375217.0,
+      "tong_khong_hoa_don": 111890500.0,
+      "tong_cong": 470265717.0,
+      "chi_tiet": [
+        {
+          "hang_muc": "Vật liệu xi măng, sắt thép, bạt",
+          "co_hoa_don": 192541882.0,
+          "khong_hoa_don": 88844500.0
+        },
+        {
+          "hang_muc": "Tiền công thợ",
+          "co_hoa_don": 165833335.0,
+          "khong_hoa_don": 0.0
+        },
+        {
+          "hang_muc": "Vận chuyển vật liệu",
+          "co_hoa_don": 0.0,
+          "khong_hoa_don": 23046000.0
+        }
+      ]
+    },
+    "conts": [
+      {
+        "cont": "Cont Thứ 18-PT",
+        "doanh_thu": 6106436773.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 5746160222.0,
+        "dt_trong_nuoc": 360276551.0,
+        "gia_von": 5590909099.0,
+        "loi_nhuan_gop": 515527674.0,
+        "chi_phi_cont": 88101340.0,
+        "loi_nhuan_tam_tinh": 427426334.0,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 19-PT",
+        "doanh_thu": 2088084692.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 2088084692.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 1869643111.0,
+        "loi_nhuan_gop": 218441581.0,
+        "chi_phi_cont": 76249737.0,
+        "loi_nhuan_tam_tinh": 142191844.0,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 20-XE- PT",
+        "doanh_thu": 4405517643.0,
+        "dt_xe_may": 2371841275.0,
+        "dt_phu_tung": 2033676368.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4113196392.0,
+        "loi_nhuan_gop": 292321251.0,
+        "chi_phi_cont": 111826649.0,
+        "loi_nhuan_tam_tinh": 180494602.0,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 21-PT",
+        "doanh_thu": 2363996698.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 2363996698.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 2148936210.0,
+        "loi_nhuan_gop": 215060488.0,
+        "chi_phi_cont": 76475785.0,
+        "loi_nhuan_tam_tinh": 138584703.0,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ22-PT",
+        "doanh_thu": 6091107331.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 6091107331.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5596138712.0,
+        "loi_nhuan_gop": 494968619.0,
+        "chi_phi_cont": 107275996.3,
+        "loi_nhuan_tam_tinh": 387692622.7,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 23-PT",
+        "doanh_thu": 4777543152.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 4777543152.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4303204603.0,
+        "loi_nhuan_gop": 474338549.0,
+        "chi_phi_cont": 113989800.0,
+        "loi_nhuan_tam_tinh": 360348749.0,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 24-XE",
+        "doanh_thu": 7747827472.0,
+        "dt_xe_may": 7747827472.0,
+        "dt_phu_tung": 0.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 7014827376.0,
+        "loi_nhuan_gop": 733000096.0,
+        "chi_phi_cont": 269276008.3488889,
+        "loi_nhuan_tam_tinh": 463724087.6511111,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 25-Xe",
+        "doanh_thu": 7817668950.0,
+        "dt_xe_may": 7817668950.0,
+        "dt_phu_tung": 0.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 6468365753.0,
+        "loi_nhuan_gop": 1349303197.0,
+        "chi_phi_cont": 131708545.81555556,
+        "loi_nhuan_tam_tinh": 1217594651.1844444,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ26-PT",
+        "doanh_thu": 7715350489.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 7715350489.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 7023511343.0,
+        "loi_nhuan_gop": 691839146.0,
+        "chi_phi_cont": 122174188.83555555,
+        "loi_nhuan_tam_tinh": 569664957.1644444,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 27-PT",
+        "doanh_thu": 4665490096.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 4665490096.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 4233546145.0,
+        "loi_nhuan_gop": 431943951.0,
+        "chi_phi_cont": 121902657.77777778,
+        "loi_nhuan_tam_tinh": 310041293.2222222,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 28-PT",
+        "doanh_thu": 9297232815.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 9297232815.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 8423428892.0,
+        "loi_nhuan_gop": 873803923.0,
+        "chi_phi_cont": 136362012.7777778,
+        "loi_nhuan_tam_tinh": 737441910.2222222,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 29-PT",
+        "doanh_thu": 3965122972.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 3965122972.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 3546395365.0,
+        "loi_nhuan_gop": 418727607.0,
+        "chi_phi_cont": 137651697.7777778,
+        "loi_nhuan_tam_tinh": 281075909.2222222,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 30",
+        "doanh_thu": 6557785279.0,
+        "dt_xe_may": 6444407190.0,
+        "dt_phu_tung": 113378089.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 5650616084.0,
+        "loi_nhuan_gop": 907169195.0,
+        "chi_phi_cont": 158613084.8888889,
+        "loi_nhuan_tam_tinh": 748556110.1111112,
+        "da_phat_sinh": true
+      },
+      {
+        "cont": "Cont Thứ 31",
+        "doanh_thu": 0.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 0.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 0.0,
+        "loi_nhuan_gop": 0.0,
+        "chi_phi_cont": 0.0,
+        "loi_nhuan_tam_tinh": 0.0,
+        "da_phat_sinh": false
+      },
+      {
+        "cont": "Cont Thứ 32",
+        "doanh_thu": 0.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 0.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 0.0,
+        "loi_nhuan_gop": 0.0,
+        "chi_phi_cont": 0.0,
+        "loi_nhuan_tam_tinh": 0.0,
+        "da_phat_sinh": false
+      },
+      {
+        "cont": "Cont Thứ 33",
+        "doanh_thu": 0.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 0.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 0.0,
+        "loi_nhuan_gop": 0.0,
+        "chi_phi_cont": 0.0,
+        "loi_nhuan_tam_tinh": 0.0,
+        "da_phat_sinh": false
+      },
+      {
+        "cont": "Cont Thứ 34",
+        "doanh_thu": 0.0,
+        "dt_xe_may": 0.0,
+        "dt_phu_tung": 0.0,
+        "dt_trong_nuoc": 0.0,
+        "gia_von": 0.0,
+        "loi_nhuan_gop": 0.0,
+        "chi_phi_cont": 0.0,
+        "loi_nhuan_tam_tinh": 0.0,
+        "da_phat_sinh": false
       }
     ]
   },
@@ -97,24 +4566,14 @@
   },
   "data_gaps": [
     {
-      "hang_muc": "Báo cáo KQKD / Doanh thu / Chi phí / Lợi nhuận",
+      "hang_muc": "Bảng Cân đối kế toán & Lưu chuyển tiền tệ năm 2026",
       "trang_thai": "Chưa có số liệu thực tế",
-      "ghi_chu": "Chưa có file Excel/BCQT trong DATA/"
+      "ghi_chu": "Năm 2026 hiện có Báo cáo KQKD theo từng Cont đến Cont 30 (chưa có Bảng CĐKT 2026)"
     },
     {
-      "hang_muc": "Tờ khai xuất khẩu / Hóa đơn / Bảng kê chi tiết hoàn thuế Q2/2025–Q3/2026",
-      "trang_thai": "Chưa có số liệu thực tế",
-      "ghi_chu": "Hiện chỉ có Quyết định hoàn thuế số 10827/QĐ-TCS26-KDT (IMG_3479.JPG)"
-    },
-    {
-      "hang_muc": "Công nợ nội bộ & Công nợ khách hàng / Nhà cung cấp",
-      "trang_thai": "Chưa có số liệu thực tế",
-      "ghi_chu": "Chưa có file đối chiếu công nợ trong DATA/"
-    },
-    {
-      "hang_muc": "Tồn kho, Nhập xuất khẩu & Nhân sự / Tiền lương",
-      "trang_thai": "Chưa có số liệu thực tế",
-      "ghi_chu": "Chưa có dữ liệu kho vận và bảng lương trong DATA/"
+      "hang_muc": "Cont 31–34 năm 2026",
+      "trang_thai": "Chưa phát sinh / Đang để 0",
+      "ghi_chu": "Trong TheoDoiCont Hang 2026 (updated to Cont 30).xlsx, các cột Cont 31–34 đang bằng 0"
     }
   ]
 }

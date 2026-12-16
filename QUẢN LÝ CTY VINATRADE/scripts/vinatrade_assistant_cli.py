@@ -3,6 +3,8 @@
 CLI Assistant for Công ty TNHH Xuất Nhập Khẩu Vinatrade.
 Usage:
   python3 scripts/vinatrade_assistant_cli.py "Tổng quan"
+  python3 scripts/vinatrade_assistant_cli.py "BCTC 2025"
+  python3 scripts/vinatrade_assistant_cli.py "Cont 2026"
   python3 scripts/vinatrade_assistant_cli.py --interactive
 """
 
@@ -31,87 +33,73 @@ def answer_query(kb: dict, query: str) -> str:
     q = norm(query)
     d = kb["data"]
     meta = d["metadata"]
+    tk = d.get("tong_hop_kqkd", {})
     qds = d.get("hoan_thue_gtgt", [])
     qd = qds[0] if qds else None
 
-    if "chua co" in q or "thieu" in q or "kqkd" in q or "doanh thu" in q or "cong no" in q or "ton kho" in q or "luong" in q:
+    if "cont" in q or "2026" in q:
+        c26 = d.get("theo_doi_cont_2026")
+        if not c26:
+            return "Chưa có dữ liệu TheoDoiCont 2026."
+        s = c26["summary"]
         lines = [
-            f"[TRẠNG THÁI DỮ LIỆU CHƯA CÓ TRONG DATA/ — {meta['short_name'].upper()}]",
+            f"[KQKD NĂM 2026 ĐẾN CONT 30 — {meta['company']}]",
+            f"  - Số cont phát sinh: {s['so_cont_phat_sinh']} cont (Cont 18–30; Cont 31–34 = 0)",
+            f"  - Tổng doanh thu: {fmt_vnd(s['tong_doanh_thu'])} (Xe máy: {fmt_vnd(s['dt_xuat_xe_may'])} | Phụ tùng: {fmt_vnd(s['dt_xuat_phu_tung'])} | Trong nước: {fmt_vnd(s['dt_ban_trong_nuoc'])})",
+            f"  - Tổng giá vốn: {fmt_vnd(s['tong_gia_von'])} | Lợi nhuận gộp: {fmt_vnd(s['loi_nhuan_gop'])}",
+            f"  - Lợi nhuận tài chính: {fmt_vnd(s['loi_nhuan_tai_chinh'])}",
+            f"  - Chi phí trực tiếp từng cont: {fmt_vnd(s['tong_chi_phi_cont'])} | Chi phí chung: {fmt_vnd(s['tong_chi_phi_chung'])}",
+            f"  - Lợi nhuận tạm tính 2026: {fmt_vnd(s['loi_nhuan_tam_tinh'])}",
         ]
-        for gap in d.get("data_gaps", []):
-            lines.append(f"  - {gap['hang_muc']}: {gap['trang_thai']} ({gap['ghi_chu']})")
+        for c in c26["conts"]:
+            if c["da_phat_sinh"]:
+                lines.append(f"    * {c['cont']}: DT {fmt_vnd(c['doanh_thu'])} | LN Gộp {fmt_vnd(c['loi_nhuan_gop'])} | LN Tạm tính {fmt_vnd(c['loi_nhuan_tam_tinh'])}")
         return "\n".join(lines)
 
-    if "tep" in q or "file" in q or "danh muc" in q or "data/" in q or "nguon" in q:
-        inv = d["data_inventory"]
-        lines = [f"[DANH MỤC TỆP NGUỒN TRONG DATA/ ({inv['total_source_files']} tệp)]"]
-        for f in inv["files"]:
-            lines.append(f"  - {f['relative_path']} ({f['size_bytes']:,} bytes)")
-        return "\n".join(lines)
-
-    if "ngan hang" in q or "tai khoan" in q or "stk" in q or "chuyen khoan" in q or "techcombank" in q:
-        bank = meta["bank_account"]
+    if "2025" in q or "bctc" in q or "3 so" in q:
+        qt = d.get("bctc_2025", {}).get("QT", {}).get("summary", {})
+        tc = d.get("bctc_2025", {}).get("TC", {}).get("summary", {})
+        nb = d.get("bctc_2025", {}).get("NB", {}).get("summary", {})
         return "\n".join(
             [
-                f"[TÀI KHOẢN NGÂN HÀNG NHẬN HOÀN THUẾ — {meta['company']}]",
-                f"  - Chủ tài khoản: {bank['account_holder']}",
-                f"  - Số tài khoản: {bank['account_number']}",
-                f"  - Ngân hàng: {bank['bank_name']}",
-                "  - Hình thức hoàn trả: Chuyển khoản (Theo QĐ 10827/QĐ-TCS26-KDT)",
+                f"[ĐỐI CHIẾU BCTC NĂM 2025 (QT = TC + NB) — {meta['company']}]",
+                f"  - Doanh thu thuần: QT={fmt_vnd(qt.get('doanh_thu_thuan'))} | TC={fmt_vnd(tc.get('doanh_thu_thuan'))} | NB={fmt_vnd(nb.get('doanh_thu_thuan'))}",
+                f"  - Giá vốn hàng bán: QT={fmt_vnd(qt.get('gia_von'))} | TC={fmt_vnd(tc.get('gia_von'))} | NB={fmt_vnd(nb.get('gia_von'))}",
+                f"  - Lợi nhuận gộp: QT={fmt_vnd(qt.get('loi_nhuan_gop'))} | TC={fmt_vnd(tc.get('loi_nhuan_gop'))} | NB={fmt_vnd(nb.get('loi_nhuan_gop'))}",
+                f"  - Chi phí BH + QLDN: QT={fmt_vnd(qt.get('chi_phi_ban_hang', 0) + qt.get('chi_phi_qldn', 0))} | TC={fmt_vnd(tc.get('chi_phi_ban_hang', 0) + tc.get('chi_phi_qldn', 0))} | NB={fmt_vnd(nb.get('chi_phi_ban_hang', 0) + nb.get('chi_phi_qldn', 0))}",
+                f"  - Lợi nhuận sau thuế: QT={fmt_vnd(qt.get('loi_nhuan_sau_thue'))} | TC={fmt_vnd(tc.get('loi_nhuan_sau_thue'))} | NB={fmt_vnd(nb.get('loi_nhuan_sau_thue'))}",
+                f"  - Tổng tài sản (31/12/2025): QT={fmt_vnd(qt.get('tong_tai_san'))} | Nợ phải trả={fmt_vnd(qt.get('no_phai_tra'))} | VCSH={fmt_vnd(qt.get('von_chu_so_huu'))}",
             ]
         )
 
-    if "can cu" in q or "phap ly" in q or "nghi dinh" in q or "nguoi ky" in q or "thi hanh" in q or "dieu 2" in q:
+    if "hoan thue" in q or "10827" in q or "gtgt" in q:
         if not qd:
-            return "Chưa có dữ liệu Quyết định hoàn thuế trong DATA/."
-        lines = [
-            f"[CĂN CỨ PHÁP LÝ & HIỆU LỰC — {qd['so_quyet_dinh']}]",
-            f"  - Cơ quan ban hành: {qd['co_quan_ban_hanh']}",
-            f"  - Người ký: {qd['nguoi_ky']}",
-            f"  - Đơn vị đề nghị: {qd['don_vi_de_nghi']}",
-            f"  - Hiệu lực: {qd['hieu_luc_va_thi_hanh']['hieu_luc']}",
-            "  - Căn cứ pháp lý:",
-        ]
-        for cc in qd["can_cu_phap_ly"]:
-            lines.append(f"    * {cc}")
-        return "\n".join(lines)
-
-    if "hoan thue" in q or "10827" in q or "tieu muc" in q or "ky hoan" in q or "gtgt" in q or "ho so" in q:
-        if not qd:
-            return "Chưa có dữ liệu Quyết định hoàn thuế trong DATA/."
+            return "Chưa có dữ liệu Quyết định hoàn thuế."
         d1 = qd["dieu_1_chi_tiet"]
         hs = qd["ho_so_hoan_thue"]
         ht = qd["hinh_thuc_hoan_tra"]
         return "\n".join(
             [
                 f"[QUYẾT ĐỊNH HOÀN THUẾ GTGT — {qd['so_quyet_dinh']}]",
-                f"  - Ngày ban hành: {qd['ngay_ban_hanh_text']}",
-                f"  - Cơ quan ban hành: {qd['co_quan_ban_hanh']}",
-                f"  - Mã hồ sơ: {hs['ma_ho_so']} | Giấy đề nghị: {hs['so_giay_de_nghi']} ({hs['ngay_giay_de_nghi_text']})",
-                f"  - Người nộp thuế: {d1['nguoi_nop_thue']} (MST: {d1['ma_so_thue']})",
-                f"  - Địa chỉ: {d1['dia_chi']}",
+                f"  - Ngày ban hành: {qd['ngay_ban_hanh_text']} | Cơ quan: {qd['co_quan_ban_hanh']}",
+                f"  - Mã hồ sơ: {hs['ma_ho_so']} | Giấy đề nghị: {hs['so_giay_de_nghi']}",
                 f"  - Kỳ hoàn: Q2/2025-Q3/2026 | Tiểu mục: 7551",
-                f"  - Số tiền được hoàn: {fmt_vnd(d1['tong_tien_hoan_vnd'])} ({d1['tong_tien_hoan_bang_chu']})",
-                f"  - Trường hợp: Hoàn thuế GTGT đối với trường hợp XK theo Điều 29 Nghị định 181/NĐ-CP ngày 01/07/2025",
-                f"  - Hình thức: {ht['phuong_thuc']} — STK {ht['so_tai_khoan']} tại {ht['ngan_hang']}",
-                f"  - Nguồn chứng từ: {qd['source_file']}",
+                f"  - Số tiền được hoàn: {fmt_vnd(d1['tong_tien_hoan_vnd'])}",
+                f"  - STK nhận tiền: {ht['so_tai_khoan']} tại {ht['ngan_hang']}",
             ]
         )
 
-    # Default: Tổng quan Vinatrade
-    tong = d["tong_hop_hoan_thue"]
-    inv = d["data_inventory"]
-    bank = meta["bank_account"]
-    lines = [
-        f"[TỔNG QUAN DỮ LIỆU — {meta['company']}]",
-        f"  - Mã số thuế: {meta['tax_id']}",
-        f"  - Địa chỉ: {meta['address']}",
-        f"  - Ngân hàng nhận hoàn thuế: STK {bank['account_number']} — {bank['bank_name']}",
-        f"  - Số tệp nguồn trong DATA/: {inv['total_source_files']} tệp ({', '.join(meta['source_files'])})",
-        f"  - Quyết định hoàn thuế đã ghi nhận: {tong['so_quyet_dinh']} QĐ — Tổng tiền hoàn: {fmt_vnd(tong['tong_tien_duoc_hoan_vnd'])}",
-        "  - Lưu ý Zero-Assumption: Chưa có dữ liệu KQKD, công nợ, tồn kho hoặc bảng lương trong DATA/.",
-    ]
-    return "\n".join(lines)
+    # Default: Tổng quan KQKD 2025-2026 + Hoàn thuế
+    tong_ht = d.get("tong_hop_hoan_thue", {})
+    return "\n".join(
+        [
+            f"[TỔNG HỢP KQKD — {meta['company']} (MST: {meta['tax_id']})]",
+            f"  - Năm 2025 (BCTC QT & Cont 1–17): DT {fmt_vnd(tk.get('doanh_thu_2025_qt'))} | LNST {fmt_vnd(tk.get('loi_nhuan_2025_qt'))}",
+            f"  - Năm 2026 (Cont 18–30): DT {fmt_vnd(tk.get('doanh_thu_2026_den_cont_30'))} | LN tạm tính {fmt_vnd(tk.get('loi_nhuan_tam_tinh_2026'))}",
+            f"  - Lũy kế 2025–2026 ({tk.get('tong_so_cont', 0)} Cont): DT {fmt_vnd(tk.get('tong_doanh_thu_luy_ke'))} | LN {fmt_vnd(tk.get('tong_loi_nhuan_luy_ke'))}",
+            f"  - Hoàn thuế GTGT (QĐ 10827/QĐ-TCS26-KDT): {fmt_vnd(tong_ht.get('tong_tien_duoc_hoan_vnd'))}",
+        ]
+    )
 
 
 def main() -> None:

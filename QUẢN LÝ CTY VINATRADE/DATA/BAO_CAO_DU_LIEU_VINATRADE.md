@@ -2,45 +2,39 @@
 
 - **Mã số thuế:** `3703318842`
 - **Địa chỉ:** 192 Nguyễn Trãi, Phường Dĩ An, TP Hồ Chí Minh
-- **Tài khoản nhận hoàn thuế:** `37386666` — Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam - Chi nhánh Chợ Lớn
-- **Thời điểm quét & trích xuất:** `2026-12-16T10:06:20.794772+00:00`
-- **Số tệp nguồn trong `DATA/`:** `1` tệp
-- **Nguyên tắc:** Zero-Assumption (Chỉ ghi nhận 100% thông tin trích xuất trực tiếp từ `DATA/`).
+- **Tài khoản ngân hàng nhận hoàn thuế:** `37386666` — Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam - Chi nhánh Chợ Lớn
+- **Thời điểm quét & trích xuất:** `2026-12-16T10:18:00.470762+00:00`
+- **Số tệp nguồn:** `6` tệp
 
-## 1. Danh mục tệp nguồn trong `DATA/`
+## 1. Tổng hợp KQKD Lũy kế 2025 – 2026 (đến Cont 30)
 
-| STT | Tệp nguồn | Loại | Dung lượng (bytes) |
-| :---: | :--- | :---: | ---: |
-| 1 | `DATA/IMG_3479.JPG` | `.jpg` | 118,849 |
+| Kỳ báo cáo | Số Cont | Doanh thu thuần | Lợi nhuận (QT / Tạm tính) |
+| :--- | :---: | ---: | ---: |
+| **Năm 2025 (BCTC QT & Cont 1–17)** | 17 | 88,567,406,624 đ | **5,789,360,446 đ** |
+| **Năm 2026 (Cont 18–30)** | 13 | 73,599,164,362 đ | **4,907,000,543 đ** |
+| **Tổng lũy kế (2025 + 2026)** | **30** | **162,166,570,986 đ** | **10,696,360,989 đ** |
 
-## 2. Hồ sơ Quyết định Hoàn thuế GTGT đã ghi nhận
+## 2. Đối chiếu 3 Sổ BCTC Năm 2025 (`QT` = `TC` + `NB`)
 
-- **Tổng số quyết định:** `1`
-- **Tổng số tiền được hoàn:** **15,485,492,909 đ**
+| Chỉ tiêu | Sổ Quản trị (`QT`) | Sổ Tài chính (`TC`) | Sổ Nội bộ (`NB`) |
+| :--- | ---: | ---: | ---: |
+| Doanh thu thuần | 88,567,406,624 đ | 88,567,406,624 đ | 0 đ |
+| Giá vốn hàng bán | 79,672,644,684 đ | 78,399,865,684 đ | 1,272,779,000 đ |
+| Lợi nhuận gộp | 8,894,761,939 đ | 10,167,540,939 đ | -1,272,779,000 đ |
+| Chi phí bán hàng | 3,312,669,710 đ | 2,742,371,710 đ | 570,298,000 đ |
+| Chi phí QLDN | 241,082,176 đ | 85,418,876 đ | 155,663,300 đ |
+| **Lợi nhuận sau thuế** | **5,789,360,446 đ** | **7,757,730,825 đ** | **-1,968,370,379 đ** |
+| Tổng Tài sản (31/12/2025) | 28,262,796,463 đ | 28,203,362,842 đ | 59,433,621 đ |
+| Vốn chủ sở hữu (31/12/2025) | 19,574,852,446 đ | 20,307,730,825 đ | -732,878,379 đ |
 
-### Quyết định số `10827/QĐ-TCS26-KDT` (Dĩ An, ngày 11 tháng 12 năm 2026)
+## 3. Kết quả Kinh doanh Năm 2026 (Cont 18 – Cont 30)
 
-| Hạng mục | Thông tin trích xuất gốc |
-| :--- | :--- |
-| Cơ quan ban hành | Thuế cơ sở 26 Thành phố Hồ Chí Minh (Thuế Thành phố Hồ Chí Minh) |
-| Người ký | Trần Văn Quí — KT. Trưởng Thuế cơ sở, Phó Trưởng Thuế cơ sở |
-| Đơn vị đề nghị | Tổ trưởng Tổ kiểm tra 1 |
-| Mã hồ sơ hoàn thuế | `10820260041636823` |
-| Giấy đề nghị hoàn trả | `012026/GĐN-VNATRADE` (ngày 30 tháng 10 năm 2026) |
-| Người nộp thuế | CÔNG TY TNHH XUẤT NHẬP KHẨU VINATRADE (MST: `3703318842`) |
-| Địa chỉ | 192 Nguyễn Trãi, Phường Dĩ An, TP Hồ Chí Minh |
-| Kỳ hoàn thuế | `Q2/2025-Q3/2026` |
-| Tiểu mục | `7551` |
-| Số tiền được hoàn | **15,485,492,909 đ** (*Mười lăm tỷ bốn trăm tám mươi lăm triệu bốn trăm chín mươi hai nghìn chín trăm linh chín đồng*) |
-| Trường hợp hoàn thuế | Hoàn thuế GTGT đối với trường hợp XK theo Điều 29 Nghị định 181/NĐ-CP ngày 01/07/2025 |
-| Hình thức hoàn trả | Chuyển khoản — STK `37386666` tại Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam - Chi nhánh Chợ Lớn |
-| Nguồn chứng từ | `DATA/IMG_3479.JPG` |
+- **Doanh thu:** 73,599,164,362 đ (Xe máy: 24,381,744,887 đ • Phụ tùng: 48,857,142,924 đ • Trong nước: 360,276,551 đ)
+- **Giá vốn:** 65,982,719,085 đ • **Lợi nhuận gộp:** 7,616,445,277 đ
+- **Lợi nhuận tài chính:** 273,984,419 đ
+- **Chi phí trực tiếp Cont:** 1,651,607,504 đ • **Chi phí chung:** 1,331,821,649 đ
+- **Lợi nhuận tạm tính 2026:** **4,907,000,543 đ**
 
-## 3. Các hạng mục chưa có dữ liệu trong `DATA/` (Zero-Assumption)
+## 4. Hồ sơ Hoàn thuế GTGT (`QĐ 10827/QĐ-TCS26-KDT`)
 
-| Hạng mục | Trạng thái | Ghi chú |
-| :--- | :--- | :--- |
-| Báo cáo KQKD / Doanh thu / Chi phí / Lợi nhuận | Chưa có số liệu thực tế | Chưa có file Excel/BCQT trong DATA/ |
-| Tờ khai xuất khẩu / Hóa đơn / Bảng kê chi tiết hoàn thuế Q2/2025–Q3/2026 | Chưa có số liệu thực tế | Hiện chỉ có Quyết định hoàn thuế số 10827/QĐ-TCS26-KDT (IMG_3479.JPG) |
-| Công nợ nội bộ & Công nợ khách hàng / Nhà cung cấp | Chưa có số liệu thực tế | Chưa có file đối chiếu công nợ trong DATA/ |
-| Tồn kho, Nhập xuất khẩu & Nhân sự / Tiền lương | Chưa có số liệu thực tế | Chưa có dữ liệu kho vận và bảng lương trong DATA/ |
+- **Tổng số tiền được hoàn:** **15,485,492,909 đ** (Kỳ hoàn: `Q2/2025-Q3/2026`, Tiểu mục `7551`).

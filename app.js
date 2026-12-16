@@ -20,12 +20,12 @@
       'Đối chiếu công nợ nội bộ Ô Tô Hoàng Cầu <-> TMHC tháng 10/2026'
     ],
     vinatrade: [
-      'Tổng quan dữ liệu hiện có của Công ty TNHH Xuất Nhập Khẩu Vinatrade',
-      'Chi tiết Quyết định hoàn thuế GTGT số 10827/QĐ-TCS26-KDT',
-      'Thông tin tài khoản ngân hàng nhận hoàn thuế của Vinatrade',
-      'Các căn cứ pháp lý và mã hồ sơ hoàn thuế Q2/2025–Q3/2026',
-      'Danh mục các tệp nguồn hiện có trong thư mục DATA/',
-      'Những dữ liệu nào của Vinatrade hiện chưa có trong DATA/?'
+      'Tổng hợp KQKD Vinatrade lũy kế 2025 – 2026 (đến Cont 30)',
+      'Đối chiếu BCTC Năm 2025: Sổ Quản trị (QT), Tài chính (TC) và Nội bộ (NB)',
+      'Chi tiết KQKD Năm 2026 từng Cont (Cont 18 đến Cont 30)',
+      'Cơ cấu Chi phí Cont, Chi phí chung & Chi phí sửa kho 2026',
+      'Bảng Cân đối kế toán & Lưu chuyển tiền tệ Vinatrade năm 2025',
+      'Chi tiết Quyết định hoàn thuế GTGT số 10827/QĐ-TCS26-KDT (15,49 tỷ)'
     ]
   };
 
@@ -153,15 +153,13 @@
   function getActiveAgent() {
     if (activeCompany === 'vinatrade') {
       const vd = kb.vinatrade_data || {};
-      const meta = vd.metadata || {};
-      const tong = vd.tong_hop_hoan_thue || {};
-      const inv = vd.data_inventory || {};
-      const bank = meta.bank_account || {};
+      const tk = vd.tong_hop_kqkd || {};
+      const tongHt = vd.tong_hop_hoan_thue || {};
       cards = [
-        { label: 'Hoàn thuế GTGT QĐ 10827', value: fmtBillion(tong.tong_tien_duoc_hoan_vnd), cls: 'positive', sub: 'Kỳ hoàn: Q2/2025–Q3/2026' },
-        { label: 'Mã số thuế', value: meta.tax_id || '3703318842', sub: '192 Nguyễn Trãi, Dĩ An' },
-        { label: 'STK nhận hoàn thuế', value: bank.account_number || '37386666', sub: 'Techcombank CN Chợ Lớn' },
-        { label: 'Tệp nguồn DATA/', value: `${inv.total_source_files || 0} tệp`, sub: 'IMG_3479.JPG • Chưa có KQKD' }
+        { label: 'DT 2025 (17 Cont)', value: fmtBillion(tk.doanh_thu_2025_qt), sub: `LNST: ${fmtBillion(tk.loi_nhuan_2025_qt)} (QT)` },
+        { label: 'DT 2026 (Cont 18–30)', value: fmtBillion(tk.doanh_thu_2026_den_cont_30), sub: `${tk.so_cont_2026 || 0} Cont đã xuất` },
+        { label: 'LN tạm tính 2026', value: fmtBillion(tk.loi_nhuan_tam_tinh_2026), cls: (tk.loi_nhuan_tam_tinh_2026 || 0) >= 0 ? 'positive' : 'negative', sub: `Lũy kế 2 năm: ${fmtBillion(tk.tong_loi_nhuan_luy_ke)}` },
+        { label: 'Hoàn thuế GTGT 10827', value: fmtBillion(tongHt.tong_tien_duoc_hoan_vnd), cls: 'positive', sub: 'Kỳ Q2/2025–Q3/2026' }
       ];
     } else if (activeCompany === 'oto_hoang_cau') {
       return {
@@ -206,15 +204,13 @@
     let cards = [];
     if (activeCompany === 'vinatrade') {
       const vd = kb.vinatrade_data || {};
-      const meta = vd.metadata || {};
-      const tong = vd.tong_hop_hoan_thue || {};
-      const inv = vd.data_inventory || {};
-      const bank = meta.bank_account || {};
+      const tk = vd.tong_hop_kqkd || {};
+      const tongHt = vd.tong_hop_hoan_thue || {};
       cards = [
-        { label: 'Hoàn thuế GTGT QĐ 10827', value: fmtBillion(tong.tong_tien_duoc_hoan_vnd), cls: 'positive', sub: 'Kỳ hoàn: Q2/2025–Q3/2026' },
-        { label: 'Mã số thuế', value: meta.tax_id || '3703318842', sub: '192 Nguyễn Trãi, Dĩ An' },
-        { label: 'STK nhận hoàn thuế', value: bank.account_number || '37386666', sub: 'Techcombank CN Chợ Lớn' },
-        { label: 'Tệp nguồn DATA/', value: `${inv.total_source_files || 0} tệp`, sub: 'IMG_3479.JPG • Chưa có KQKD' }
+        { label: 'DT 2025 (17 Cont)', value: fmtBillion(tk.doanh_thu_2025_qt), sub: `LNST: ${fmtBillion(tk.loi_nhuan_2025_qt)} (QT)` },
+        { label: 'DT 2026 (Cont 18–30)', value: fmtBillion(tk.doanh_thu_2026_den_cont_30), sub: `${tk.so_cont_2026 || 0} Cont đã xuất` },
+        { label: 'LN tạm tính 2026', value: fmtBillion(tk.loi_nhuan_tam_tinh_2026), cls: (tk.loi_nhuan_tam_tinh_2026 || 0) >= 0 ? 'positive' : 'negative', sub: `Lũy kế 2 năm: ${fmtBillion(tk.tong_loi_nhuan_luy_ke)}` },
+        { label: 'Hoàn thuế GTGT 10827', value: fmtBillion(tongHt.tong_tien_duoc_hoan_vnd), cls: 'positive', sub: 'Kỳ Q2/2025–Q3/2026' }
       ];
     } else if (activeCompany === 'oto_hoang_cau') {
       const s9 = kb.oto_data?.bcqt_2026?.summary_9m || {};
@@ -294,7 +290,7 @@
       activeModule === 'oto'
         ? 'Nguồn: Thư mục QUẢN LÝ CONG TY OTO HOÀNG CẦU (9T/2026)'
         : activeModule === 'vinatrade'
-          ? 'Nguồn: Thư mục QUẢN LÝ CTY VINATRADE/DATA (MST: 3703318842)'
+          ? 'Nguồn: QUẢN LÝ CTY VINATRADE (BCTC 2025 QT/TC/NB • Cont 1–30 • QĐ 10827)'
           : 'Nguồn: Thư mục QUẢN LÝ CTY TMDV HOÀNG CẦU (Bao gồm Xanh 365 • T9–T10/2026)';
     el.activeAgentMeta.textContent = modLabel;
   }
@@ -896,22 +892,107 @@
     const d = kb.vinatrade_data;
     if (!d) return 'Chưa có dữ liệu Công ty TNHH Xuất Nhập Khẩu Vinatrade trong `chatbot_kb.json`.';
     const meta = d.metadata;
+    const tk = d.tong_hop_kqkd || {};
     const qds = d.hoan_thue_gtgt || [];
     const qd = qds[0];
 
-    if (q.includes('chua co') || q.includes('thieu') || q.includes('kqkd') || q.includes('doanh thu') || q.includes('cong no') || q.includes('ton kho') || q.includes('luong')) {
-      let out = `### Trạng thái Dữ liệu chưa có trong \`DATA/\` — ${meta.company}\n\n`;
+    // 1. Chi phí Cont, Chi phí chung & Chi phí sửa kho 2026
+    if (q.includes('sua kho') || q.includes('chi phi chung') || q.includes('chi phi cont') || (q.includes('chi phi') && q.includes('2026'))) {
+      const c26 = d.theo_doi_cont_2026;
+      if (!c26) return 'Chưa có dữ liệu TheoDoiCont 2026.';
+      let out = `### Cơ cấu Chi phí Năm 2026 (Cont 18 – Cont 30) — ${meta.company}\n\n`;
+      out += `- **Tổng Chi phí trực tiếp từng Cont (VII):** **${fmtVnd(c26.summary.tong_chi_phi_cont)}**\n`;
+      out += `- **Tổng Chi phí chung (VIII):** **${fmtVnd(c26.summary.tong_chi_phi_chung)}**\n\n`;
+      out += `#### Chi phí trực tiếp từng Cont\n| Khoản mục | Số tiền |\n|---|---:|\n`;
+      (c26.chi_phi_cont_items || []).forEach((it) => { out += `| ${it.khoan_muc} | ${fmtVnd(it.so_tien)} |\n`; });
+      out += `\n#### Chi phí chung năm 2026\n| Khoản mục | Số tiền |\n|---|---:|\n`;
+      (c26.chi_phi_chung_items || []).forEach((it) => { out += `| ${it.khoan_muc} | ${fmtVnd(it.so_tien)} |\n`; });
+      if (c26.chi_phi_sua_kho) {
+        const sk = c26.chi_phi_sua_kho;
+        out += `\n#### Chi tiết Chi phí Sửa kho (Tổng: **${fmtVnd(sk.tong_cong)}**)\n`;
+        out += `| Hạng mục | Có hóa đơn | Không có hóa đơn |\n|---|---:|---:|\n`;
+        sk.chi_tiet.forEach((r) => { out += `| ${r.hang_muc} | ${fmtVnd(r.co_hoa_don)} | ${fmtVnd(r.khong_hoa_don)} |\n`; });
+      }
+      return out;
+    }
+
+    // 2. Chi tiết Cont 2026 (Cont 18 - 30)
+    if (q.includes('cont') || q.includes('2026')) {
+      const c26 = d.theo_doi_cont_2026;
+      if (!c26) return 'Chưa có dữ liệu TheoDoiCont 2026.';
+      const s = c26.summary;
+      let out = `### KQKD Năm 2026 theo từng Cont (Cont 18 – Cont 30) — ${meta.company}\n\n`;
+      out += `- **Nguồn:** \`${c26.source_file}\` (${s.so_cont_phat_sinh} cont đã phát sinh; Cont 31–34 đang bằng 0)\n`;
+      out += `- **Tổng Doanh thu:** **${fmtVnd(s.tong_doanh_thu)}** (Xe máy: ${fmtVnd(s.dt_xuat_xe_may)} • Phụ tùng: ${fmtVnd(s.dt_xuat_phu_tung)} • Trong nước: ${fmtVnd(s.dt_ban_trong_nuoc)})\n`;
+      out += `- **Giá vốn:** ${fmtVnd(s.tong_gia_von)} • **Lợi nhuận gộp:** **${fmtVnd(s.loi_nhuan_gop)}**\n`;
+      out += `- **LN Tài chính:** ${fmtVnd(s.loi_nhuan_tai_chinh)} • **CP từng Cont:** ${fmtVnd(s.tong_chi_phi_cont)} • **CP chung:** ${fmtVnd(s.tong_chi_phi_chung)}\n`;
+      out += `- **Lợi nhuận tạm tính 2026:** **${fmtVnd(s.loi_nhuan_tam_tinh)}**\n\n`;
+      out += `| Cont | Doanh thu | Giá vốn | LN Gộp | Chi phí Cont | LN Tạm tính |\n|---|---:|---:|---:|---:|---:|\n`;
+      c26.conts.filter((c) => c.da_phat_sinh).forEach((c) => {
+        out += `| **${c.cont}** | ${fmtVnd(c.doanh_thu)} | ${fmtVnd(c.gia_von)} | ${fmtVnd(c.loi_nhuan_gop)} | ${fmtVnd(c.chi_phi_cont)} | **${fmtVnd(c.loi_nhuan_tam_tinh)}** |\n`;
+      });
+      return out;
+    }
+
+    // 3. Bảng Cân đối kế toán & Lưu chuyển tiền tệ 2025
+    if (q.includes('cdkt') || q.includes('can doi') || q.includes('lctt') || q.includes('luu chuyen') || q.includes('tai san') || q.includes('ton kho') || q.includes('cong no')) {
+      const qt = d.bctc_2025?.QT?.summary;
+      const tc = d.bctc_2025?.TC?.summary;
+      const nb = d.bctc_2025?.NB?.summary;
+      if (!qt) return 'Chưa có dữ liệu BCTC 2025.';
+      let out = `### Bảng Cân đối kế toán & Lưu chuyển tiền tệ tại 31/12/2025 — ${meta.company}\n\n`;
+      out += `| Chỉ tiêu | Sổ Quản trị (QT) | Sổ Tài chính (TC) | Sổ Nội bộ (NB) |\n|---|---:|---:|---:|\n`;
+      out += `| **Tổng Tài sản** | **${fmtVnd(qt.tong_tai_san)}** | ${fmtVnd(tc?.tong_tai_san)} | ${fmtVnd(nb?.tong_tai_san)} |\n`;
+      out += `| Tiền & tương đương tiền | ${fmtVnd(qt.tien_cuoi_ky)} | ${fmtVnd(tc?.tien_cuoi_ky)} | ${fmtVnd(nb?.tien_cuoi_ky)} |\n`;
+      out += `| Phải thu ngắn hạn | ${fmtVnd(qt.phai_thu_ngan_han)} | ${fmtVnd(tc?.phai_thu_ngan_han)} | ${fmtVnd(nb?.phai_thu_ngan_han)} |\n`;
+      out += `| Hàng tồn kho | ${fmtVnd(qt.hang_ton_kho)} | ${fmtVnd(tc?.hang_ton_kho)} | ${fmtVnd(nb?.hang_ton_kho)} |\n`;
+      out += `| Thuế GTGT được khấu trừ | ${fmtVnd(qt.thue_gtgt_duoc_khau_tru)} | ${fmtVnd(tc?.thue_gtgt_duoc_khau_tru)} | ${fmtVnd(nb?.thue_gtgt_duoc_khau_tru)} |\n`;
+      out += `| **Nợ phải trả** | **${fmtVnd(qt.no_phai_tra)}** | ${fmtVnd(tc?.no_phai_tra)} | ${fmtVnd(nb?.no_phai_tra)} |\n`;
+      out += `| Người mua trả tiền trước | ${fmtVnd(qt.nguoi_mua_tra_tien_truoc)} | ${fmtVnd(tc?.nguoi_mua_tra_tien_truoc)} | ${fmtVnd(nb?.nguoi_mua_tra_tien_truoc)} |\n`;
+      out += `| **Vốn chủ sở hữu** | **${fmtVnd(qt.von_chu_so_huu)}** | ${fmtVnd(tc?.von_chu_so_huu)} | ${fmtVnd(nb?.von_chu_so_huu)} |\n`;
+      out += `| Vốn góp CSH | ${fmtVnd(qt.von_gop)} | ${fmtVnd(tc?.von_gop)} | ${fmtVnd(nb?.von_gop)} |\n`;
+      out += `| LNST chưa phân phối | ${fmtVnd(qt.lnst_chua_phan_phoi)} | ${fmtVnd(tc?.lnst_chua_phan_phoi)} | ${fmtVnd(nb?.lnst_chua_phan_phoi)} |\n`;
+      out += `| LCTT thuần HĐKD | ${fmtVnd(qt.lctt_hdkd)} | ${fmtVnd(tc?.lctt_hdkd)} | ${fmtVnd(nb?.lctt_hdkd)} |\n`;
+      out += `| LCTT thuần HĐTC | ${fmtVnd(qt.lctt_hdtc)} | ${fmtVnd(tc?.lctt_hdtc)} | ${fmtVnd(nb?.lctt_hdtc)} |\n`;
+      return out;
+    }
+
+    // 4. Đối chiếu BCTC 2025 (3 sổ QT / TC / NB)
+    if (q.includes('2025') || q.includes('bctc') || q.includes('3 so') || q.includes('quan tri') || q.includes('noi bo') || q.includes('tai chinh')) {
+      const qt = d.bctc_2025?.QT?.summary;
+      const tc = d.bctc_2025?.TC?.summary;
+      const nb = d.bctc_2025?.NB?.summary;
+      if (!qt) return 'Chưa có dữ liệu BCTC 2025.';
+      let out = `### Đối chiếu KQKD Năm 2025 (3 sổ: \`QT\` = \`TC\` + \`NB\`) — ${meta.company}\n\n`;
+      out += `| Chỉ tiêu | Sổ Quản trị (QT) | Sổ Tài chính (TC) | Sổ Nội bộ (NB) |\n|---|---:|---:|---:|\n`;
+      out += `| **Doanh thu thuần** | **${fmtVnd(qt.doanh_thu_thuan)}** | ${fmtVnd(tc?.doanh_thu_thuan)} | ${fmtVnd(nb?.doanh_thu_thuan)} |\n`;
+      out += `| — Doanh thu bán xe | ${fmtVnd(qt.dt_ban_xe)} | ${fmtVnd(tc?.dt_ban_xe)} | ${fmtVnd(nb?.dt_ban_xe)} |\n`;
+      out += `| — Doanh thu phụ tùng | ${fmtVnd(qt.dt_ban_phu_tung)} | ${fmtVnd(tc?.dt_ban_phu_tung)} | ${fmtVnd(nb?.dt_ban_phu_tung)} |\n`;
+      out += `| Giá vốn hàng bán | ${fmtVnd(qt.gia_von)} | ${fmtVnd(tc?.gia_von)} | ${fmtVnd(nb?.gia_von)} |\n`;
+      out += `| **Lợi nhuận gộp** | **${fmtVnd(qt.loi_nhuan_gop)}** | ${fmtVnd(tc?.loi_nhuan_gop)} | ${fmtVnd(nb?.loi_nhuan_gop)} |\n`;
+      out += `| Doanh thu tài chính | ${fmtVnd(qt.doanh_thu_tai_chinh)} | ${fmtVnd(tc?.doanh_thu_tai_chinh)} | ${fmtVnd(nb?.doanh_thu_tai_chinh)} |\n`;
+      out += `| Chi phí tài chính | ${fmtVnd(qt.chi_phi_tai_chinh)} | ${fmtVnd(tc?.chi_phi_tai_chinh)} | ${fmtVnd(nb?.chi_phi_tai_chinh)} |\n`;
+      out += `| Chi phí bán hàng | ${fmtVnd(qt.chi_phi_ban_hang)} | ${fmtVnd(tc?.chi_phi_ban_hang)} | ${fmtVnd(nb?.chi_phi_ban_hang)} |\n`;
+      out += `| Chi phí QLDN | ${fmtVnd(qt.chi_phi_qldn)} | ${fmtVnd(tc?.chi_phi_qldn)} | ${fmtVnd(nb?.chi_phi_qldn)} |\n`;
+      out += `| Thu nhập khác | ${fmtVnd(qt.thu_nhap_khac)} | ${fmtVnd(tc?.thu_nhap_khac)} | ${fmtVnd(nb?.thu_nhap_khac)} |\n`;
+      out += `| **Lợi nhuận sau thuế** | **${fmtVnd(qt.loi_nhuan_sau_thue)}** | **${fmtVnd(tc?.loi_nhuan_sau_thue)}** | **${fmtVnd(nb?.loi_nhuan_sau_thue)}** |\n`;
+      return out;
+    }
+
+    // 5. Các dữ liệu chưa có
+    if (q.includes('chua co') || q.includes('thieu')) {
+      let out = `### Trạng thái Dữ liệu chưa có — ${meta.company}\n\n`;
       out += `| Hạng mục | Trạng thái | Ghi chú |\n|---|---|---|\n`;
       (d.data_gaps || []).forEach((g) => {
         out += `| ${g.hang_muc} | **${g.trang_thai}** | ${g.ghi_chu} |\n`;
       });
-      out += `\n- Theo nguyên tắc **Zero-Assumption**, hệ thống không tự suy diễn hoặc ước lượng các số liệu chưa có chứng từ trong \`DATA/\`.`;
       return out;
     }
 
+    // 6. Danh mục tệp nguồn
     if (q.includes('danh muc') || q.includes('tep') || q.includes('file') || q.includes('data/')) {
       const inv = d.data_inventory;
-      let out = `### Danh mục Tệp nguồn trong \`DATA/\` (${inv.total_source_files} tệp)\n\n`;
+      let out = `### Danh mục Tệp nguồn Vinatrade (${inv.total_source_files} tệp)\n\n`;
       out += `| STT | Đường dẫn tệp | Định dạng | Dung lượng (bytes) |\n|:---:|---|---:|---:|\n`;
       inv.files.forEach((f, idx) => {
         out += `| ${idx + 1} | \`${f.relative_path}\` | \`${f.extension}\` | ${Number(f.size_bytes).toLocaleString('vi-VN')} |\n`;
@@ -919,6 +1000,7 @@
       return out;
     }
 
+    // 7. Tài khoản ngân hàng
     if (q.includes('ngan hang') || q.includes('tai khoan') || q.includes('stk') || q.includes('techcombank') || q.includes('chuyen khoan')) {
       const bank = meta.bank_account;
       let out = `### Thông tin Tài khoản Ngân hàng nhận Hoàn thuế — ${meta.company}\n\n`;
@@ -930,22 +1012,8 @@
       return out;
     }
 
-    if (q.includes('can cu') || q.includes('phap ly') || q.includes('nguoi ky') || q.includes('co quan') || q.includes('dieu 2') || q.includes('thi hanh')) {
-      if (!qd) return 'Chưa có dữ liệu Quyết định hoàn thuế trong `DATA/`.';
-      let out = `### Căn cứ Pháp lý & Hiệu lực — Quyết định \`${qd.so_quyet_dinh}\`\n\n`;
-      out += `- **Cơ quan ban hành:** ${qd.co_quan_ban_hanh}\n`;
-      out += `- **Ngày ban hành:** ${qd.ngay_ban_hanh_text}\n`;
-      out += `- **Người ký:** ${qd.nguoi_ky}\n`;
-      out += `- **Đơn vị đề nghị:** ${qd.don_vi_de_nghi}\n`;
-      out += `- **Hiệu lực:** ${qd.hieu_luc_va_thi_hanh.hieu_luc}\n\n`;
-      out += `### Danh sách Căn cứ pháp lý\n\n`;
-      qd.can_cu_phap_ly.forEach((cc) => { out += `- ${cc}\n`; });
-      out += `\n### Đơn vị chịu trách nhiệm thi hành (Điều 2)\n\n`;
-      qd.hieu_luc_va_thi_hanh.don_vi_thi_hanh.forEach((dv) => { out += `- ${dv}\n`; });
-      return out;
-    }
-
-    if (q.includes('hoan thue') || q.includes('10827') || q.includes('tieu muc') || q.includes('ky hoan') || q.includes('gtgt') || q.includes('ho so') || q.includes('so tien')) {
+    // 8. Chi tiết hoàn thuế GTGT
+    if (q.includes('hoan thue') || q.includes('10827') || q.includes('tieu muc') || q.includes('ky hoan') || q.includes('gtgt') || q.includes('ho so') || q.includes('can cu') || q.includes('phap ly')) {
       if (!qd) return 'Chưa có dữ liệu Quyết định hoàn thuế trong `DATA/`.';
       const d1 = qd.dieu_1_chi_tiet;
       const hs = qd.ho_so_hoan_thue;
@@ -967,18 +1035,18 @@
       return out;
     }
 
-    const tong = d.tong_hop_hoan_thue;
-    const inv = d.data_inventory;
-    let out = `### Tổng quan Dữ liệu — ${meta.company}\n\n`;
-    out += `| Chỉ tiêu | Giá trị xác thực từ \`DATA/\` |\n|---|---|\n`;
-    out += `| Tên công ty | **${meta.company}** |\n`;
-    out += `| Mã số thuế | \`${meta.tax_id}\` |\n`;
-    out += `| Địa chỉ | ${meta.address} |\n`;
-    out += `| Tài khoản ngân hàng | \`${meta.bank_account.account_number}\` — ${meta.bank_account.bank_name} |\n`;
-    out += `| Số tệp nguồn trong \`DATA/\` | ${inv.total_source_files} tệp (\`${meta.source_files.join('`, `')}\`) |\n`;
-    out += `| Quyết định hoàn thuế GTGT | \`10827/QĐ-TCS26-KDT\` (ngày 11/12/2026) |\n`;
-    out += `| **Tổng số tiền được hoàn** | **${fmtVnd(tong.tong_tien_duoc_hoan_vnd)}** (Kỳ hoàn: \`${tong.cac_ky_hoan.join(', ')}\`) |\n\n`;
-    out += `*Ghi chú Zero-Assumption: Hiện \`DATA/\` mới có chứng từ hoàn thuế GTGT (\`IMG_3479.JPG\`). Các dữ liệu KQKD, công nợ, tồn kho và tiền lương chưa có tệp nguồn.*`;
+    // 9. Default: Tổng hợp KQKD Lũy kế 2025 - 2026 + Hoàn thuế
+    const qt = d.bctc_2025?.QT?.summary || {};
+    const c26 = d.theo_doi_cont_2026?.summary || {};
+    const tongHt = d.tong_hop_hoan_thue || {};
+    let out = `### Tổng hợp Kết quả Kinh doanh — ${meta.company}\n\n`;
+    out += `| Kỳ báo cáo | Số Cont | Doanh thu thuần | Lợi nhuận (QT / Tạm tính) |\n|---|:---:|---:|---:|\n`;
+    out += `| **Năm 2025 (BCTC QT & Cont 1–17)** | ${tk.so_cont_2025 || 0} | ${fmtVnd(tk.doanh_thu_2025_qt)} | **${fmtVnd(tk.loi_nhuan_2025_qt)}** |\n`;
+    out += `| **Năm 2026 (Cont 18–30)** | ${tk.so_cont_2026 || 0} | ${fmtVnd(tk.doanh_thu_2026_den_cont_30)} | **${fmtVnd(tk.loi_nhuan_tam_tinh_2026)}** |\n`;
+    out += `| **Tổng lũy kế (2025 + 2026)** | **${tk.tong_so_cont || 0}** | **${fmtVnd(tk.tong_doanh_thu_luy_ke)}** | **${fmtVnd(tk.tong_loi_nhuan_luy_ke)}** |\n\n`;
+    out += `- **BCTC 2025 (3 sổ):** QT lãi **${fmtVnd(qt.loi_nhuan_sau_thue)}** | TC lãi **${fmtVnd(d.bctc_2025?.TC?.summary?.loi_nhuan_sau_thue)}** | NB lỗ **${fmtVnd(d.bctc_2025?.NB?.summary?.loi_nhuan_sau_thue)}**\n`;
+    out += `- **Năm 2026 (đến Cont 30):** LN gộp **${fmtVnd(c26.loi_nhuan_gop)}** | CP Cont **${fmtVnd(c26.tong_chi_phi_cont)}** | CP chung **${fmtVnd(c26.tong_chi_phi_chung)}** | LN tạm tính **${fmtVnd(c26.loi_nhuan_tam_tinh)}**\n`;
+    out += `- **Hoàn thuế GTGT (`QĐ 10827/QĐ-TCS26-KDT`):** **${fmtVnd(tongHt.tong_tien_duoc_hoan_vnd)}** (Kỳ \`Q2/2025-Q3/2026\`, STK \`${meta.bank_account.account_number}\` Techcombank CN Chợ Lớn).`;
     return out;
   }
 
@@ -1181,7 +1249,7 @@
     }
 
     try {
-      const res = await fetch('./chatbot_kb.json?v=20261216_6');
+      const res = await fetch('./chatbot_kb.json?v=20261216_7');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       kb = await res.json();
       switchCompany('tmdv_xanh365');
