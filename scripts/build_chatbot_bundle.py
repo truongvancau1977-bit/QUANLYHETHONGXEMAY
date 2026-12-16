@@ -75,8 +75,19 @@ def load_tmdv_module():
     return None
 
 
+def load_oto_module():
+    """Load the Cty TNHH Ô Tô Xe Máy Hoàng Cầu assistant KB if present."""
+    for d in ROOT.iterdir():
+        if d.is_dir() and "OTO" in d.name:
+            kb_path = d / "assistant_kb.json"
+            if kb_path.exists():
+                return json.loads(kb_path.read_text(encoding="utf-8"))
+    return None
+
+
 def main() -> None:
     tmdv = load_tmdv_module()
+    oto = load_oto_module()
     audit_agents = [
         {
             "agent_id": "tham-dinh-kqkd-9t",
@@ -113,6 +124,14 @@ def main() -> None:
             "msdn": tmdv.get("msdn", "") if tmdv else "",
             "source_file": tmdv.get("source_file", "") if tmdv else "",
         },
+        "oto_agents": oto.get("agents", []) if oto else [],
+        "oto_data": oto.get("data", {}) if oto else {},
+        "oto_meta": {
+            "company": oto.get("company", "") if oto else "",
+            "address": oto.get("address", "") if oto else "",
+            "branches": oto.get("branches", []) if oto else [],
+            "source_files": oto.get("source_files", []) if oto else [],
+        },
         "audit_agents": audit_agents,
         "data": load_datasets(),
     }
@@ -121,8 +140,8 @@ def main() -> None:
     size_kb = out_path.stat().st_size / 1024
     print(
         f"Built {out_path} ({size_kb:.1f} KB) with {len(bundle['agents'])} chain agents, "
-        f"{len(bundle['tmdv_agents'])} TMDV agents, {len(bundle['audit_agents'])} audit agents, "
-        f"and {len(bundle['data'])} datasets."
+        f"{len(bundle['tmdv_agents'])} TMDV agents, {len(bundle['oto_agents'])} OTO agents, "
+        f"{len(bundle['audit_agents'])} audit agents, and {len(bundle['data'])} datasets."
     )
 
 
