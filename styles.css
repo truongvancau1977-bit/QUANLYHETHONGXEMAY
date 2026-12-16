@@ -504,6 +504,16 @@ body[data-company="oto_hoang_cau"] .brand-logo {
   background: linear-gradient(135deg, #4f46e5, #6366f1);
 }
 
+body[data-company="vinatrade"] {
+  --primary: #0284c7;
+  --primary-dark: #0369a1;
+  --primary-soft: #e0f2fe;
+}
+
+body[data-company="vinatrade"] .brand-logo {
+  background: linear-gradient(135deg, #0284c7, #0ea5e9);
+}
+
 /* 2-Company Switcher Cards */
 .company-switcher {
   display: grid;

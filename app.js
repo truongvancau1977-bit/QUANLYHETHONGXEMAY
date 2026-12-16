@@ -18,6 +18,14 @@
       'Bảng phân bổ lãi vay theo tồn kho các chi nhánh T1–T9/2026',
       'Top các khoản chi phí hoạt động & Hoa hồng trả góp 9T/2026',
       'Đối chiếu công nợ nội bộ Ô Tô Hoàng Cầu <-> TMHC tháng 10/2026'
+    ],
+    vinatrade: [
+      'Tổng quan dữ liệu hiện có của Công ty TNHH Xuất Nhập Khẩu Vinatrade',
+      'Chi tiết Quyết định hoàn thuế GTGT số 10827/QĐ-TCS26-KDT',
+      'Thông tin tài khoản ngân hàng nhận hoàn thuế của Vinatrade',
+      'Các căn cứ pháp lý và mã hồ sơ hoàn thuế Q2/2025–Q3/2026',
+      'Danh mục các tệp nguồn hiện có trong thư mục DATA/',
+      'Những dữ liệu nào của Vinatrade hiện chưa có trong DATA/?'
     ]
   };
 
@@ -143,7 +151,19 @@
   }
 
   function getActiveAgent() {
-    if (activeCompany === 'oto_hoang_cau') {
+    if (activeCompany === 'vinatrade') {
+      const vd = kb.vinatrade_data || {};
+      const meta = vd.metadata || {};
+      const tong = vd.tong_hop_hoan_thue || {};
+      const inv = vd.data_inventory || {};
+      const bank = meta.bank_account || {};
+      cards = [
+        { label: 'Hoàn thuế GTGT QĐ 10827', value: fmtBillion(tong.tong_tien_duoc_hoan_vnd), cls: 'positive', sub: 'Kỳ hoàn: Q2/2025–Q3/2026' },
+        { label: 'Mã số thuế', value: meta.tax_id || '3703318842', sub: '192 Nguyễn Trãi, Dĩ An' },
+        { label: 'STK nhận hoàn thuế', value: bank.account_number || '37386666', sub: 'Techcombank CN Chợ Lớn' },
+        { label: 'Tệp nguồn DATA/', value: `${inv.total_source_files || 0} tệp`, sub: 'IMG_3479.JPG • Chưa có KQKD' }
+      ];
+    } else if (activeCompany === 'oto_hoang_cau') {
       return {
         agent_id: 'oto_hoang_cau',
         role_title: 'Trợ lý Dữ liệu — Công ty TNHH Ô Tô Xe Máy Hoàng Cầu',
@@ -151,6 +171,16 @@
           'Bạn là Trợ lý Điều hành AI chuyên trách của Công ty TNHH Ô Tô Xe Máy Hoàng Cầu (196 Nguyễn Trãi - P. Dĩ An - Tp. HCM). Chỉ trả lời dựa trên dữ liệu thực tế trong thư mục QUẢN LÝ CONG TY OTO HOÀNG CẦU.',
         description:
           'Tra cứu toàn bộ KQKD 9 tháng 2026 (HC8, HC9, HC11, HC4), phân bổ lãi vay & tồn kho, chi phí hoạt động, hoa hồng trả góp, CTKM Bản lĩnh Exciter, lịch thuê mặt bằng và công nợ nội bộ TMHC.'
+      };
+    }
+    if (activeCompany === 'vinatrade') {
+      return {
+        agent_id: 'vinatrade',
+        role_title: 'Trợ lý Dữ liệu — Công ty TNHH Xuất Nhập Khẩu Vinatrade',
+        system_prompt:
+          'Bạn là Trợ lý Điều hành AI chuyên trách của Công ty TNHH Xuất Nhập Khẩu Vinatrade (MST: 3703318842, 192 Nguyễn Trãi, Phường Dĩ An, TP Hồ Chí Minh). Chỉ trả lời dựa trên dữ liệu thực tế trong thư mục QUẢN LÝ CTY VINATRADE/DATA.',
+        description:
+          'Tra cứu hồ sơ pháp nhân Vinatrade (MST 3703318842), Quyết định hoàn thuế GTGT số 10827/QĐ-TCS26-KDT (15.485.492.909 đ), tài khoản ngân hàng nhận hoàn thuế (Techcombank 37386666) và kiểm kê dữ liệu DATA/.'
       };
     }
     return {
@@ -174,7 +204,19 @@
   function renderKpiStrip() {
     if (!el.kpiStrip || !kb) return;
     let cards = [];
-    if (activeCompany === 'oto_hoang_cau') {
+    if (activeCompany === 'vinatrade') {
+      const vd = kb.vinatrade_data || {};
+      const meta = vd.metadata || {};
+      const tong = vd.tong_hop_hoan_thue || {};
+      const inv = vd.data_inventory || {};
+      const bank = meta.bank_account || {};
+      cards = [
+        { label: 'Hoàn thuế GTGT QĐ 10827', value: fmtBillion(tong.tong_tien_duoc_hoan_vnd), cls: 'positive', sub: 'Kỳ hoàn: Q2/2025–Q3/2026' },
+        { label: 'Mã số thuế', value: meta.tax_id || '3703318842', sub: '192 Nguyễn Trãi, Dĩ An' },
+        { label: 'STK nhận hoàn thuế', value: bank.account_number || '37386666', sub: 'Techcombank CN Chợ Lớn' },
+        { label: 'Tệp nguồn DATA/', value: `${inv.total_source_files || 0} tệp`, sub: 'IMG_3479.JPG • Chưa có KQKD' }
+      ];
+    } else if (activeCompany === 'oto_hoang_cau') {
       const s9 = kb.oto_data?.bcqt_2026?.summary_9m || {};
       const ic = kb.oto_data?.cong_no_noi_bo_tmhc || {};
       const lnst = s9.loi_nhuan_sau_thue || 0;
@@ -212,7 +254,7 @@
     activeCompany = comp;
     document.body.setAttribute('data-company', comp);
     if (el.brandLogo) {
-      el.brandLogo.textContent = comp === 'oto_hoang_cau' ? '🏍️' : '🏢';
+      el.brandLogo.textContent = comp === 'oto_hoang_cau' ? '🏍️' : (comp === 'vinatrade' ? '🚢' : '🏢');
     }
     if (el.companySwitcher) {
       el.companySwitcher.querySelectorAll('.company-card').forEach((btn) => {
@@ -223,9 +265,11 @@
       el.userInput.placeholder =
         comp === 'oto_hoang_cau'
           ? 'Hỏi dữ liệu Ô Tô Hoàng Cầu (vd: KQKD 9 tháng, Tháng 09, HC8, HC11, Lãi vay, Chi phí, Công nợ TMHC...)'
-          : 'Hỏi dữ liệu CTY TMDV Hoàng Cầu (vd: KQKD tháng 10, HC2, Xanh Linh Xuân, TK 641, Bù tồn VinFast, TK 511...)';
+          : comp === 'vinatrade'
+            ? 'Hỏi dữ liệu Vinatrade (vd: Tổng quan, Hoàn thuế 10827, Tài khoản ngân hàng, Căn cứ pháp lý, Dữ liệu chưa có...)'
+            : 'Hỏi dữ liệu CTY TMDV Hoàng Cầu (vd: KQKD tháng 10, HC2, Xanh Linh Xuân, TK 641, Bù tồn VinFast, TK 511...)';
     }
-    switchModule(comp === 'oto_hoang_cau' ? 'oto' : 'tmdv');
+    switchModule(comp === 'oto_hoang_cau' ? 'oto' : (comp === 'vinatrade' ? 'vinatrade' : 'tmdv'));
   }
 
   function switchModule(mod) {
@@ -249,7 +293,9 @@
     const modLabel =
       activeModule === 'oto'
         ? 'Nguồn: Thư mục QUẢN LÝ CONG TY OTO HOÀNG CẦU (9T/2026)'
-        : 'Nguồn: Thư mục QUẢN LÝ CTY TMDV HOÀNG CẦU (Bao gồm Xanh 365 • T9–T10/2026)';
+        : activeModule === 'vinatrade'
+          ? 'Nguồn: Thư mục QUẢN LÝ CTY VINATRADE/DATA (MST: 3703318842)'
+          : 'Nguồn: Thư mục QUẢN LÝ CTY TMDV HOÀNG CẦU (Bao gồm Xanh 365 • T9–T10/2026)';
     el.activeAgentMeta.textContent = modLabel;
   }
 
@@ -845,8 +891,100 @@
     return out;
   }
 
+  function answerVinatradeOffline(query) {
+    const q = normalize(query);
+    const d = kb.vinatrade_data;
+    if (!d) return 'Chưa có dữ liệu Công ty TNHH Xuất Nhập Khẩu Vinatrade trong `chatbot_kb.json`.';
+    const meta = d.metadata;
+    const qds = d.hoan_thue_gtgt || [];
+    const qd = qds[0];
+
+    if (q.includes('chua co') || q.includes('thieu') || q.includes('kqkd') || q.includes('doanh thu') || q.includes('cong no') || q.includes('ton kho') || q.includes('luong')) {
+      let out = `### Trạng thái Dữ liệu chưa có trong \`DATA/\` — ${meta.company}\n\n`;
+      out += `| Hạng mục | Trạng thái | Ghi chú |\n|---|---|---|\n`;
+      (d.data_gaps || []).forEach((g) => {
+        out += `| ${g.hang_muc} | **${g.trang_thai}** | ${g.ghi_chu} |\n`;
+      });
+      out += `\n- Theo nguyên tắc **Zero-Assumption**, hệ thống không tự suy diễn hoặc ước lượng các số liệu chưa có chứng từ trong \`DATA/\`.`;
+      return out;
+    }
+
+    if (q.includes('danh muc') || q.includes('tep') || q.includes('file') || q.includes('data/')) {
+      const inv = d.data_inventory;
+      let out = `### Danh mục Tệp nguồn trong \`DATA/\` (${inv.total_source_files} tệp)\n\n`;
+      out += `| STT | Đường dẫn tệp | Định dạng | Dung lượng (bytes) |\n|:---:|---|---:|---:|\n`;
+      inv.files.forEach((f, idx) => {
+        out += `| ${idx + 1} | \`${f.relative_path}\` | \`${f.extension}\` | ${Number(f.size_bytes).toLocaleString('vi-VN')} |\n`;
+      });
+      return out;
+    }
+
+    if (q.includes('ngan hang') || q.includes('tai khoan') || q.includes('stk') || q.includes('techcombank') || q.includes('chuyen khoan')) {
+      const bank = meta.bank_account;
+      let out = `### Thông tin Tài khoản Ngân hàng nhận Hoàn thuế — ${meta.company}\n\n`;
+      out += `| Hạng mục | Thông tin xác thực |\n|---|---|\n`;
+      out += `| Chủ tài khoản | **${bank.account_holder}** |\n`;
+      out += `| Số tài khoản | \`${bank.account_number}\` |\n`;
+      out += `| Ngân hàng (KBNN) | ${bank.bank_name} |\n`;
+      out += `| Hình thức hoàn trả | Chuyển khoản (Theo QĐ \`10827/QĐ-TCS26-KDT\`) |\n`;
+      return out;
+    }
+
+    if (q.includes('can cu') || q.includes('phap ly') || q.includes('nguoi ky') || q.includes('co quan') || q.includes('dieu 2') || q.includes('thi hanh')) {
+      if (!qd) return 'Chưa có dữ liệu Quyết định hoàn thuế trong `DATA/`.';
+      let out = `### Căn cứ Pháp lý & Hiệu lực — Quyết định \`${qd.so_quyet_dinh}\`\n\n`;
+      out += `- **Cơ quan ban hành:** ${qd.co_quan_ban_hanh}\n`;
+      out += `- **Ngày ban hành:** ${qd.ngay_ban_hanh_text}\n`;
+      out += `- **Người ký:** ${qd.nguoi_ky}\n`;
+      out += `- **Đơn vị đề nghị:** ${qd.don_vi_de_nghi}\n`;
+      out += `- **Hiệu lực:** ${qd.hieu_luc_va_thi_hanh.hieu_luc}\n\n`;
+      out += `### Danh sách Căn cứ pháp lý\n\n`;
+      qd.can_cu_phap_ly.forEach((cc) => { out += `- ${cc}\n`; });
+      out += `\n### Đơn vị chịu trách nhiệm thi hành (Điều 2)\n\n`;
+      qd.hieu_luc_va_thi_hanh.don_vi_thi_hanh.forEach((dv) => { out += `- ${dv}\n`; });
+      return out;
+    }
+
+    if (q.includes('hoan thue') || q.includes('10827') || q.includes('tieu muc') || q.includes('ky hoan') || q.includes('gtgt') || q.includes('ho so') || q.includes('so tien')) {
+      if (!qd) return 'Chưa có dữ liệu Quyết định hoàn thuế trong `DATA/`.';
+      const d1 = qd.dieu_1_chi_tiet;
+      const hs = qd.ho_so_hoan_thue;
+      const ht = qd.hinh_thuc_hoan_tra;
+      let out = `### Chi tiết Quyết định Hoàn thuế GTGT số \`${qd.so_quyet_dinh}\`\n\n`;
+      out += `| Hạng mục | Nội dung trích xuất gốc |\n|---|---|\n`;
+      out += `| Cơ quan ban hành | ${qd.co_quan_ban_hanh} |\n`;
+      out += `| Ngày ban hành | ${qd.ngay_ban_hanh_text} |\n`;
+      out += `| Mã hồ sơ khai thuế | \`${hs.ma_ho_so}\` |\n`;
+      out += `| Số giấy đề nghị hoàn trả | \`${hs.so_giay_de_nghi}\` (${hs.ngay_giay_de_nghi_text}) |\n`;
+      out += `| Người nộp thuế | **${d1.nguoi_nop_thue}** (MST: \`${d1.ma_so_thue}\`) |\n`;
+      out += `| **Tổng tiền được hoàn** | **${fmtVnd(d1.tong_tien_hoan_vnd)}** |\n`;
+      out += `| Bằng chữ | *${d1.tong_tien_hoan_bang_chu}* |\n`;
+      out += `| Hình thức hoàn trả | ${ht.phuong_thuc} — STK \`${ht.so_tai_khoan}\` (${ht.ngan_hang}) |\n\n`;
+      out += `| STT | Tiểu mục | Kỳ hoàn | Số tiền thuế được hoàn | Trường hợp hoàn thuế |\n|:---:|:---:|:---:|---:|---|\n`;
+      d1.chi_tiet_bang.forEach((r) => {
+        out += `| ${r.stt} | \`${r.tieu_muc}\` | \`${r.ky_hoan}\` | **${fmtVnd(r.so_tien_hoan_vnd)}** | ${r.truong_hop_hoan_thue} |\n`;
+      });
+      return out;
+    }
+
+    const tong = d.tong_hop_hoan_thue;
+    const inv = d.data_inventory;
+    let out = `### Tổng quan Dữ liệu — ${meta.company}\n\n`;
+    out += `| Chỉ tiêu | Giá trị xác thực từ \`DATA/\` |\n|---|---|\n`;
+    out += `| Tên công ty | **${meta.company}** |\n`;
+    out += `| Mã số thuế | \`${meta.tax_id}\` |\n`;
+    out += `| Địa chỉ | ${meta.address} |\n`;
+    out += `| Tài khoản ngân hàng | \`${meta.bank_account.account_number}\` — ${meta.bank_account.bank_name} |\n`;
+    out += `| Số tệp nguồn trong \`DATA/\` | ${inv.total_source_files} tệp (\`${meta.source_files.join('`, `')}\`) |\n`;
+    out += `| Quyết định hoàn thuế GTGT | \`10827/QĐ-TCS26-KDT\` (ngày 11/12/2026) |\n`;
+    out += `| **Tổng số tiền được hoàn** | **${fmtVnd(tong.tong_tien_duoc_hoan_vnd)}** (Kỳ hoàn: \`${tong.cac_ky_hoan.join(', ')}\`) |\n\n`;
+    out += `*Ghi chú Zero-Assumption: Hiện \`DATA/\` mới có chứng từ hoàn thuế GTGT (\`IMG_3479.JPG\`). Các dữ liệu KQKD, công nợ, tồn kho và tiền lương chưa có tệp nguồn.*`;
+    return out;
+  }
+
   function answerOffline(query, agent) {
     if (activeModule === 'oto') return answerOtoOffline(query);
+    if (activeModule === 'vinatrade') return answerVinatradeOffline(query);
     return answerTmdvOffline(query, agent);
   }
 
@@ -854,6 +992,9 @@
   // GEMINI AI MODE (GROUNDED WITH LOCAL KB)
   // =========================================================================
   function buildRagContext() {
+    if (activeModule === 'vinatrade') {
+      return JSON.stringify(kb.vinatrade_data || {});
+    }
     if (activeModule === 'oto') {
       const od = kb.oto_data || {};
       return JSON.stringify({
@@ -1040,7 +1181,7 @@
     }
 
     try {
-      const res = await fetch('./chatbot_kb.json?v=20261216_5');
+      const res = await fetch('./chatbot_kb.json?v=20261216_6');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       kb = await res.json();
       switchCompany('tmdv_xanh365');
