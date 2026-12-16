@@ -206,12 +206,16 @@
     } else {
       const k10 = kb.tmdv_data?.kqkd_thang_10_2026?.key_metrics || {};
       const vf = kb.tmdv_data?.cong_no_phai_thu_vf?.summary || {};
-      const lnst = k10.loi_nhuan_sau_thue || 0;
+      const dt10 = k10.tong_doanh_thu?.TOTAL ?? k10.tong_doanh_thu;
+      const lnst = k10.loi_nhuan_sau_thue?.TOTAL ?? k10.loi_nhuan_sau_thue ?? 0;
+      const sl10 = k10.tong_so_luong_xe_ban?.TOTAL ?? k10.tong_sl_xe_ban ?? 0;
+      const dv10 = k10.tong_luot_xe_vao_dich_vu?.TOTAL ?? k10.tong_luot_dich_vu ?? 0;
+      const vfConLai = vf.con_lai_phai_thu_tu_vf ?? vf.con_lai_tong ?? vf.con_lai_phai_thu;
       cards = [
-        { label: 'Doanh thu TMDV T10', value: fmtBillion(k10.tong_doanh_thu), sub: 'TMDV & Xanh 365' },
+        { label: 'Doanh thu TMDV T10', value: fmtBillion(dt10), sub: 'TMDV & Xanh 365' },
         { label: 'LN Sau thuế T10', value: fmtBillion(lnst), cls: lnst >= 0 ? 'positive' : 'negative', sub: 'Xanh 365 lãi • HC2/HC6 lỗ' },
-        { label: 'Xe bán T10/2026', value: `${Number(k10.tong_sl_xe_ban || 0).toLocaleString('vi-VN')} xe`, sub: `${Number(k10.tong_luot_dich_vu || 0).toLocaleString('vi-VN')} lượt DV` },
-        { label: 'Claim VF còn phải thu', value: fmtBillion(vf.con_lai_phai_thu), sub: 'Bù tồn: 845 VIN' }
+        { label: 'Xe bán T10/2026', value: `${Number(sl10).toLocaleString('vi-VN')} xe`, sub: `${Number(dv10).toLocaleString('vi-VN')} lượt DV` },
+        { label: 'Claim VF còn phải thu', value: fmtBillion(vfConLai), sub: 'Bù tồn: 845 VIN' }
       ];
     }
     el.kpiStrip.innerHTML = cards.map((c) => `
@@ -516,7 +520,12 @@
       .map((c) => `| ${c.center_id} | ${c.location} | ${c.ro_count} | ${fmtVnd(c.revenue_vnd)} | ${c.csi_score} | ${c.avg_turnaround_hours}h |`)
       .join('\n');
     const issues = (sv.ev_technical_issues_analyzed || [])
-      .map((i) => `- **${i.model || i.issue || 'Lỗi kỹ thuật'}:** ${i.description || i.root_cause || JSON.stringify(i)}`)
+      .map((i) => {
+        const title = i.model || i.issue || 'Lỗi kỹ thuật';
+        const freq = i.frequency !== undefined ? ` (${i.frequency} ca)` : '';
+        const detail = i.description || i.root_cause || (i.solution ? `Giải pháp: ${i.solution}` : '');
+        return `- **${title}${freq}:** ${detail || 'Chưa có mô tả chi tiết'}`;
+      })
       .join('\n');
 
     return [
