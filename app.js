@@ -1168,7 +1168,7 @@
     }
 
     try {
-      const res = await fetch('./chatbot_kb.json');
+      const res = await fetch('./chatbot_kb.json?v=20261216_2');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       kb = await res.json();
       switchCompany('tmdv_xanh365');
