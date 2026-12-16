@@ -33,10 +33,20 @@
     'tp-nghien-cuu-thi-truong-chien-luoc': [
       'Báo cáo nghiên cứu thị trường miền Nam & đối thủ',
       'So sánh giá thị trường trong survey đối thủ'
+    ],
+    'tham-dinh-kqkd-9t': [
+      'Tổng hợp KQKD 9 tháng 2026 các chi nhánh HC8, HC9, HC11, HC4',
+      'Điểm bất thường (chi phí tiếp khách HC8, lãi vay) cần lưu ý',
+      'Điểm sáng lợi nhuận phụ tùng, dịch vụ & hoa hồng trả góp'
+    ],
+    'doi-chieu-hop-dong-vf': [
+      'So sánh Hợp đồng ĐLPP VinFast 2025 vs 2026',
+      'Các điều khoản phạt, bảo lãnh và cấn trừ công nợ VinFast'
     ]
   };
 
   let kb = null;
+  let activeModule = 'chain';
   let activeAgentId = 'giam-doc-kinh-doanh';
   const histories = {};
 
@@ -45,6 +55,7 @@
     backdrop: document.getElementById('sidebarBackdrop'),
     openSidebarBtn: document.getElementById('openSidebarBtn'),
     closeSidebarBtn: document.getElementById('closeSidebarBtn'),
+    moduleSwitcher: document.getElementById('moduleSwitcher'),
     agentList: document.getElementById('agentList'),
     quickPrompts: document.getElementById('quickPrompts'),
     apiKeyInput: document.getElementById('apiKeyInput'),
@@ -152,9 +163,38 @@
       : 'Chế độ: Tra cứu Nội bộ';
   }
 
+  function getModuleAgents() {
+    if (!kb) return [];
+    if (activeModule === 'tmdv') return kb.tmdv_agents || [];
+    if (activeModule === 'audit') return kb.audit_agents || [];
+    return kb.agents || [];
+  }
+
+  function getActiveAgent() {
+    const list = getModuleAgents();
+    return list.find((a) => a.agent_id === activeAgentId) || list[0];
+  }
+
+  function switchModule(mod) {
+    activeModule = mod;
+    if (el.moduleSwitcher) {
+      el.moduleSwitcher.querySelectorAll('.module-tab').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.module === mod);
+      });
+    }
+    const list = getModuleAgents();
+    if (list.length > 0) {
+      activeAgentId = list[0].agent_id;
+    }
+    renderAgents();
+    renderHeader();
+    renderQuickPrompts();
+    renderMessages();
+  }
+
   function renderAgents() {
     el.agentList.innerHTML = '';
-    for (const agent of kb.agents) {
+    for (const agent of getModuleAgents()) {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'agent-btn' + (agent.agent_id === activeAgentId ? ' active' : '');
@@ -173,13 +213,16 @@
 
   function renderHeader() {
     const agent = getActiveAgent();
+    if (!agent) return;
     el.activeAgentTitle.textContent = agent.role_title;
     const sla = agent.sla_hours ? Object.entries(agent.sla_hours).map(([k, v]) => `${k}: ${v}h`).join(' · ') : '';
-    el.activeAgentMeta.textContent = `Mã: ${agent.agent_id}${sla ? ' | SLA: ' + sla : ''}`;
+    const modLabel = activeModule === 'tmdv' ? 'Cty TMDV Hoàng Cầu (T10/2026)' : activeModule === 'audit' ? 'KQKD 9T & Hợp đồng VF' : 'Chuỗi Hoàng Cầu & Xanh 365';
+    el.activeAgentMeta.textContent = `${modLabel} • Mã: ${agent.agent_id}${sla ? ' | SLA: ' + sla : ''}`;
   }
 
   function renderQuickPrompts() {
-    const list = QUICK_PROMPTS[activeAgentId] || QUICK_PROMPTS['giam-doc-kinh-doanh'];
+    const agent = getActiveAgent();
+    const list = (agent && agent.quick_prompts) || QUICK_PROMPTS[activeAgentId] || QUICK_PROMPTS['giam-doc-kinh-doanh'];
     el.quickPrompts.innerHTML = '';
     for (const q of list) {
       const btn = document.createElement('button');
@@ -200,11 +243,12 @@
     el.chatMessages.innerHTML = '';
     if (list.length === 0) {
       const agent = getActiveAgent();
+      const bullets = agent.responsibilities ? agent.responsibilities.map((r) => `- ${r}`) : (agent.description ? [`- ${agent.description}`] : []);
       const welcome = [
         `Xin chào! Tôi là **${agent.role_title}** (\`${agent.agent_id}\`).`,
         '',
-        '**Nhiệm vụ chính:**',
-        ...(agent.responsibilities || []).map((r) => `- ${r}`),
+        '**Phạm vi phụ trách:**',
+        ...bullets,
         '',
         'Hãy chọn một **Gợi ý câu hỏi nhanh** bên trái hoặc nhập câu hỏi của bạn bên dưới.'
       ].join('\n');
@@ -471,7 +515,174 @@
     ].join('\n');
   }
 
+  function answerTmdvOffline(query, agent) {
+    const q = normalize(query);
+    const d = kb.tmdv_data || {};
+    const k9 = d.kqkd_thang_9_2026;
+    const k10 = d.kqkd_thang_10_2026;
+    if (!k9 || !k10) return 'Chưa có dữ liệu Cty TMDV Hoàng Cầu trong `chatbot_kb.json`.';
+
+    const fmtN = (v) => (v === null || v === undefined ? '—' : Number(v).toLocaleString('vi-VN', { maximumFractionDigits: 0 }));
+
+    if (q.includes('641') || q.includes('chi phi ban hang')) {
+      const tk = d.chi_phi_ban_hang_tk641;
+      let out = `### ${tk.title}\n\n| Danh mục | HC2 | HC6 | Xanh Dĩ An | Xanh BC | Xanh LX | TOTAL |\n|---|---:|---:|---:|---:|---:|---:|\n`;
+      for (const r of tk.rows) {
+        const v = r.values;
+        const isSL = r.danh_muc.toLowerCase().includes('số lượng xe');
+        const f = (x) => (isSL ? fmtN(x) : fmtVnd(x));
+        out += `| ${r.danh_muc} | ${f(v.HC2)} | ${f(v.HC6)} | ${f(v['Xanh 365 Dĩ An'])} | ${f(v['Xanh 365 Bình Chiểu'])} | ${f(v['Xanh 365 Linh Xuân'])} | **${f(v.TOTAL)}** |\n`;
+      }
+      return out + `\n*Nguồn: Sheet \`TK641\` (${kb.tmdv_meta?.source_file}).*`;
+    }
+
+    if (q.includes('642') || q.includes('chi phi quan ly')) {
+      const tk = d.chi_phi_quan_ly_tk642;
+      let out = `### ${tk.title}\n\n| Diễn giải | Thuyết minh | Văn phòng |\n|---|---|---:|\n`;
+      for (const r of tk.rows) {
+        if (!r.dien_giai && r.so_tien == null) continue;
+        out += `| ${r.dien_giai || '—'} | ${r.thuyet_minh || '—'} | ${fmtVnd(r.so_tien)} |\n`;
+      }
+      return out + `\n*Nguồn: Sheet \`TK642\`.*`;
+    }
+
+    if (q.includes('thu nhap khac') || q.includes('o2o') || q.includes('pt 51') || q.includes('pt51') || q.includes('thuong chi tieu')) {
+      const rows = k10.rows.filter((r) => r.section === 'TỔNG THU NHẬP KHÁC' && r.has_numeric);
+      let out = `### Chi tiết Thu nhập khác — Tháng 10/2026\n\n| Khoản mục | Dĩ An | Bình Chiểu | Linh Xuân | HC6 | HC2 | TOTAL |\n|---|---:|---:|---:|---:|---:|---:|\n`;
+      for (const r of rows) {
+        const v = r.values;
+        if ((v.TOTAL || 0) === 0 && r.chi_tieu !== 'TỔNG THU NHẬP KHÁC') continue;
+        out += `| ${r.chi_tieu} | ${fmtVnd(v['Xanh 365 - Dĩ An'])} | ${fmtVnd(v['Xanh Bình Chiểu'])} | ${fmtVnd(v['Xanh Linh Xuân'])} | ${fmtVnd(v.HC6)} | ${fmtVnd(v.HC2)} | **${fmtVnd(v.TOTAL)}** |\n`;
+      }
+      return out + `\n*Nguồn: Sheet \`KQKD \`.*`;
+    }
+
+    if (q.includes('claim') || q.includes('phai thu')) {
+      const s = d.cong_no_phai_thu_vf.summary;
+      return [
+        `### ${d.cong_no_phai_thu_vf.title}`,
+        `- **Tổng cộng Claim được trừ:** **${fmtVnd(s.tong_cong_duoc_tru)}**`,
+        `- **Đã cấn trừ T10 + T1/2026:** ${fmtVnd(s.da_can_tru_t10_t1_2026)}`,
+        `- **Còn lại phải thu từ VinFast:** **${fmtVnd(s.con_lai_phai_thu_tu_vf)}**`,
+        `*Nguồn: Sheet \`BC CÔNG NỢ PHẢI THU VF \`.*`
+      ].join('\n');
+    }
+
+    if (q.includes('bu ton')) {
+      const bt = d.bu_ton_vinfast_2026;
+      let out = `### ${bt.title}\n- **Tổng số xe (VIN):** ${fmtN(bt.total_vins)} xe\n- **Tổng giá trị bù tồn (tính từ chi tiết):** **${fmtVnd(bt.calculated_total_bu_ton)}** (Dòng tổng trên sheet: ${fmtVnd(bt.sheet_reported_total)})\n\n| Dòng xe | Số lượng VIN | Giá trị bù tồn |\n|---|---:|---:|\n`;
+      Object.entries(bt.by_model).forEach(([m, info]) => {
+        out += `| ${m} | ${fmtN(info.count)} | ${fmtVnd(info.amount)} |\n`;
+      });
+      return out + `\n*Nguồn: Sheet \`bu ton2026\`.*`;
+    }
+
+    if (q.includes('511') || q.includes('tra gop') || q.includes('ngan hang') || q.includes('nhan vien')) {
+      const s511 = d.doanh_thu_chi_tiet_511;
+      const t = s511.totals_vnd;
+      let out = `### ${s511.title}\n- **Tổng giao dịch:** ${fmtN(s511.total_transactions)} | **Tiền xe:** ${fmtVnd(t.so_tien_xe)} | **Đăng ký:** ${fmtVnd(t.so_tien_dang_ky)} | **Trả góp NH:** ${fmtVnd(t.tien_tra_gop)} | **Phụ kiện:** ${fmtVnd(t.tien_phu_kien)}\n\n`;
+      out += `| Chi nhánh | Số GD | Tiền xe | Tiền trả góp |\n|---|---:|---:|---:|\n`;
+      Object.entries(s511.by_store).forEach(([st, info]) => {
+        out += `| ${st} | ${fmtN(info.count)} | ${fmtVnd(info.tien_xe)} | ${fmtVnd(info.tien_tra_gop)} |\n`;
+      });
+      out += `\n| Ngân hàng / Hình thức | Số GD | Tiền trả góp |\n|---|---:|---:|\n`;
+      Object.entries(s511.by_bank).forEach(([bk, info]) => {
+        out += `| ${bk} | ${fmtN(info.count)} | ${fmtVnd(info.tien_tra_gop)} |\n`;
+      });
+      return out + `\n*Nguồn: Sheet \`511\`.*`;
+    }
+
+    if (q.includes('tai san') || q.includes('nguon von') || q.includes('ton kho') || q.includes('10 thang')) {
+      const tk = d.ton_kho_cong_no_tai_san_2026;
+      let out = `### ${tk.title}\n\n| Chỉ tiêu | Tháng 10 | Tháng 9 | Tháng 8 | Tháng 1 |\n|---|---:|---:|---:|---:|\n`;
+      tk.rows.slice(0, 20).forEach((r) => {
+        out += `| ${r.chi_tieu} | ${fmtVnd(r.monthly['Tháng 10'])} | ${fmtVnd(r.monthly['Tháng 9'])} | ${fmtVnd(r.monthly['Tháng 8'])} | ${fmtVnd(r.monthly['Tháng 1'])} |\n`;
+      });
+      return out + `\n*Nguồn: Sheet \`TỒN KHO -CN\`.*`;
+    }
+
+    if (q.includes('tien mat') || q.includes('111') || q.includes('thu chi')) {
+      const cash = d.thu_chi_tien_mat;
+      let out = `### Nhật ký Thu - Chi Tiền mặt (TK 111)\n\n`;
+      for (const k of ['thang_09_2026', 'thang_02_2026', 'thang_10_2025']) {
+        const c = cash[k];
+        if (c) out += `- **${c.label}:** Tồn đầu ${fmtVnd(c.opening_balance)} | Thu ${fmtVnd(c.total_thu)} | Chi ${fmtVnd(c.total_chi)} | Tồn cuối **${fmtVnd(c.closing_balance)}**\n`;
+      }
+      return out + `\n*Nguồn: Sheets \`Sheet7\`, \`111\`, \`Sheet1\`.*`;
+    }
+
+    if (q.includes('chi nhanh') || q.includes('lai') || q.includes('lo') || q.includes('linh xuan') || q.includes('di an') || q.includes('binh chieu') || q.includes('hc2') || q.includes('hc6')) {
+      const m9 = k9.key_metrics;
+      const m10 = k10.key_metrics;
+      let out = `### Phân tích Lãi/Lỗ theo Chi nhánh — Tháng 10/2026\n\n| Chi nhánh | SL Xe (T10) | Doanh thu (T10) | Chi phí 641+642 | Thu nhập khác | LNST T10/2026 | LNST T09/2026 |\n|---|---:|---:|---:|---:|---:|---:|\n`;
+      for (const b of k10.branches) {
+        out += `| **${b}** | ${fmtN(m10.tong_so_luong_xe_ban?.[b])} | ${fmtVnd(m10.tong_doanh_thu?.[b])} | ${fmtVnd(m10.tong_chi_phi?.[b])} | ${fmtVnd(m10.tong_thu_nhap_khac?.[b])} | **${fmtVnd(m10.loi_nhuan_sau_thue?.[b])}** | ${fmtVnd(m9.loi_nhuan_sau_thue?.[b])} |\n`;
+      }
+      return out + `\n*Nguồn: Sheet \`KQKD\` & \`KQKD \`.*`;
+    }
+
+    // Default TMDV summary: T9 vs T10
+    const m9 = k9.key_metrics;
+    const m10 = k10.key_metrics;
+    const rows = [
+      ['Tổng số lượng xe bán (chiếc)', 'tong_so_luong_xe_ban', false],
+      ['Tổng lượt xe vào dịch vụ', 'tong_luot_xe_vao_dich_vu', false],
+      ['Tổng doanh thu', 'tong_doanh_thu', true],
+      ['Tổng giá vốn', 'tong_gia_von', true],
+      ['Tổng chi phí (TK641 + TK642)', 'tong_chi_phi', true],
+      ['Tổng thu nhập khác', 'tong_thu_nhap_khac', true],
+      ['Lợi nhuận sau thuế', 'loi_nhuan_sau_thue', true]
+    ];
+    let out = `### Kết quả Kinh doanh TMDV Hoàng Cầu — T09 vs T10/2026\n\n| Chỉ tiêu | Tháng 09/2026 | Tháng 10/2026 |\n|---|---:|---:|\n`;
+    for (const [label, key, isVnd] of rows) {
+      out += `| ${label} | ${isVnd ? fmtVnd(m9[key]?.TOTAL) : fmtN(m9[key]?.TOTAL)} | ${isVnd ? fmtVnd(m10[key]?.TOTAL) : fmtN(m10[key]?.TOTAL)} |\n`;
+    }
+    return out + `\n*Nguồn: ${kb.tmdv_meta?.source_file}.*`;
+  }
+
+  function answerAuditOffline(query) {
+    const q = normalize(query);
+    const fa = kb.data.financial_audit_2026_9m;
+    const vc = kb.data.vinfast_dealer_contracts_master;
+
+    if (q.includes('hop dong') || q.includes('2025') || q.includes('2026') || q.includes('phat') || q.includes('bao lanh')) {
+      if (!vc) return 'Chưa có dữ liệu đối chiếu Hợp đồng VinFast.';
+      const c25 = vc.contracts?.['2025'] || {};
+      const c26 = vc.contracts?.['2026'] || {};
+      return [
+        `### Đối chiếu Hợp đồng ĐLPP VinFast 2025 vs 2026`,
+        `- **HĐ 2025:** ${c25.title || 'HĐ ĐLPP 2025'} (${c25.effective_date || 'Không công bố'})`,
+        `- **HĐ 2026:** ${c26.title || 'HĐ ĐLPP 2026'} (${c26.effective_date || 'Không công bố'})`,
+        `- **Số điểm khác biệt trọng yếu đã ghi nhận:** ${(vc.key_differences || []).length} mục`,
+        '',
+        ...(vc.key_differences || []).slice(0, 8).map((d) => `- **${d.topic || d.clause || 'Điều khoản'}:** ${d.summary || d.change || JSON.stringify(d)}`),
+        '',
+        `*Nguồn: \`data/vinfast_dealer_contracts_master.json\`.*`
+      ].join('\n');
+    }
+
+    if (!fa) return 'Chưa có dữ liệu Thẩm định KQKD 9 tháng 2026.';
+    if (q.includes('bat thuong') || q.includes('tiep khach') || q.includes('hc8')) {
+      return [
+        `### Các điểm bất thường trọng yếu — Thẩm định KQKD 9T/2026`,
+        ...(fa.critical_anomalies || []).map((a) => `- **[${a.id}] ${a.title}:** ${fmtVnd(a.amount_vnd)} — ${a.risk || a.detail || ''}`),
+        '',
+        `*Nguồn: \`data/financial_audit_2026_9m.json\`.*`
+      ].join('\n');
+    }
+
+    const pnl = fa.store_pnl_9m_vnd || {};
+    const units = fa.units_sold_9m?.by_store || {};
+    let out = `### Thẩm định KQKD 9 Tháng 2026 — ${fa.metadata?.company || ''}\n- **Tổng xe bán 9 tháng:** ${fa.units_sold_9m?.total_company || 0} xe\n\n| Chi nhánh | SL Xe | Doanh thu | Lãi gộp | Chi phí | Lãi vay | LNST |\n|---|---:|---:|---:|---:|---:|---:|\n`;
+    for (const [st, v] of Object.entries(pnl)) {
+      out += `| **${st}** | ${units[st] || '—'} | ${fmtVnd(v.revenue)} | ${fmtVnd(v.gross_profit)} | ${fmtVnd(v.opex)} | ${fmtVnd(v.interest_expense)} | **${fmtVnd(v.eat)}** |\n`;
+    }
+    return out + `\n*Nguồn: \`data/financial_audit_2026_9m.json\`.*`;
+  }
+
   function answerOffline(query, agent) {
+    if (activeModule === 'tmdv') return answerTmdvOffline(query, agent);
+    if (activeModule === 'audit') return answerAuditOffline(query);
     const q = normalize(query);
     const d = kb.data;
 
@@ -528,6 +739,25 @@
   // GEMINI AI MODE (GROUNDED WITH LOCAL KB)
   // =========================================================================
   function buildRagContext(query) {
+    if (activeModule === 'tmdv') {
+      return JSON.stringify({
+        company: kb.tmdv_meta?.company,
+        msdn: kb.tmdv_meta?.msdn,
+        kqkd_9_key: kb.tmdv_data?.kqkd_thang_9_2026?.key_metrics,
+        kqkd_10_key: kb.tmdv_data?.kqkd_thang_10_2026?.key_metrics,
+        tk641: kb.tmdv_data?.chi_phi_ban_hang_tk641,
+        tk642: kb.tmdv_data?.chi_phi_quan_ly_tk642,
+        vf_claims: kb.tmdv_data?.cong_no_phai_thu_vf?.summary,
+        bu_ton_2026: kb.tmdv_data?.bu_ton_vinfast_2026,
+        tk511: kb.tmdv_data?.doanh_thu_chi_tiet_511
+      });
+    }
+    if (activeModule === 'audit') {
+      return JSON.stringify({
+        financial_audit_2026_9m: kb.data.financial_audit_2026_9m,
+        vinfast_dealer_contracts_master: kb.data.vinfast_dealer_contracts_master
+      });
+    }
     const q = normalize(query);
     const d = kb.data;
     const slices = {
@@ -686,14 +916,19 @@
     el.closeSidebarBtn.addEventListener('click', closeSidebarMobile);
     el.backdrop.addEventListener('click', closeSidebarMobile);
 
+    if (el.moduleSwitcher) {
+      el.moduleSwitcher.querySelectorAll('.module-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          switchModule(btn.dataset.module);
+        });
+      });
+    }
+
     try {
       const res = await fetch('./chatbot_kb.json');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       kb = await res.json();
-      renderAgents();
-      renderHeader();
-      renderQuickPrompts();
-      renderMessages();
+      switchModule('chain');
     } catch (err) {
       el.activeAgentTitle.textContent = 'Lỗi tải dữ liệu';
       el.activeAgentMeta.textContent = err.message;

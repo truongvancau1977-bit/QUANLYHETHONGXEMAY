@@ -1,0 +1,132 @@
+{
+  "system": "Hệ thống Quản trị & Điều hành - Hoàng Cầu & Xe Điện Xanh 365",
+  "department": "Ban Giám đốc & Phòng Kinh doanh - Pháp chế",
+  "created_at": "2026-11-30T12:30:00+07:00",
+  "contracts": {
+    "contract_2025": {
+      "file_name": "HĐ ĐLPP HOÀNG CẦU.pdf",
+      "contract_number": "VFT - HĐĐL /040325 /HC",
+      "signing_date": "2025-03-04",
+      "effective_date": "2025-03-04",
+      "version": "Phiên bản 1.0_XMXĐĐ",
+      "party_a_distributor": {
+        "name": "CÔNG TY TNHH KINH DOANH THƯƠNG MẠI VÀ DỊCH VỤ VINFAST",
+        "tax_code": "0108926276",
+        "headquarters": "Số 7, Đường Bằng Lăng 1, KĐT Vinhomes Riverside, P. Việt Hưng, Q. Long Biên, Hà Nội",
+        "representative": "Hoàng Hà",
+        "title": "Phó Tổng Giám đốc Kinh doanh và Marketing",
+        "power_of_attorney": "Số 72/2024/GUQ/CTHĐTV-VFT"
+      },
+      "party_b_dealer": {
+        "name": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI DỊCH VỤ HOÀNG CẦU",
+        "tax_code": "3700789258",
+        "headquarters": "Số 2, Đường DN 2, KP Thống Nhất 1, P. Dĩ An, TP. Dĩ An, Tỉnh Bình Dương",
+        "representative": "Trần Hoàng Cầu / Trương Văn Cầu",
+        "title": "Giám đốc"
+      },
+      "authorized_locations": [
+        {
+          "code": "N/A",
+          "name": "Showroom 3S Hoàng Cầu Dĩ An",
+          "address": "Số 549A, đường DT743, Phường Tân Đông Hiệp, Thành phố Dĩ An, Tỉnh Bình Dương",
+          "type": "Showroom 3S (Bán hàng, Dịch vụ, Phụ tùng)"
+        }
+      ],
+      "products_covered": [
+        "Theon S",
+        "Vento S",
+        "Feliz S",
+        "Klara S",
+        "Evo 200",
+        "Evo 200 Lite",
+        "Motio",
+        "Xe đạp điện DrgnFly"
+      ],
+      "sales_targets": {
+        "q1_2025_target": "Đơn hàng đầu tiên tối thiểu 90 xe mới và 05 xe demo (xe chạy thử)",
+        "subsequent_years": "Theo thỏa thuận và chỉ tiêu của VinFast"
+      },
+      "pricing_and_payment": {
+        "wholesale_price": "Theo bảng giá VinFast ban hành từng thời kỳ",
+        "retail_price": "Theo mức giá niêm yết bán lẻ VinFast quy định",
+        "overdue_interest": "150% lãi suất cho vay ngắn hạn 06 tháng của Vietcombank"
+      },
+      "services_authorized": [
+        "Bảo hành, bảo dưỡng, sửa chữa",
+        "Dịch vụ pin: Cho thuê pin, cho mượn pin, cọc pin, thu tiền thuê pin"
+      ],
+      "annexes": [
+        "Phụ lục 1: Địa bàn - Địa điểm kinh doanh được ủy quyền",
+        "Phụ lục 2: Sản phẩm VinFast",
+        "Phụ lục 3: Các điều khoản kinh doanh tiêu chuẩn",
+        "Phụ lục 4: Kế hoạch thường niên (Target 90 xe + 5 xe demo)",
+        "Phụ lục 5: Các điều khoản thanh toán (Lãi quá hạn 150% VCB)",
+        "Phụ lục 6: Tổ chức / cơ cấu đại lý phân phối",
+        "Phụ lục 7 & 8: Ủy quyền cho thuê và cho mượn pin",
+        "Phụ lục 9: Hỗ trợ chi phí hoạt động Marketing cho đại lý"
+      ]
+    },
+    "contract_2026": {
+      "file_name": "+HĐ+TT3B Hoàng Cầu.pdf",
+      "contract_number": "S379/2026/VF-HDDLPP",
+      "signing_date": "2026-04-02",
+      "effective_date": "2026-04-02",
+      "version": "Phiên bản 2.2_XMXĐĐ",
+      "party_a_distributor": {
+        "name": "CÔNG TY TNHH KINH DOANH THƯƠNG MẠI VÀ DỊCH VỤ VINFAST",
+        "tax_code": "0108926276",
+        "headquarters": "Số 7, Đường Bằng Lăng 1, KĐT Vinhomes Riverside, P. Phúc Lợi, Q. Long Biên, Hà Nội",
+        "representative": "Hoàng Hà",
+        "title": "TỔNG GIÁM ĐỐC XE MÁY ĐIỆN",
+        "power_of_attorney": "Số 03/2026/GUQ/CTHĐTV-VFT ký ngày 03/03/2026"
+      },
+      "party_b_dealer": {
+        "name": "CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI DỊCH VỤ HOÀNG CẦU",
+        "tax_code": "3700789258",
+        "headquarters": "Số 2, Đường DN 2, KP Thống Nhất 1, P. Dĩ An, TP. Dĩ An (ghi TP.HCM), Việt Nam",
+        "representative": "Trương Văn Cầu",
+        "title": "Giám đốc"
+      },
+      "authorized_locations": [
+        {
+          "code": "S37901",
+          "name": "VINFAST XANH DĨ AN",
+          "address": "Số 549A, Đường DT743, Phường Tân Đông Hiệp, TP. Dĩ An (TP.HCM)"
+        },
+        {
+          "code": "S37902",
+          "name": "VINFAST XANH 365 THỦ ĐỨC",
+          "address": "Số 1321/1 Đường Tỉnh Lộ 43, Khu phố 2, Phường Tam Bình, TP. Thủ Đức, TP.HCM"
+        },
+        {
+          "code": "S37903",
+          "name": "VINFAST XANH 365 THỦ ĐỨC 2",
+          "address": "Số 253 Quốc lộ 1K, Khu phố 5, Phường Linh Xuân, TP. Thủ Đức, TP.HCM"
+        }
+      ],
+      "three_party_agreement_tt3b": {
+        "title": "THỎA THUẬN BA BÊN (TT3B)",
+        "party_1": "VinFast Trading (Công ty TNHH Kinh doanh Thương mại và Dịch vụ VinFast)",
+        "party_2_successor": "VinFast Việt Nam (CÔNG TY CỔ PHẦN VINFAST VIỆT NAM - MST: 0202357718 - Hải Phòng)",
+        "party_3_dealer": "Công ty TNHH MTV TMDV Hoàng Cầu",
+        "representative_party_2": "Nguyễn Trọng Khang (Giám đốc Kinh doanh và Phát triển Đại lý Miền Bắc)",
+        "core_terms": "VinFast Việt Nam thay thế và kế thừa toàn bộ quyền, nghĩa vụ bán hàng của VinFast Trading đối với các giao dịch/đơn hàng phát sinh kể từ Ngày Hiệu Lực."
+      },
+      "penalties_and_interest": {
+        "violation_penalty": "Phạt vi phạm 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm",
+        "payment_timeline": "Thanh toán tiền phạt/bồi thường trong vòng 05 ngày kể từ ngày yêu cầu",
+        "overdue_interest": "15%/năm trên phần tiền chậm trả (tính lãi tích lũy hàng ngày)"
+      },
+      "services_authorized": [
+        "Bảo hành, bảo dưỡng miễn phí, triệu hồi sản phẩm",
+        "Phụ lục 01: Dịch vụ Pin (thuê, mượn, cọc, bán thanh lý pin)",
+        "Phụ lục 01: Dịch vụ eSIM xe máy điện (kích hoạt, đăng ký thuê bao, đổi SIM, xử lý vi phạm)"
+      ],
+      "exclusivity_and_compliance": [
+        "Nghiêm cấm trưng bày, bán sản phẩm, phụ tùng của hãng khác ngoài VinFast",
+        "Quy định nghiêm ngặt về Bảo vệ Dữ liệu Cá nhân khách hàng (Điều 8.6)",
+        "Chấm dứt HĐ báo trước 12 tháng (bình thường), 03 tháng (VinFast tái cơ cấu mạng lưới), hoặc ngay lập tức khi vi phạm độc quyền"
+      ]
+    }
+  }
+}

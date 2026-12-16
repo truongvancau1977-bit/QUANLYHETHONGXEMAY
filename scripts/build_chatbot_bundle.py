@@ -28,6 +28,8 @@ DATA_FILES = [
     "market_research_southern_intelligence.json",
     "vinfast_pricing_master.json",
     "vinfast_inventory_20261109.json",
+    "financial_audit_2026_9m.json",
+    "vinfast_dealer_contracts_master.json",
 ]
 
 
@@ -63,7 +65,39 @@ def load_datasets() -> dict:
     return datasets
 
 
+def load_tmdv_module():
+    """Load the Cty TNHH MTV TM DV Hoàng Cầu assistant KB if present."""
+    for d in ROOT.iterdir():
+        if d.is_dir() and "TMDV" in d.name:
+            kb_path = d / "assistant_kb.json"
+            if kb_path.exists():
+                return json.loads(kb_path.read_text(encoding="utf-8"))
+    return None
+
+
 def main() -> None:
+    tmdv = load_tmdv_module()
+    audit_agents = [
+        {
+            "agent_id": "tham-dinh-kqkd-9t",
+            "role_title": "Trợ lý Thẩm định KQKD 9 Tháng 2026",
+            "system": "CÔNG TY TNHH Ô TÔ XE MÁY HOÀNG CẦU",
+            "responsibilities": [
+                "Đối chiếu doanh thu, giá vốn, lợi nhuận gộp, chi phí lãi vay và LNST 9 tháng 2026 tại HC8, HC9, HC11, HC4.",
+                "Phát hiện các điểm bất thường (chi phí tiếp khách HC8, lãi suất vay, hoa hồng trả góp)."
+            ],
+            "system_prompt": "Bạn là Trợ lý Thẩm định KQKD 9 Tháng 2026 của Công ty TNHH Ô tô Xe máy Hoàng Cầu. Chỉ trả lời theo dữ liệu trong financial_audit_2026_9m.json."
+        },
+        {
+            "agent_id": "doi-chieu-hop-dong-vf",
+            "role_title": "Trợ lý Đối chiếu Hợp đồng ĐLPP VinFast 2025 vs 2026",
+            "system": "Hoàng Cầu & Xe Điện Xanh 365",
+            "responsibilities": [
+                "So sánh điều khoản Hợp đồng ĐLPP VinFast 2025 và 2026 (chiết khấu, chỉ tiêu, bảo lãnh, cấn trừ công nợ, phạt vi phạm)."
+            ],
+            "system_prompt": "Bạn là Trợ lý Đối chiếu Hợp đồng ĐLPP VinFast. Chỉ trả lời theo dữ liệu trong vinfast_dealer_contracts_master.json."
+        }
+    ]
     bundle = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "organization": "Hoàng Cầu & Xe Điện Xanh 365",
@@ -72,12 +106,24 @@ def main() -> None:
             "ghi rõ tên tệp nguồn và thời điểm cập nhật. Nếu không có dữ liệu, ghi rõ 'Không công bố / Chưa có số liệu thực tế'."
         ),
         "agents": load_agents(),
+        "tmdv_agents": tmdv.get("agents", []) if tmdv else [],
+        "tmdv_data": tmdv.get("data", {}) if tmdv else {},
+        "tmdv_meta": {
+            "company": tmdv.get("company", "") if tmdv else "",
+            "msdn": tmdv.get("msdn", "") if tmdv else "",
+            "source_file": tmdv.get("source_file", "") if tmdv else "",
+        },
+        "audit_agents": audit_agents,
         "data": load_datasets(),
     }
     out_path = ROOT / "chatbot_kb.json"
     out_path.write_text(json.dumps(bundle, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     size_kb = out_path.stat().st_size / 1024
-    print(f"Built {out_path} ({size_kb:.1f} KB) with {len(bundle['agents'])} agents and {len(bundle['data'])} datasets.")
+    print(
+        f"Built {out_path} ({size_kb:.1f} KB) with {len(bundle['agents'])} chain agents, "
+        f"{len(bundle['tmdv_agents'])} TMDV agents, {len(bundle['audit_agents'])} audit agents, "
+        f"and {len(bundle['data'])} datasets."
+    )
 
 
 if __name__ == "__main__":

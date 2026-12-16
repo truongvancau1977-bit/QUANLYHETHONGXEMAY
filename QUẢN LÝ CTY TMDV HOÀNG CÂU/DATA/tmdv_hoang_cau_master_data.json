@@ -1,0 +1,7524 @@
+{
+  "metadata": {
+    "company": "CÔNG TY TNHH MTV TM DV HOÀNG CẦU",
+    "msdn": "3700789258",
+    "address": "Số 2, Đường DN 2, Khu Phố Thống Nhất 1, Phường Dĩ An, Thành Phố Hồ Chí Minh, Việt Nam",
+    "source_file": "QUẢN LÝ CTY TMDV HOÀNG CẦU/DATA/KQKD THÁNG 10.2026 điều chỉnh ok 1.xlsx",
+    "extracted_at": "2026-12-16T08:28:49.406212+00:00",
+    "currency": "VND"
+  },
+  "kqkd_thang_9_2026": {
+    "month": "Tháng 9/2026",
+    "branches": [
+      "HC2",
+      "HC6",
+      "Xanh 365 - Dĩ An",
+      "Xanh Bình Chiểu",
+      "Xanh Linh Xuân",
+      "VP",
+      "TOTAL"
+    ],
+    "key_metrics": {
+      "tong_so_luong_xe_ban": {
+        "HC2": 40,
+        "HC6": 149,
+        "Xanh 365 - Dĩ An": 154,
+        "Xanh Bình Chiểu": 92,
+        "Xanh Linh Xuân": 102,
+        "VP": 0,
+        "TOTAL": 537
+      },
+      "tong_luot_xe_vao_dich_vu": {
+        "HC2": 50,
+        "HC6": 349,
+        "Xanh 365 - Dĩ An": 328,
+        "Xanh Bình Chiểu": 106,
+        "Xanh Linh Xuân": 329,
+        "VP": null,
+        "TOTAL": 1162
+      },
+      "tong_doanh_thu": {
+        "HC2": 1756606000,
+        "HC6": 5518148000,
+        "Xanh 365 - Dĩ An": 3552241000,
+        "Xanh Bình Chiểu": 2261151800,
+        "Xanh Linh Xuân": 2704807000,
+        "VP": 189911120,
+        "TOTAL": 15982864920
+      },
+      "doanh_thu_xe_may": null,
+      "doanh_thu_phu_tung": {
+        "HC2": 25245000,
+        "HC6": 157926000,
+        "Xanh 365 - Dĩ An": 46760000,
+        "Xanh Bình Chiểu": 37208800,
+        "Xanh Linh Xuân": 25698000,
+        "VP": 0,
+        "TOTAL": 292837800
+      },
+      "doanh_thu_dich_vu": null,
+      "tong_gia_von": {
+        "HC2": 1665619971,
+        "HC6": 5087582324.88,
+        "Xanh 365 - Dĩ An": 3131034273,
+        "Xanh Bình Chiểu": 2061086810.88,
+        "Xanh Linh Xuân": 2361439667,
+        "VP": 371306360,
+        "TOTAL": 14678069406.76
+      },
+      "chi_phi_tai_chinh": {
+        "HC2": 10492057.2,
+        "HC6": 53719332.89,
+        "Xanh 365 - Dĩ An": 57496473.48,
+        "Xanh Bình Chiểu": 31895853.9,
+        "Xanh Linh Xuân": 44486322.55,
+        "VP": 0,
+        "TOTAL": 198090040.03
+      },
+      "tong_chi_phi": {
+        "HC2": 257108779.14,
+        "HC6": 476100304.33,
+        "Xanh 365 - Dĩ An": 507100726.59,
+        "Xanh Bình Chiểu": 319539473.88,
+        "Xanh Linh Xuân": 434888204.7,
+        "VP": 0,
+        "TOTAL": 1994737488.64
+      },
+      "tong_thu_nhap_khac": {
+        "HC2": 33618646.93,
+        "HC6": 177329803.48,
+        "Xanh 365 - Dĩ An": 469321802.8,
+        "Xanh Bình Chiểu": 285397534.27,
+        "Xanh Linh Xuân": 312656313.53,
+        "VP": 2312048,
+        "TOTAL": 1280636149
+      },
+      "loi_nhuan_truoc_thue": {
+        "HC2": -140180322.12,
+        "HC6": 92023568.35,
+        "Xanh 365 - Dĩ An": 294403911.43,
+        "Xanh Bình Chiểu": 157933040.43,
+        "Xanh Linh Xuân": 141300295.57,
+        "VP": 9562048,
+        "TOTAL": 555042541.66
+      },
+      "loi_nhuan_sau_thue": {
+        "HC2": -140180322.12,
+        "HC6": 92023568.35,
+        "Xanh 365 - Dĩ An": 294403911.43,
+        "Xanh Bình Chiểu": 157933040.43,
+        "Xanh Linh Xuân": 141300295.57,
+        "VP": 9562048,
+        "TOTAL": 555042541.66
+      }
+    },
+    "rows": [
+      {
+        "row": 8,
+        "stt": "I/",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "TỔNG SỐ LƯỢNG XE BÁN",
+        "values": {
+          "HC2": 40,
+          "HC6": 149,
+          "Xanh 365 - Dĩ An": 154,
+          "Xanh Bình Chiểu": 92,
+          "Xanh Linh Xuân": 102,
+          "VP": 0,
+          "TOTAL": 537
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 9,
+        "stt": "1",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe Yamaha",
+        "values": {
+          "HC2": 12,
+          "HC6": 46,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 58
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 10,
+        "stt": "2",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe hãng khác (trừ xe NK)",
+        "values": {
+          "HC2": 12,
+          "HC6": 40,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 52
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 11,
+        "stt": "3",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 2,
+          "HC6": 3,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 5
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 12,
+        "stt": "4",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe 50 cc",
+        "values": {
+          "HC2": 7,
+          "HC6": 38,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 45
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 13,
+        "stt": "5",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 7,
+          "HC6": 22,
+          "Xanh 365 - Dĩ An": 154,
+          "Xanh Bình Chiểu": 92,
+          "Xanh Linh Xuân": 102,
+          "VP": null,
+          "TOTAL": 377
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 14,
+        "stt": "6",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán sỉ xe nội bộ (Yamaha)",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 15,
+        "stt": "7",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán sỉ xe doanh nghiệp Trường Thành",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 16,
+        "stt": "8",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán xe sỉ khác",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 17,
+        "stt": "9",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Lợi nhuận gộp/xe bán lẻ",
+        "values": {
+          "HC2": -3504508.05,
+          "HC6": 617607.84,
+          "Xanh 365 - Dĩ An": 1911713.71,
+          "Xanh Bình Chiểu": 1716663.48,
+          "Xanh Linh Xuân": 1385297.02,
+          "VP": null,
+          "TOTAL": 1033598.77
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 18,
+        "stt": "10",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Lợi nhuận gộp/xe bán sỉ",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 19,
+        "stt": "11",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Tổng lượt xe vào dịch vụ",
+        "values": {
+          "HC2": 50,
+          "HC6": 349,
+          "Xanh 365 - Dĩ An": 328,
+          "Xanh Bình Chiểu": 106,
+          "Xanh Linh Xuân": 329,
+          "VP": null,
+          "TOTAL": 1162
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 20,
+        "stt": "II/",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "TỔNG DOANH THU",
+        "values": {
+          "HC2": 1756606000,
+          "HC6": 5518148000,
+          "Xanh 365 - Dĩ An": 3552241000,
+          "Xanh Bình Chiểu": 2261151800,
+          "Xanh Linh Xuân": 2704807000,
+          "VP": 189911120,
+          "TOTAL": 15982864920
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 22,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ Yamaha",
+        "values": {
+          "HC2": 524200000,
+          "HC6": 1891300000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 2415500000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 23,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ hãng khác (Trừ xe NK)",
+        "values": {
+          "HC2": 716000000,
+          "HC6": 1748000000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 2464000000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 24,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 90000000,
+          "HC6": 144000000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 234000000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 25,
+        "stt": "4",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ xe 50 CC",
+        "values": {
+          "HC2": 130280000,
+          "HC6": 720530000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 850810000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 26,
+        "stt": "5",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 138600000,
+          "HC6": 412000000,
+          "Xanh 365 - Dĩ An": 3082890000,
+          "Xanh Bình Chiểu": 1974400000,
+          "Xanh Linh Xuân": 2336390000,
+          "VP": null,
+          "TOTAL": 7944280000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 27,
+        "stt": "6",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán sỉ cho nội bộ (Yamaha)",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 28,
+        "stt": "7",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 30,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng, phụ kiện lẻ bán hàng",
+        "values": {
+          "HC2": 25245000,
+          "HC6": 157926000,
+          "Xanh 365 - Dĩ An": 46760000,
+          "Xanh Bình Chiểu": 37208800,
+          "Xanh Linh Xuân": 25698000,
+          "VP": 0,
+          "TOTAL": 292837800
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 31,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu thụ tùng, phị kiện lẻ dịch vụ",
+        "values": {
+          "HC2": 27693000,
+          "HC6": 96672000,
+          "Xanh 365 - Dĩ An": 137916000,
+          "Xanh Bình Chiểu": 101330000,
+          "Xanh Linh Xuân": 127930000,
+          "VP": 0,
+          "TOTAL": 491541000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 32,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng, phụ kiện bộ phận kho",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 33,
+        "stt": "4",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng,phu kiện sỉ nội bộ yamaha",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 34,
+        "stt": "5",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng, phụ kiện sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 36,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu gia công ngoài",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 1500000,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": 1900000,
+          "VP": 0,
+          "TOTAL": 3400000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 37,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu tiền công",
+        "values": {
+          "HC2": 1394000,
+          "HC6": 6180000,
+          "Xanh 365 - Dĩ An": 16243000,
+          "Xanh Bình Chiểu": 4624000,
+          "Xanh Linh Xuân": 15483000,
+          "VP": 0,
+          "TOTAL": 43924000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 38,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu vệ sinh kim phun, buồng đốt, họng ga",
+        "values": {
+          "HC2": 4400000,
+          "HC6": 8581000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 12981000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 39,
+        "stt": "4",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phiếu bảo trì Vinfast tháng 9/2026",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 40,
+        "stt": "5",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phiếu bảo trì Kymco",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 42,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Dịch vụ đăng ký biển số",
+        "values": {
+          "HC2": 95750000,
+          "HC6": 319425000,
+          "Xanh 365 - Dĩ An": 263750000,
+          "Xanh Bình Chiểu": 141955000,
+          "Xanh Linh Xuân": 191300000,
+          "VP": 378556360,
+          "TOTAL": 1390736360
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 43,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bảo hiểm",
+        "values": {
+          "HC2": 2494000,
+          "HC6": 10234000,
+          "Xanh 365 - Dĩ An": 3182000,
+          "Xanh Bình Chiểu": 1634000,
+          "Xanh Linh Xuân": 6106000,
+          "VP": null,
+          "TOTAL": 23650000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 44,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phí gia hạn thiết bị định vị",
+        "values": {
+          "HC2": 550000,
+          "HC6": 3300000,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 3850000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 45,
+        "stt": "III/",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "TỔNG GIÁ VỐN",
+        "values": {
+          "HC2": 1665619971,
+          "HC6": 5087582324.88,
+          "Xanh 365 - Dĩ An": 3131034273,
+          "Xanh Bình Chiểu": 2061086810.88,
+          "Xanh Linh Xuân": 2361439667,
+          "VP": 371306360,
+          "TOTAL": 14678069406.76
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 47,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ Yamaha",
+        "values": {
+          "HC2": 532911000,
+          "HC6": 1858948000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 2391859000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 48,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ hãng khác (Trừ xe NK)",
+        "values": {
+          "HC2": 716000000,
+          "HC6": 1711210000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 2427210000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 49,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 74264100,
+          "HC6": 135000000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 209264100
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 50,
+        "stt": "4",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ xe 50CC",
+        "values": {
+          "HC2": 112950000,
+          "HC6": 624714999.88,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 737664999.88
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 51,
+        "stt": "5",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 121573000,
+          "HC6": 388744000,
+          "Xanh 365 - Dĩ An": 2865772800,
+          "Xanh Bình Chiểu": 1841096600,
+          "Xanh Linh Xuân": 2166469400,
+          "VP": null,
+          "TOTAL": 7383655800
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 52,
+        "stt": "6",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán sỉ cho nội bộ (Yamaha)",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 53,
+        "stt": "7",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán sỉ (Trường Thành)",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 54,
+        "stt": "8",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán xe sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 56,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phụ kiện lẻ bán hàng",
+        "values": {
+          "HC2": 12566267,
+          "HC6": 53363688,
+          "Xanh 365 - Dĩ An": 6533869,
+          "Xanh Bình Chiểu": 19642375,
+          "Xanh Linh Xuân": 16261760,
+          "VP": null,
+          "TOTAL": 108367959
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 57,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phị kiện lẻ dịch vụ",
+        "values": {
+          "HC2": 11809984,
+          "HC6": 43983557,
+          "Xanh 365 - Dĩ An": 36757304,
+          "Xanh Bình Chiểu": 83387335.88,
+          "Xanh Linh Xuân": 20811007,
+          "VP": null,
+          "TOTAL": 196749187.88
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 58,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phụ kiện bộ phận kho",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 59,
+        "stt": "4",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phu kiện sỉ nội bộ yamaha",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 60,
+        "stt": "5",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phụ kiện sỉ khác (Trường Thành)",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 62,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn gia công ngoài",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 700000,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": 900000,
+          "VP": 0,
+          "TOTAL": 1600000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 63,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn tiền công",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 64,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn vệ sinh kim phun, buồng đốt",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 65,
+        "stt": "4",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phiếu bảo trì Kymco",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 66,
+        "stt": "5",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phiếu bảo trì Vinfast",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 68,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn Dịch vụ đăng ký biển số",
+        "values": {
+          "HC2": 82578620,
+          "HC6": 266888580,
+          "Xanh 365 - Dĩ An": 220548800,
+          "Xanh Bình Chiểu": 116590000,
+          "Xanh Linh Xuân": 155613000,
+          "VP": 371306360,
+          "TOTAL": 1213525360
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 69,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán Bảo hiểm xe máy",
+        "values": {
+          "HC2": 565500,
+          "HC6": 2320500,
+          "Xanh 365 - Dĩ An": 721500,
+          "Xanh Bình Chiểu": 370500,
+          "Xanh Linh Xuân": 1384500,
+          "VP": null,
+          "TOTAL": 5362500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 70,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phí gia hạn thiết bị định vị",
+        "values": {
+          "HC2": 401500.0,
+          "HC6": 2409000,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 2810500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 71,
+        "stt": "IV/",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "TỔNG LỢI NHUẬN GỘP",
+        "values": {
+          "HC2": 83308705,
+          "HC6": 390790596.06,
+          "Xanh 365 - Dĩ An": 332158523.24,
+          "Xanh Bình Chiểu": 192060456,
+          "Xanh Linh Xuân": 263516084,
+          "VP": 7250000,
+          "TOTAL": 1269084364.3
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 73,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ Yamaha",
+        "values": {
+          "HC2": -8711000,
+          "HC6": 32352000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 23641000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 74,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ hãng khác (Trừ xe NK)",
+        "values": {
+          "HC2": 0,
+          "HC6": 36790000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 36790000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 75,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 15735900,
+          "HC6": 9000000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 24735900
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 76,
+        "stt": "4",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ xe 50CC",
+        "values": {
+          "HC2": 17330000,
+          "HC6": 95815000.12,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 113145000.12
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 77,
+        "stt": "5",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 17027000,
+          "HC6": 23256000,
+          "Xanh 365 - Dĩ An": 217117200,
+          "Xanh Bình Chiểu": 133303400,
+          "Xanh Linh Xuân": 169920600,
+          "VP": null,
+          "TOTAL": 560624200
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 78,
+        "stt": "6",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán sỉ cho Yamaha",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 79,
+        "stt": "7",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 81,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phụ kiện lẻ bán hàng",
+        "values": {
+          "HC2": 10379225,
+          "HC6": 77729526,
+          "Xanh 365 - Dĩ An": 30276271,
+          "Xanh Bình Chiểu": 10604076,
+          "Xanh Linh Xuân": 15683839,
+          "VP": 0,
+          "TOTAL": 144672937
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 82,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phị kiện lẻ dịch vụ",
+        "values": {
+          "HC2": 10505200,
+          "HC6": 39746149.94,
+          "Xanh 365 - Dĩ An": 22060352.24,
+          "Xanh Bình Chiểu": 16900480,
+          "Xanh Linh Xuân": 21020145,
+          "VP": 0,
+          "TOTAL": 110232327.18
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 83,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phụ kiện bộ phận kho",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 84,
+        "stt": "4",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng,phu kiện sỉ Nội bộ",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 85,
+        "stt": "5",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phụ kiện sỉ khác Trường Thành",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 87,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Gia công ngoài",
+        "values": {
+          "HC2": 0,
+          "HC6": 0,
+          "Xanh 365 - Dĩ An": 800000,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 1000000,
+          "VP": 0,
+          "TOTAL": 1800000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 88,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Tiền công",
+        "values": {
+          "HC2": 4400000,
+          "HC6": 8581000,
+          "Xanh 365 - Dĩ An": 16243000,
+          "Xanh Bình Chiểu": 4624000,
+          "Xanh Linh Xuân": 15483000,
+          "VP": 0,
+          "TOTAL": 49331000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 89,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Vệ sinh kim phun, buồng đốt",
+        "values": {
+          "HC2": 1394000,
+          "HC6": 6180000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 7574000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 90,
+        "stt": "4",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phiếu bảo trì Kymco",
+        "values": {
+          "HC2": 0,
+          "HC6": 0,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 91,
+        "stt": "5",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phiếu bảo trì Vinfast tháng 8.2026",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 93,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Dịch vụ đăng ký biển số",
+        "values": {
+          "HC2": 13171380,
+          "HC6": 52536420,
+          "Xanh 365 - Dĩ An": 43201200,
+          "Xanh Bình Chiểu": 25365000,
+          "Xanh Linh Xuân": 35687000,
+          "VP": 7250000,
+          "TOTAL": 177211000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 94,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán bảo hiểm xe máy",
+        "values": {
+          "HC2": 1928500,
+          "HC6": 7913500,
+          "Xanh 365 - Dĩ An": 2460500,
+          "Xanh Bình Chiểu": 1263500,
+          "Xanh Linh Xuân": 4721500,
+          "VP": 0,
+          "TOTAL": 18287500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 95,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phí gia hạn thiết bị định vị",
+        "values": {
+          "HC2": 148500.0,
+          "HC6": 891000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 1039500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 96,
+        "stt": "V/",
+        "section": "DOANH THU HOẠT ĐỘNG TÀI CHÍNH",
+        "chi_tieu": "DOANH THU HOẠT ĐỘNG TÀI CHÍNH",
+        "values": {
+          "HC2": 1105.09,
+          "HC6": 3473.14,
+          "Xanh 365 - Dĩ An": 24311.98,
+          "Xanh Bình Chiểu": 14524.04,
+          "Xanh Linh Xuân": 16102.74,
+          "VP": 0,
+          "TOTAL": 59517.0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 97,
+        "stt": "VI/",
+        "section": "CHI PHÍ TÀI CHÍNH",
+        "chi_tieu": "CHI PHÍ TÀI CHÍNH",
+        "values": {
+          "HC2": 10492057.2,
+          "HC6": 53719332.89,
+          "Xanh 365 - Dĩ An": 57496473.48,
+          "Xanh Bình Chiểu": 31895853.9,
+          "Xanh Linh Xuân": 44486322.55,
+          "VP": 0,
+          "TOTAL": 198090040.03
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 98,
+        "stt": "1",
+        "section": "CHI PHÍ TÀI CHÍNH",
+        "chi_tieu": "- Trong đó lãi vay:",
+        "values": {
+          "HC2": 10492057.2,
+          "HC6": 53719332.89,
+          "Xanh 365 - Dĩ An": 57496473.48,
+          "Xanh Bình Chiểu": 31895853.9,
+          "Xanh Linh Xuân": 44486322.55,
+          "VP": 0,
+          "TOTAL": 198090040.03
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 99,
+        "stt": "VII/",
+        "section": "TỔNG CHÍ PHÍ",
+        "chi_tieu": "TỔNG CHÍ PHÍ",
+        "values": {
+          "HC2": 257108779.14,
+          "HC6": 476100304.33,
+          "Xanh 365 - Dĩ An": 507100726.59,
+          "Xanh Bình Chiểu": 319539473.88,
+          "Xanh Linh Xuân": 434888204.7,
+          "VP": 0,
+          "TOTAL": 1994737488.64
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 100,
+        "stt": "1",
+        "section": "TỔNG CHÍ PHÍ",
+        "chi_tieu": "Chi phí quản lý bán hàng(Thuyết minh sheet tk 641)",
+        "values": {
+          "HC2": 227496076.72,
+          "HC6": 365792987.82,
+          "Xanh 365 - Dĩ An": 393091822.27,
+          "Xanh Bình Chiểu": 251430258.31,
+          "Xanh Linh Xuân": 359375813.53,
+          "VP": 0,
+          "TOTAL": 1597186958.64
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 101,
+        "stt": "2",
+        "section": "TỔNG CHÍ PHÍ",
+        "chi_tieu": "Chi phí quản lý doanh nghiệp (Thuyết minh sheet TK 642)",
+        "values": {
+          "HC2": 29612702.42,
+          "HC6": 110307316.52,
+          "Xanh 365 - Dĩ An": 114008904.32,
+          "Xanh Bình Chiểu": 68109215.57,
+          "Xanh Linh Xuân": 75512391.17,
+          "VP": 0,
+          "TOTAL": 397550530
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 102,
+        "stt": "VIII/",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "TỔNG THU NHẬP KHÁC",
+        "values": {
+          "HC2": 33618646.93,
+          "HC6": 177329803.48,
+          "Xanh 365 - Dĩ An": 469321802.8,
+          "Xanh Bình Chiểu": 285397534.27,
+          "Xanh Linh Xuân": 312656313.53,
+          "VP": 2312048,
+          "TOTAL": 1280636149
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 103,
+        "stt": "1",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Hoa hồng trả góp",
+        "values": {
+          "HC2": 11737096,
+          "HC6": 107097500.56,
+          "Xanh 365 - Dĩ An": 524682.37,
+          "Xanh Bình Chiểu": 5297722.06,
+          "Xanh Linh Xuân": 465000,
+          "VP": 0,
+          "TOTAL": 125122001
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 104,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "HD Saison (Tháng 7)",
+        "values": {
+          "HC2": 11737096,
+          "HC6": 62599745,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 74336841
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 105,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Shinhan (SVFC)",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": 465000,
+          "VP": 0,
+          "TOTAL": 465000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 106,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Jaccs",
+        "values": {
+          "HC2": null,
+          "HC6": 40203000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 40203000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 107,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "MC Credit",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 108,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Hom Credit",
+        "values": {
+          "HC2": null,
+          "HC6": 4294755.56,
+          "Xanh 365 - Dĩ An": 524682.37,
+          "Xanh Bình Chiểu": 5297722.06,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 10117160
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 109,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Payoo",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 110,
+        "stt": "2",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập từ chương trình khuyến mãi Yamaha",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 111,
+        "stt": "3",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập từ chương trình khuyến mãi Honda",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 112,
+        "stt": "4",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập khác (Thu cà thẻ Visa)",
+        "values": {
+          "HC2": 618000,
+          "HC6": 3404000,
+          "Xanh 365 - Dĩ An": 999000,
+          "Xanh Bình Chiểu": 636000,
+          "Xanh Linh Xuân": 2351000,
+          "VP": 0,
+          "TOTAL": 8008000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 113,
+        "stt": "5",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Điện năng lựơng mặt trời.",
+        "values": {
+          "HC2": 0,
+          "HC6": 0,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 2312048,
+          "TOTAL": 2312048
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 114,
+        "stt": "6",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập chiết khấu xe Victoria",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 115,
+        "stt": "7",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Thưởng chỉ tiêu quý 3/2026",
+        "values": {
+          "HC2": 6040730.77,
+          "HC6": 18985153.85,
+          "Xanh 365 - Dĩ An": 132896076.92,
+          "Xanh Bình Chiểu": 79392461.54,
+          "Xanh Linh Xuân": 88022076.92,
+          "VP": null,
+          "TOTAL": 325336500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 116,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Thưởng chỉ tiêu tháng 9/2026",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": null
+        },
+        "has_numeric": false
+      },
+      {
+        "row": 117,
+        "stt": "8",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập PT 51 (CTKM VF) tháng 9 /2026",
+        "values": {
+          "HC2": 12938859.42,
+          "HC6": 40664986.74,
+          "Xanh 365 - Dĩ An": 284654907.16,
+          "Xanh Bình Chiểu": 170053580.9,
+          "Xanh Linh Xuân": 188537665.78,
+          "VP": null,
+          "TOTAL": 696850000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 118,
+        "stt": "9",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập bù tồn",
+        "values": {
+          "HC2": 2283960.74,
+          "HC6": 7178162.33,
+          "Xanh 365 - Dĩ An": 50247136.34,
+          "Xanh Bình Chiểu": 30017769.76,
+          "Xanh Linh Xuân": 33280570.82,
+          "VP": null,
+          "TOTAL": 123007600
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 119,
+        "stt": "10",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập từ chương trình Platfom (HĐ T5-T7)",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 120,
+        "stt": "IX/",
+        "section": "TỔNG LỢI NHUẬN TRƯỚC THUẾ",
+        "chi_tieu": "TỔNG LỢI NHUẬN TRƯỚC THUẾ",
+        "values": {
+          "HC2": -140180322.12,
+          "HC6": 92023568.35,
+          "Xanh 365 - Dĩ An": 294403911.43,
+          "Xanh Bình Chiểu": 157933040.43,
+          "Xanh Linh Xuân": 141300295.57,
+          "VP": 9562048,
+          "TOTAL": 555042541.66
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 121,
+        "stt": "",
+        "section": "TỔNG LỢI NHUẬN TRƯỚC THUẾ",
+        "chi_tieu": "CHI PHÍ THUẾ TNDN HIỆN HÀNH:",
+        "values": {
+          "HC2": 0,
+          "HC6": 0,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 122,
+        "stt": "X/",
+        "section": "TỔNG LỢI NHUẬN SAU THUẾ:",
+        "chi_tieu": "TỔNG LỢI NHUẬN SAU THUẾ:",
+        "values": {
+          "HC2": -140180322.12,
+          "HC6": 92023568.35,
+          "Xanh 365 - Dĩ An": 294403911.43,
+          "Xanh Bình Chiểu": 157933040.43,
+          "Xanh Linh Xuân": 141300295.57,
+          "VP": 9562048,
+          "TOTAL": 555042541.66
+        },
+        "has_numeric": true
+      }
+    ],
+    "signers": {
+      "ngay_lap": "TP Hồ Chí Minh ngày 30 tháng 09 năm 2026"
+    }
+  },
+  "kqkd_thang_10_2026": {
+    "month": "Tháng 10/2026",
+    "branches": [
+      "HC2",
+      "HC6",
+      "Xanh 365 - Dĩ An",
+      "Xanh Bình Chiểu",
+      "Xanh Linh Xuân",
+      "VP",
+      "TOTAL"
+    ],
+    "key_metrics": {
+      "tong_so_luong_xe_ban": {
+        "HC2": 35,
+        "HC6": 78,
+        "Xanh 365 - Dĩ An": 101,
+        "Xanh Bình Chiểu": 60,
+        "Xanh Linh Xuân": 104,
+        "VP": 71,
+        "TOTAL": 449
+      },
+      "tong_luot_xe_vao_dich_vu": {
+        "HC2": 91,
+        "HC6": 463,
+        "Xanh 365 - Dĩ An": 239,
+        "Xanh Bình Chiểu": 119,
+        "Xanh Linh Xuân": 257,
+        "VP": null,
+        "TOTAL": 1169
+      },
+      "tong_doanh_thu": {
+        "HC2": 1333555000,
+        "HC6": 2813575000,
+        "Xanh 365 - Dĩ An": 2580760962,
+        "Xanh Bình Chiểu": 1476567931,
+        "Xanh Linh Xuân": 2629909656,
+        "VP": 2807068099.64,
+        "TOTAL": 13641436648.64
+      },
+      "doanh_thu_xe_may": null,
+      "doanh_thu_phu_tung": {
+        "HC2": 9732000,
+        "HC6": 71482000,
+        "Xanh 365 - Dĩ An": 35106500,
+        "Xanh Bình Chiểu": 11457300,
+        "Xanh Linh Xuân": 25309500,
+        "VP": 0,
+        "TOTAL": 153087300
+      },
+      "doanh_thu_dich_vu": null,
+      "tong_gia_von": {
+        "HC2": 1206903639,
+        "HC6": 2525761723,
+        "Xanh 365 - Dĩ An": 2365726385.84,
+        "Xanh Bình Chiểu": 1363920077.72,
+        "Xanh Linh Xuân": 2430517757.96,
+        "VP": 2799838099.64,
+        "TOTAL": 12692667683.16
+      },
+      "chi_phi_tai_chinh": {
+        "HC2": 22844438.33,
+        "HC6": 50910462.57,
+        "Xanh 365 - Dĩ An": 65922522.05,
+        "Xanh Bình Chiểu": 39161894.29,
+        "Xanh Linh Xuân": 67880616.76,
+        "VP": 0,
+        "TOTAL": 246719934
+      },
+      "tong_chi_phi": {
+        "HC2": 267313841.04,
+        "HC6": 454529719.73,
+        "Xanh 365 - Dĩ An": 507994513.59,
+        "Xanh Bình Chiểu": 319689282.86,
+        "Xanh Linh Xuân": 477691456.08,
+        "VP": 0,
+        "TOTAL": 2027218813.29
+      },
+      "tong_thu_nhap_khac": {
+        "HC2": 49426258.17,
+        "HC6": 144949711.07,
+        "Xanh 365 - Dĩ An": 451642965.44,
+        "Xanh Bình Chiểu": 302518230.92,
+        "Xanh Linh Xuân": 479183011.4,
+        "VP": 152318,
+        "TOTAL": 1427872495
+      },
+      "loi_nhuan_truoc_thue": {
+        "HC2": -91231759.83,
+        "HC6": -21756787.69,
+        "Xanh 365 - Dĩ An": 158695904.17,
+        "Xanh Bình Chiểu": 95484450.55,
+        "Xanh Linh Xuân": 200896711.98,
+        "VP": 7382318,
+        "TOTAL": 349470837.19
+      },
+      "loi_nhuan_sau_thue": {
+        "HC2": -91231759.83,
+        "HC6": -21756787.69,
+        "Xanh 365 - Dĩ An": 158695904.17,
+        "Xanh Bình Chiểu": 95484450.55,
+        "Xanh Linh Xuân": 200896711.98,
+        "VP": 7382318,
+        "TOTAL": 349470837.19
+      }
+    },
+    "rows": [
+      {
+        "row": 8,
+        "stt": "I/",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "TỔNG SỐ LƯỢNG XE BÁN",
+        "values": {
+          "HC2": 35,
+          "HC6": 78,
+          "Xanh 365 - Dĩ An": 101,
+          "Xanh Bình Chiểu": 60,
+          "Xanh Linh Xuân": 104,
+          "VP": 71,
+          "TOTAL": 449
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 9,
+        "stt": "1",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe Yamaha",
+        "values": {
+          "HC2": 9,
+          "HC6": 21,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 30
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 10,
+        "stt": "2",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe hãng khác (trừ xe NK)",
+        "values": {
+          "HC2": 12,
+          "HC6": 21,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 33
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 11,
+        "stt": "3",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 0,
+          "HC6": 2,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 2
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 12,
+        "stt": "4",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe 50 cc",
+        "values": {
+          "HC2": 6,
+          "HC6": 12,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 18
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 13,
+        "stt": "5",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 8,
+          "HC6": 22,
+          "Xanh 365 - Dĩ An": 101,
+          "Xanh Bình Chiểu": 60,
+          "Xanh Linh Xuân": 104,
+          "VP": null,
+          "TOTAL": 295
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 14,
+        "stt": "6",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán sỉ xe nội bộ (Yamaha)",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 68,
+          "TOTAL": 68
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 15,
+        "stt": "8",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Số lượng bán xe sỉ khác",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 3,
+          "TOTAL": 3
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 16,
+        "stt": "9",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Lợi nhuận gộp/xe bán lẻ",
+        "values": {
+          "HC2": -2606621.71,
+          "HC6": -278933.18,
+          "Xanh 365 - Dĩ An": 1571246.58,
+          "Xanh Bình Chiểu": 1591407.51,
+          "Xanh Linh Xuân": 1931699.15,
+          "VP": null,
+          "TOTAL": 778331.49
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 17,
+        "stt": "10",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Lợi nhuận gộp/xe bán sỉ",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 18,
+        "stt": "11",
+        "section": "TỔNG SỐ LƯỢNG XE BÁN",
+        "chi_tieu": "Tổng lượt xe vào dịch vụ",
+        "values": {
+          "HC2": 91,
+          "HC6": 463,
+          "Xanh 365 - Dĩ An": 239,
+          "Xanh Bình Chiểu": 119,
+          "Xanh Linh Xuân": 257,
+          "VP": null,
+          "TOTAL": 1169
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 19,
+        "stt": "II/",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "TỔNG DOANH THU",
+        "values": {
+          "HC2": 1333555000,
+          "HC6": 2813575000,
+          "Xanh 365 - Dĩ An": 2580760962,
+          "Xanh Bình Chiểu": 1476567931,
+          "Xanh Linh Xuân": 2629909656,
+          "VP": 2807068099.64,
+          "TOTAL": 13641436648.64
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 21,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ Yamaha",
+        "values": {
+          "HC2": 384400000,
+          "HC6": 887000000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 1271400000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 22,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ hãng khác (Trừ xe NK)",
+        "values": {
+          "HC2": 498500000,
+          "HC6": 754964000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 1253464000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 23,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 0,
+          "HC6": 100500000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 100500000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 24,
+        "stt": "4",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ xe 50 CC",
+        "values": {
+          "HC2": 145970000,
+          "HC6": 253290000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 399260000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 25,
+        "stt": "5",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 153100000,
+          "HC6": 409700000,
+          "Xanh 365 - Dĩ An": 2218700000,
+          "Xanh Bình Chiểu": 1269100000,
+          "Xanh Linh Xuân": 2257400000,
+          "VP": null,
+          "TOTAL": 6308000000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 26,
+        "stt": "6",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán sỉ cho nội bộ (Yamaha)",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 2391041999.64,
+          "TOTAL": 2391041999.64
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 27,
+        "stt": "7",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bán sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 51100000,
+          "TOTAL": 51100000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 29,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng, phụ kiện lẻ bán hàng",
+        "values": {
+          "HC2": 9732000,
+          "HC6": 71482000,
+          "Xanh 365 - Dĩ An": 35106500,
+          "Xanh Bình Chiểu": 11457300,
+          "Xanh Linh Xuân": 25309500,
+          "VP": 0,
+          "TOTAL": 153087300
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 30,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu thụ tùng, phị kiện lẻ dịch vụ",
+        "values": {
+          "HC2": 51173000,
+          "HC6": 136921000,
+          "Xanh 365 - Dĩ An": 96595000,
+          "Xanh Bình Chiểu": 58040000,
+          "Xanh Linh Xuân": 136140000,
+          "VP": 0,
+          "TOTAL": 478869000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 31,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng, phụ kiện bộ phận kho",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 32,
+        "stt": "4",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng,phu kiện sỉ nội bộ yamaha",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 33,
+        "stt": "5",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phụ tùng, phụ kiện sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 35,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu gia công ngoài",
+        "values": {
+          "HC2": null,
+          "HC6": 2340000,
+          "Xanh 365 - Dĩ An": 1802000,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": 350000,
+          "VP": 0,
+          "TOTAL": 4492000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 36,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu tiền công",
+        "values": {
+          "HC2": 4130000,
+          "HC6": 7602000,
+          "Xanh 365 - Dĩ An": 17831000,
+          "Xanh Bình Chiểu": 9645000,
+          "Xanh Linh Xuân": 27516160,
+          "VP": 0,
+          "TOTAL": 66724160
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 37,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu vệ sinh kim phun, buồng đốt, họng ga",
+        "values": {
+          "HC2": 5980000,
+          "HC6": 12184000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 18164000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 38,
+        "stt": "4",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phiếu bảo trì Vinfast tháng 10/2026",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 14844462,
+          "Xanh Bình Chiểu": 22563631,
+          "Xanh Linh Xuân": 26955996,
+          "VP": null,
+          "TOTAL": 64364089
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 39,
+        "stt": "5",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phiếu bảo trì Kymco",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 41,
+        "stt": "1",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Dịch vụ đăng ký biển số",
+        "values": {
+          "HC2": 77560000,
+          "HC6": 164214000,
+          "Xanh 365 - Dĩ An": 194850000,
+          "Xanh Bình Chiểu": 103010000,
+          "Xanh Linh Xuân": 149100000,
+          "VP": 364926100,
+          "TOTAL": 1053660100
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 42,
+        "stt": "2",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu bảo hiểm",
+        "values": {
+          "HC2": 3010000,
+          "HC6": 8428000,
+          "Xanh 365 - Dĩ An": 1032000,
+          "Xanh Bình Chiểu": 2752000,
+          "Xanh Linh Xuân": 7138000,
+          "VP": null,
+          "TOTAL": 22360000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 43,
+        "stt": "3",
+        "section": "TỔNG DOANH THU",
+        "chi_tieu": "Doanh thu phí gia hạn thiết bị định vị",
+        "values": {
+          "HC2": null,
+          "HC6": 4950000,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 4950000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 44,
+        "stt": "III/",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "TỔNG GIÁ VỐN",
+        "values": {
+          "HC2": 1206903639,
+          "HC6": 2525761723,
+          "Xanh 365 - Dĩ An": 2365726385.84,
+          "Xanh Bình Chiểu": 1363920077.72,
+          "Xanh Linh Xuân": 2430517757.96,
+          "VP": 2799838099.64,
+          "TOTAL": 12692667683.16
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 46,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ Yamaha",
+        "values": {
+          "HC2": 366576000,
+          "HC6": 850900000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 1217476000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 47,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ hãng khác (Trừ xe NK)",
+        "values": {
+          "HC2": 477600000,
+          "HC6": 733243000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 1210843000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 48,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 0,
+          "HC6": 90000000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 90000000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 49,
+        "stt": "4",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ xe 50CC",
+        "values": {
+          "HC2": 118000000,
+          "HC6": 223734000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 341734000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 50,
+        "stt": "5",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 141249000,
+          "HC6": 366273000,
+          "Xanh 365 - Dĩ An": 2094812600,
+          "Xanh Bình Chiểu": 1225770700,
+          "Xanh Linh Xuân": 2178027000,
+          "VP": null,
+          "TOTAL": 6006132300
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 51,
+        "stt": "6",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán sỉ cho nội bộ (Yamaha)",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 2391041999.64,
+          "TOTAL": 2391041999.64
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 52,
+        "stt": "7",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán xe sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 50920000,
+          "TOTAL": 50920000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 54,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phụ kiện lẻ bán hàng",
+        "values": {
+          "HC2": 3699727,
+          "HC6": 30775428,
+          "Xanh 365 - Dĩ An": 22730214,
+          "Xanh Bình Chiểu": 6931741,
+          "Xanh Linh Xuân": 15927709,
+          "VP": null,
+          "TOTAL": 80064819
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 55,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phị kiện lẻ dịch vụ",
+        "values": {
+          "HC2": 35921212,
+          "HC6": 87640795,
+          "Xanh 365 - Dĩ An": 77547571.84,
+          "Xanh Bình Chiểu": 46588636.72,
+          "Xanh Linh Xuân": 110325548.96,
+          "VP": null,
+          "TOTAL": 358023764.52
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 56,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phụ kiện bộ phận kho",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 57,
+        "stt": "4",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phu kiện sỉ nội bộ yamaha",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 58,
+        "stt": "5",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phụ tùng, phụ kiện sỉ khác (Trường Thành)",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 60,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn gia công ngoài",
+        "values": {
+          "HC2": null,
+          "HC6": 990000,
+          "Xanh 365 - Dĩ An": 650000,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": 150000,
+          "VP": 0,
+          "TOTAL": 1790000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 61,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn tiền công",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 62,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn vệ sinh kim phun, buồng đốt",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 63,
+        "stt": "4",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phiếu bảo trì Kymco",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 64,
+        "stt": "5",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phiếu bảo trì Vinfast",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 66,
+        "stt": "1",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn Dịch vụ đăng ký biển số",
+        "values": {
+          "HC2": 63175200,
+          "HC6": 136681000,
+          "Xanh 365 - Dĩ An": 169752000,
+          "Xanh Bình Chiểu": 84005000,
+          "Xanh Linh Xuân": 124469000,
+          "VP": 357876100,
+          "TOTAL": 935958300
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 67,
+        "stt": "2",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn bán Bảo hiểm xe máy",
+        "values": {
+          "HC2": 682500,
+          "HC6": 1911000,
+          "Xanh 365 - Dĩ An": 234000,
+          "Xanh Bình Chiểu": 624000,
+          "Xanh Linh Xuân": 1618500,
+          "VP": null,
+          "TOTAL": 5070000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 68,
+        "stt": "3",
+        "section": "TỔNG GIÁ VỐN",
+        "chi_tieu": "Giá vốn phí gia hạn thiết bị định vị",
+        "values": {
+          "HC2": null,
+          "HC6": 3613500,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 3613500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 69,
+        "stt": "IV/",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "TỔNG LỢI NHUẬN GỘP",
+        "values": {
+          "HC2": 126651361,
+          "HC6": 287813277,
+          "Xanh 365 - Dĩ An": 215034576.16,
+          "Xanh Bình Chiểu": 112647853.28,
+          "Xanh Linh Xuân": 199391898.04,
+          "VP": 7230000,
+          "TOTAL": 948768965.48
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 71,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ Yamaha",
+        "values": {
+          "HC2": 17824000,
+          "HC6": 36100000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 53924000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 72,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ hãng khác (Trừ xe NK)",
+        "values": {
+          "HC2": 20900000,
+          "HC6": 21721000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 42621000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 73,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ xe nhập khẩu",
+        "values": {
+          "HC2": 0,
+          "HC6": 10500000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 10500000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 74,
+        "stt": "4",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ xe 50CC",
+        "values": {
+          "HC2": 27970000,
+          "HC6": 29556000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 57526000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 75,
+        "stt": "5",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán lẻ xe Vinfast",
+        "values": {
+          "HC2": 11851000,
+          "HC6": 43427000,
+          "Xanh 365 - Dĩ An": 123887400,
+          "Xanh Bình Chiểu": 43329300,
+          "Xanh Linh Xuân": 79373000,
+          "VP": null,
+          "TOTAL": 301867700
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 76,
+        "stt": "6",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán sỉ cho Yamaha",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 77,
+        "stt": "7",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán sỉ khác",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 180000,
+          "TOTAL": 180000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 79,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phụ kiện lẻ bán hàng",
+        "values": {
+          "HC2": 6032273,
+          "HC6": 40706572,
+          "Xanh 365 - Dĩ An": 12376286,
+          "Xanh Bình Chiểu": 4525559,
+          "Xanh Linh Xuân": 9381791,
+          "VP": 0,
+          "TOTAL": 73022481
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 80,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phị kiện lẻ dịch vụ",
+        "values": {
+          "HC2": 15251788,
+          "HC6": 49280205,
+          "Xanh 365 - Dĩ An": 19047428.16,
+          "Xanh Bình Chiểu": 11451363.28,
+          "Xanh Linh Xuân": 25814451.04,
+          "VP": 0,
+          "TOTAL": 120845235.48
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 81,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phụ kiện bộ phận kho",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 82,
+        "stt": "4",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng,phu kiện sỉ Nội bộ",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 83,
+        "stt": "5",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phụ tùng, phụ kiện sỉ khác Trường Thành",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 85,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Gia công ngoài",
+        "values": {
+          "HC2": 0,
+          "HC6": 1350000,
+          "Xanh 365 - Dĩ An": 1152000,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 200000,
+          "VP": 0,
+          "TOTAL": 2702000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 86,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Tiền công",
+        "values": {
+          "HC2": 5980000,
+          "HC6": 12184000,
+          "Xanh 365 - Dĩ An": 17831000,
+          "Xanh Bình Chiểu": 9645000,
+          "Xanh Linh Xuân": 27516160,
+          "VP": 0,
+          "TOTAL": 73156160
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 87,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Vệ sinh kim phun, buồng đốt",
+        "values": {
+          "HC2": 4130000,
+          "HC6": 7602000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 11732000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 88,
+        "stt": "4",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phiếu bảo trì Kymco",
+        "values": {
+          "HC2": 0,
+          "HC6": 0,
+          "Xanh 365 - Dĩ An": 0,
+          "Xanh Bình Chiểu": 0,
+          "Xanh Linh Xuân": 0,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 89,
+        "stt": "5",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phiếu bảo trì Vinfast tháng",
+        "values": {
+          "HC2": 0,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 14844462,
+          "Xanh Bình Chiểu": 22563631,
+          "Xanh Linh Xuân": 26955996,
+          "VP": 0,
+          "TOTAL": 64364089
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 91,
+        "stt": "1",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Dịch vụ đăng ký biển số",
+        "values": {
+          "HC2": 14384800,
+          "HC6": 27533000,
+          "Xanh 365 - Dĩ An": 25098000,
+          "Xanh Bình Chiểu": 19005000,
+          "Xanh Linh Xuân": 24631000,
+          "VP": 7050000,
+          "TOTAL": 117701800
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 92,
+        "stt": "2",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán bảo hiểm xe máy",
+        "values": {
+          "HC2": 2327500,
+          "HC6": 6517000,
+          "Xanh 365 - Dĩ An": 798000,
+          "Xanh Bình Chiểu": 2128000,
+          "Xanh Linh Xuân": 5519500,
+          "VP": 0,
+          "TOTAL": 17290000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 93,
+        "stt": "3",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Phí gia hạn thiết bị định vị",
+        "values": {
+          "HC2": 0,
+          "HC6": 1336500,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 1336500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 94,
+        "stt": "4",
+        "section": "TỔNG LỢI NHUẬN GỘP",
+        "chi_tieu": "Bán phế liệu",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": null
+        },
+        "has_numeric": false
+      },
+      {
+        "row": 95,
+        "stt": "V/",
+        "section": "DOANH THU HOẠT ĐỘNG TÀI CHÍNH",
+        "chi_tieu": "DOANH THU HOẠT ĐỘNG TÀI CHÍNH",
+        "values": {
+          "HC2": 4462.04,
+          "HC6": 9943.97,
+          "Xanh 365 - Dĩ An": 12876.16,
+          "Xanh Bình Chiểu": 7649.21,
+          "Xanh Linh Xuân": 13258.62,
+          "VP": 0,
+          "TOTAL": 48190.0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 96,
+        "stt": "VI/",
+        "section": "CHI PHÍ TÀI CHÍNH",
+        "chi_tieu": "CHI PHÍ TÀI CHÍNH",
+        "values": {
+          "HC2": 22844438.33,
+          "HC6": 50910462.57,
+          "Xanh 365 - Dĩ An": 65922522.05,
+          "Xanh Bình Chiểu": 39161894.29,
+          "Xanh Linh Xuân": 67880616.76,
+          "VP": 0,
+          "TOTAL": 246719934
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 97,
+        "stt": "1",
+        "section": "CHI PHÍ TÀI CHÍNH",
+        "chi_tieu": "- Trong đó lãi vay:",
+        "values": {
+          "HC2": 22844438.33,
+          "HC6": 50910462.57,
+          "Xanh 365 - Dĩ An": 65922522.05,
+          "Xanh Bình Chiểu": 39161894.29,
+          "Xanh Linh Xuân": 67880616.76,
+          "VP": 0,
+          "TOTAL": 246719934
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 98,
+        "stt": "VII/",
+        "section": "TỔNG CHÍ PHÍ",
+        "chi_tieu": "TỔNG CHÍ PHÍ",
+        "values": {
+          "HC2": 267313841.04,
+          "HC6": 454529719.73,
+          "Xanh 365 - Dĩ An": 507994513.59,
+          "Xanh Bình Chiểu": 319689282.86,
+          "Xanh Linh Xuân": 477691456.08,
+          "VP": 0,
+          "TOTAL": 2027218813.29
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 99,
+        "stt": "1",
+        "section": "TỔNG CHÍ PHÍ",
+        "chi_tieu": "Chi phí quản lý bán hàng(Thuyết minh sheet tk 641)",
+        "values": {
+          "HC2": 227496076.72,
+          "HC6": 365792987.82,
+          "Xanh 365 - Dĩ An": 393091822.27,
+          "Xanh Bình Chiểu": 251430258.31,
+          "Xanh Linh Xuân": 359375813.53,
+          "VP": null,
+          "TOTAL": 1597186958.64
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 100,
+        "stt": "2",
+        "section": "TỔNG CHÍ PHÍ",
+        "chi_tieu": "Chi phí quản lý doanh nghiệp (Thuyết minh sheet TK 642)",
+        "values": {
+          "HC2": 39817764.32,
+          "HC6": 88736731.91,
+          "Xanh 365 - Dĩ An": 114902691.32,
+          "Xanh Bình Chiểu": 68259024.55,
+          "Xanh Linh Xuân": 118315642.55,
+          "VP": 0,
+          "TOTAL": 430031854.65
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 101,
+        "stt": "VIII/",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "TỔNG THU NHẬP KHÁC",
+        "values": {
+          "HC2": 49426258.17,
+          "HC6": 144949711.07,
+          "Xanh 365 - Dĩ An": 451642965.44,
+          "Xanh Bình Chiểu": 302518230.92,
+          "Xanh Linh Xuân": 479183011.4,
+          "VP": 152318,
+          "TOTAL": 1427872495
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 102,
+        "stt": "1",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Hoa hồng trả góp",
+        "values": {
+          "HC2": 0,
+          "HC6": 26908580.38,
+          "Xanh 365 - Dĩ An": 615590.43,
+          "Xanh Bình Chiểu": 2586503.19,
+          "Xanh Linh Xuân": 105350,
+          "VP": 0,
+          "TOTAL": 30216024
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 103,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "HD Saison (Tháng )",
+        "values": {
+          "HC2": null,
+          "HC6": 15627404,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 15627404
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 104,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Shinhan (SVFC)",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": 105350,
+          "VP": 0,
+          "TOTAL": 105350
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 105,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Jaccs",
+        "values": {
+          "HC2": null,
+          "HC6": 1845000,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 1845000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 106,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "MC Credit",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 107,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Hom Credit",
+        "values": {
+          "HC2": null,
+          "HC6": 9436176.38,
+          "Xanh 365 - Dĩ An": 615590.43,
+          "Xanh Bình Chiểu": 2586503.19,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 12638270
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 108,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Payoo",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 109,
+        "stt": "2",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập từ chương trình khuyến mãi Yamaha",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 110,
+        "stt": "3",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập từ chương trình khuyến mãi Honda",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 111,
+        "stt": "4",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập khác (Thu cà thẻ Visa)",
+        "values": {
+          "HC2": 3667000,
+          "HC6": 1766000,
+          "Xanh 365 - Dĩ An": 1227000,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": 2682000,
+          "VP": 0,
+          "TOTAL": 9342000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 112,
+        "stt": "5",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Điện năng lựơng mặt trời.",
+        "values": {
+          "HC2": 0,
+          "HC6": 0,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 152318,
+          "TOTAL": 152318
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 113,
+        "stt": "6",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập hỗ trợ Vinfast XD (CCDC)",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 10000000,
+          "Xanh Bình Chiểu": 10000000,
+          "Xanh Linh Xuân": 10000000,
+          "VP": null,
+          "TOTAL": 30000000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 114,
+        "stt": "7",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập chương Trình O2O và CĐX",
+        "values": {
+          "HC2": 13531727.41,
+          "HC6": 30156421.08,
+          "Xanh 365 - Dĩ An": 39048699.09,
+          "Xanh Bình Chiểu": 23197246.98,
+          "Xanh Linh Xuân": 40208561.44,
+          "VP": null,
+          "TOTAL": 146142656
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 115,
+        "stt": "8",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Thưởng chỉ tiêu quý 3/2026",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 116,
+        "stt": "9",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập Thưởng chỉ tiêu tháng 9/2026",
+        "values": {
+          "HC2": 9528818.9,
+          "HC6": 26204251.98,
+          "Xanh 365 - Dĩ An": 120301338.63,
+          "Xanh Bình Chiểu": 71466141.76,
+          "Xanh Linh Xuân": 123874645.72,
+          "VP": null,
+          "TOTAL": 351375197
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 117,
+        "stt": "10",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập PT 51 (CTKM VF) tháng 10 /2026",
+        "values": {
+          "HC2": 20950711.86,
+          "HC6": 57614457.63,
+          "Xanh 365 - Dĩ An": 264502737.29,
+          "Xanh Bình Chiểu": 157130338.98,
+          "Xanh Linh Xuân": 272359254.24,
+          "VP": null,
+          "TOTAL": 772557500
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 118,
+        "stt": "11",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập bù tồn",
+        "values": {
+          "HC2": 1748000,
+          "HC6": 2300000,
+          "Xanh 365 - Dĩ An": 15247600,
+          "Xanh Bình Chiểu": 37438000,
+          "Xanh Linh Xuân": 26453200,
+          "VP": null,
+          "TOTAL": 83186800
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 119,
+        "stt": "12",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập từ chương trình Platfom (HĐ T10)",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": 700000,
+          "Xanh Bình Chiểu": 700000,
+          "Xanh Linh Xuân": 3500000,
+          "VP": null,
+          "TOTAL": 4900000
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 120,
+        "stt": "13",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "Thu nhập từ chương trình EVOUCHER Phụ tùng",
+        "values": {
+          "HC2": null,
+          "HC6": null,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": null,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 121,
+        "stt": "3",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "TỔNG LỢI NHUẬN TRƯỚC THUẾ",
+        "values": {
+          "HC2": -91231759.83,
+          "HC6": -21756787.69,
+          "Xanh 365 - Dĩ An": 158695904.17,
+          "Xanh Bình Chiểu": 95484450.55,
+          "Xanh Linh Xuân": 200896711.98,
+          "VP": 7382318,
+          "TOTAL": 349470837.19
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 122,
+        "stt": "",
+        "section": "TỔNG THU NHẬP KHÁC",
+        "chi_tieu": "CHI PHÍ THUẾ TNDN HIỆN HÀNH:",
+        "values": {
+          "HC2": 0,
+          "HC6": 0,
+          "Xanh 365 - Dĩ An": null,
+          "Xanh Bình Chiểu": null,
+          "Xanh Linh Xuân": null,
+          "VP": 0,
+          "TOTAL": 0
+        },
+        "has_numeric": true
+      },
+      {
+        "row": 123,
+        "stt": "X/",
+        "section": "TỔNG LỢI NHUẬN SAU THUẾ:",
+        "chi_tieu": "TỔNG LỢI NHUẬN SAU THUẾ:",
+        "values": {
+          "HC2": -91231759.83,
+          "HC6": -21756787.69,
+          "Xanh 365 - Dĩ An": 158695904.17,
+          "Xanh Bình Chiểu": 95484450.55,
+          "Xanh Linh Xuân": 200896711.98,
+          "VP": 7382318,
+          "TOTAL": 349470837.19
+        },
+        "has_numeric": true
+      }
+    ],
+    "signers": {
+      "ngay_lap": "TP Hồ Chí Minh ngày 31 tháng 10 năm 2026"
+    }
+  },
+  "ton_kho_cong_no_tai_san_2026": {
+    "title": "BÁO CÁO TỔNG HỢP CÔNG NỢ, TÀI SẢN NĂM 2026",
+    "months": [
+      "Tháng 10",
+      "Tháng 9",
+      "Tháng 8",
+      "Tháng 7",
+      "Tháng 6",
+      "Tháng 5",
+      "Tháng 4",
+      "Tháng 3",
+      "Tháng 2",
+      "Tháng 1"
+    ],
+    "rows": [
+      {
+        "row": 9,
+        "chi_tieu": "TỔNG TÀI SẢN (100=10+20+40)",
+        "ma_so": "100",
+        "monthly": {
+          "Tháng 10": 30302876892.89,
+          "Tháng 9": 30663178664.65,
+          "Tháng 8": 30588240206.41,
+          "Tháng 7": 31978472005.75,
+          "Tháng 6": 36722536253.34,
+          "Tháng 5": 42481096242.35,
+          "Tháng 4": 36889252196.26,
+          "Tháng 3": 32767277448.39,
+          "Tháng 2": 34698061884.85,
+          "Tháng 1": 30975280407.49
+        }
+      },
+      {
+        "row": 10,
+        "chi_tieu": "TỔNG NGUỒN VỐN (200=30+60)",
+        "ma_so": "200",
+        "monthly": {
+          "Tháng 10": 52940067403,
+          "Tháng 9": 48190130719,
+          "Tháng 8": 47895475404,
+          "Tháng 7": 46136870581,
+          "Tháng 6": 49202251549,
+          "Tháng 5": 47577343837.86,
+          "Tháng 4": 47342343007,
+          "Tháng 3": 46387990855,
+          "Tháng 2": 37944205726,
+          "Tháng 1": 36760233900
+        }
+      },
+      {
+        "row": 11,
+        "chi_tieu": "I/ TÀI SẢN (10=11+12)",
+        "ma_so": "10",
+        "monthly": {
+          "Tháng 10": 1725840204.83,
+          "Tháng 9": 1812463100.31,
+          "Tháng 8": 1899085995.78,
+          "Tháng 7": 1985708891.25,
+          "Tháng 6": 2072331786.72,
+          "Tháng 5": 3199110595.48,
+          "Tháng 4": 3423204682.4,
+          "Tháng 3": 1663565327.31,
+          "Tháng 2": 1522126800.48,
+          "Tháng 1": 1663565327.31
+        }
+      },
+      {
+        "row": 12,
+        "chi_tieu": "Giá trị tài sản cố định còn lại",
+        "ma_so": "11",
+        "monthly": {
+          "Tháng 10": 1725840204.83,
+          "Tháng 9": 1812463100.31,
+          "Tháng 8": 1899085995.78,
+          "Tháng 7": 1985708891.25,
+          "Tháng 6": 2072331786.72,
+          "Tháng 5": 3199110595.48,
+          "Tháng 4": 3423204682.4,
+          "Tháng 3": 1663565327.31,
+          "Tháng 2": 1522126800.48,
+          "Tháng 1": 1663565327.31
+        }
+      },
+      {
+        "row": 13,
+        "chi_tieu": "Giá trị phân bổ dài hạn còn lại",
+        "ma_so": "12",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": null,
+          "Tháng 8": null,
+          "Tháng 7": null,
+          "Tháng 6": null,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": 28667290233,
+          "Tháng 2": null,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 14,
+        "chi_tieu": "GIÁ TRỊ HÀNG TỒN KHO (20=21+22)",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 25025982612,
+          "Tháng 9": 24940423928,
+          "Tháng 8": 24801820858,
+          "Tháng 7": 26961969333,
+          "Tháng 6": 30889510850,
+          "Tháng 5": 35239282475,
+          "Tháng 4": 30760413010,
+          "Tháng 3": 2739584571,
+          "Tháng 2": 30301917938,
+          "Tháng 1": 26217092909
+        }
+      },
+      {
+        "row": 15,
+        "chi_tieu": "PHỤ TÙNG",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 2599668186,
+          "Tháng 9": 2681441959,
+          "Tháng 8": 3037464611,
+          "Tháng 7": 2785908228,
+          "Tháng 6": 2600933572,
+          "Tháng 5": 3306830558,
+          "Tháng 4": 2885708974,
+          "Tháng 3": 586938145,
+          "Tháng 2": 2641050168,
+          "Tháng 1": 2373828453
+        }
+      },
+      {
+        "row": 16,
+        "chi_tieu": "Hoàng Cầu 2",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 599542413,
+          "Tháng 9": 578898175,
+          "Tháng 8": 573980780,
+          "Tháng 7": 556019706,
+          "Tháng 6": 558082025,
+          "Tháng 5": 507595124,
+          "Tháng 4": 540499227,
+          "Tháng 3": 580584486,
+          "Tháng 2": 634458141,
+          "Tháng 1": 688368506
+        }
+      },
+      {
+        "row": 17,
+        "chi_tieu": "Hoàng Cầu 6",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 746489600,
+          "Tháng 9": 801953527,
+          "Tháng 8": 856110778,
+          "Tháng 7": 650280433,
+          "Tháng 6": 644392506,
+          "Tháng 5": 592841465,
+          "Tháng 4": 593435192,
+          "Tháng 3": 512994178,
+          "Tháng 2": 483118612,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 18,
+        "chi_tieu": "Hoàng Cầu 10",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 14580528,
+          "Tháng 9": 14580528,
+          "Tháng 8": 14580528,
+          "Tháng 7": 348455368,
+          "Tháng 6": 393622036,
+          "Tháng 5": 455994304,
+          "Tháng 4": 502327451,
+          "Tháng 3": 432577898,
+          "Tháng 2": 539943607,
+          "Tháng 1": 557832765
+        }
+      },
+      {
+        "row": 19,
+        "chi_tieu": "Xanh 365 - Dĩ an",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 390646512,
+          "Tháng 9": 356390605,
+          "Tháng 8": 532382918,
+          "Tháng 7": 301282150,
+          "Tháng 6": 316600849,
+          "Tháng 5": 491781909,
+          "Tháng 4": 460894250,
+          "Tháng 3": 272304797,
+          "Tháng 2": 247981147,
+          "Tháng 1": 262325016
+        }
+      },
+      {
+        "row": 20,
+        "chi_tieu": "Xanh 365 - Linh Xuân",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 435792801,
+          "Tháng 9": 424485215,
+          "Tháng 8": 454221378,
+          "Tháng 7": 344039811,
+          "Tháng 6": 330616163,
+          "Tháng 5": 497023509,
+          "Tháng 4": 370381038,
+          "Tháng 3": 354185067,
+          "Tháng 2": 443384265,
+          "Tháng 1": 528381429
+        }
+      },
+      {
+        "row": 21,
+        "chi_tieu": "Xanh 365 - Bình Chiểu",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 412616332,
+          "Tháng 9": 505133909,
+          "Tháng 8": 606188229,
+          "Tháng 7": 585830760,
+          "Tháng 6": 357619993,
+          "Tháng 5": 761594247,
+          "Tháng 4": 418171816,
+          "Tháng 3": 25927705662,
+          "Tháng 2": 292164396,
+          "Tháng 1": 336920737
+        }
+      },
+      {
+        "row": 22,
+        "chi_tieu": "XE MÁY",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 22426314426,
+          "Tháng 9": 22258981969,
+          "Tháng 8": 21764356247,
+          "Tháng 7": 24176061105,
+          "Tháng 6": 28288577278,
+          "Tháng 5": 31932451917,
+          "Tháng 4": 27874704036,
+          "Tháng 3": 6486633666,
+          "Tháng 2": 27660867770,
+          "Tháng 1": 23843264456
+        }
+      },
+      {
+        "row": 23,
+        "chi_tieu": "Hoàng Cầu 2",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 5277534480,
+          "Tháng 9": 5793783718,
+          "Tháng 8": 5576218697,
+          "Tháng 7": 5674245626,
+          "Tháng 6": 6682188096,
+          "Tháng 5": 6430212984,
+          "Tháng 4": 7586388529,
+          "Tháng 3": 6459628452,
+          "Tháng 2": 6948613662,
+          "Tháng 1": 6463042865
+        }
+      },
+      {
+        "row": 24,
+        "chi_tieu": "Hoàng Cầu 6",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 6559412746,
+          "Tháng 9": 7054677898,
+          "Tháng 8": 6908741716,
+          "Tháng 7": 6807268905,
+          "Tháng 6": 7333299737,
+          "Tháng 5": 8114536224,
+          "Tháng 4": 7995841707,
+          "Tháng 3": 8883297663,
+          "Tháng 2": 6278974769,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 25,
+        "chi_tieu": "Hoàng Cầu 10",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 4211145268,
+          "Tháng 9": 4211145268,
+          "Tháng 8": 4211145268,
+          "Tháng 7": 6819595026,
+          "Tháng 6": 8421198163,
+          "Tháng 5": 12016637669,
+          "Tháng 4": 7664157636,
+          "Tháng 3": 1286325538,
+          "Tháng 2": 9113710254,
+          "Tháng 1": 11600044586
+        }
+      },
+      {
+        "row": 26,
+        "chi_tieu": "Xanh 365 - Dĩ an",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 2397239389,
+          "Tháng 9": 1478324112,
+          "Tháng 8": 1498327151,
+          "Tháng 7": 1943282067,
+          "Tháng 6": 1773741003,
+          "Tháng 5": 1571333237,
+          "Tháng 4": 1442350800,
+          "Tháng 3": 1414417236,
+          "Tháng 2": 1639866458,
+          "Tháng 1": 1942794002
+        }
+      },
+      {
+        "row": 27,
+        "chi_tieu": "Xanh 365 - Linh Xuân",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 1883381066,
+          "Tháng 9": 2037716987,
+          "Tháng 8": 1619734983,
+          "Tháng 7": 1346528591,
+          "Tháng 6": 1991371153,
+          "Tháng 5": 1742995299,
+          "Tháng 4": 1193882365,
+          "Tháng 3": 1397403107,
+          "Tháng 2": 1899110624,
+          "Tháng 1": 1935372999
+        }
+      },
+      {
+        "row": 28,
+        "chi_tieu": "Xanh 365 - Bình Chiểu",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 2097601477,
+          "Tháng 9": 1683333986,
+          "Tháng 8": 1950188432,
+          "Tháng 7": 1585140890,
+          "Tháng 6": 2086779126,
+          "Tháng 5": 2056736504,
+          "Tháng 4": 1992082999,
+          "Tháng 3": 9664756558,
+          "Tháng 2": 1780592003,
+          "Tháng 1": 1902010004
+        }
+      },
+      {
+        "row": 29,
+        "chi_tieu": "CÔNG NỢ PHẢI TRẢ",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 11547083370,
+          "Tháng 9": 11699508504,
+          "Tháng 8": 10848142779,
+          "Tháng 7": 12223683581,
+          "Tháng 6": 12180466866,
+          "Tháng 5": 10021436985.86,
+          "Tháng 4": 9786436155,
+          "Tháng 3": 9664756558,
+          "Tháng 2": 5276829268,
+          "Tháng 1": 2117543567
+        }
+      },
+      {
+        "row": 30,
+        "chi_tieu": "CÔNG NỢ PHẢI TRẢ",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 11547083370,
+          "Tháng 9": 11699508504,
+          "Tháng 8": 10848142779,
+          "Tháng 7": 12223683581,
+          "Tháng 6": 12180466866,
+          "Tháng 5": 10021436985.86,
+          "Tháng 4": 9786436155,
+          "Tháng 3": 12500000,
+          "Tháng 2": 5276829268,
+          "Tháng 1": 2117543567
+        }
+      },
+      {
+        "row": 31,
+        "chi_tieu": "Phải trả Lifan (Nội bộ trả tiền bình ắc quy)",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 12500000,
+          "Tháng 9": 12500000,
+          "Tháng 8": 12500000,
+          "Tháng 7": 12500000,
+          "Tháng 6": 12500000,
+          "Tháng 5": 12500000,
+          "Tháng 4": 12500000,
+          "Tháng 3": 12500000,
+          "Tháng 2": 12500000,
+          "Tháng 1": 12500000
+        }
+      },
+      {
+        "row": 32,
+        "chi_tieu": "Phải trả Công nợ biển số NB tháng",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 9281000,
+          "Tháng 9": 11070000,
+          "Tháng 8": 18437000,
+          "Tháng 7": 555998000,
+          "Tháng 6": 568701000,
+          "Tháng 5": 702996000,
+          "Tháng 4": 767031000,
+          "Tháng 3": 951123000,
+          "Tháng 2": 175276000,
+          "Tháng 1": 257327000
+        }
+      },
+      {
+        "row": 33,
+        "chi_tieu": "Công ty Ô tô xe máy trả góp và PT nội bộ",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 63000000,
+          "Tháng 9": 69700000,
+          "Tháng 8": null,
+          "Tháng 7": null,
+          "Tháng 6": null,
+          "Tháng 5": null,
+          "Tháng 4": 47000000,
+          "Tháng 3": 74460000,
+          "Tháng 2": 131091112,
+          "Tháng 1": 36500000
+        }
+      },
+      {
+        "row": 34,
+        "chi_tieu": "Công ty Ô tô xe máy TC (xe máy) và PT",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 10708370176,
+          "Tháng 9": 11371717176,
+          "Tháng 8": 10336862376,
+          "Tháng 7": 11300816576,
+          "Tháng 6": 10864629054,
+          "Tháng 5": 8780154219.86,
+          "Tháng 4": 8549041374,
+          "Tháng 3": 8231911458,
+          "Tháng 2": 4852478276,
+          "Tháng 1": 1360888867
+        }
+      },
+      {
+        "row": 35,
+        "chi_tieu": "Công ty TNHH SX TM DV Phú Gia Khang",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 36450000,
+          "Tháng 9": 19440000,
+          "Tháng 8": 19440000,
+          "Tháng 7": 58320000,
+          "Tháng 6": 131220000,
+          "Tháng 5": 94770000,
+          "Tháng 4": 96606000,
+          "Tháng 3": 68040000,
+          "Tháng 2": null,
+          "Tháng 1": 29160000
+        }
+      },
+      {
+        "row": 36,
+        "chi_tieu": "CÔNG TY TNHH TM ORYX",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": 0,
+          "Tháng 5": 0,
+          "Tháng 4": null,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": 77184000
+        }
+      },
+      {
+        "row": 37,
+        "chi_tieu": "Công Ty TNNN Hồng Hạnh - CN Bình Dương",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 35632005,
+          "Tháng 9": 35632000,
+          "Tháng 8": 126627007,
+          "Tháng 7": 43883005,
+          "Tháng 6": 98087003,
+          "Tháng 5": 42226386,
+          "Tháng 4": 42688001,
+          "Tháng 3": 88574000,
+          "Tháng 2": 19585000,
+          "Tháng 1": 90092000
+        }
+      },
+      {
+        "row": 38,
+        "chi_tieu": "CTY TNHH TM DV SX Nguyên Ngọc",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 83879000,
+          "Tháng 9": 25779600,
+          "Tháng 8": 179037184,
+          "Tháng 7": 123447748,
+          "Tháng 6": 107233794,
+          "Tháng 5": 32802300,
+          "Tháng 4": 32802300,
+          "Tháng 3": 22499100,
+          "Tháng 2": null,
+          "Tháng 1": 13999500
+        }
+      },
+      {
+        "row": 39,
+        "chi_tieu": "Công Ty Tnhh Châu Anh Việt Nam",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": null,
+          "Tháng 5": 0,
+          "Tháng 4": null,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": 29700000
+        }
+      },
+      {
+        "row": 40,
+        "chi_tieu": "Công Ty Tnhh Sản Xuất Và Thương Mại Kim Phụng",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 90717836,
+          "Tháng 9": 32416200,
+          "Tháng 8": 104546160,
+          "Tháng 7": 41698800,
+          "Tháng 6": 172591560,
+          "Tháng 5": 221806080,
+          "Tháng 4": 160089480,
+          "Tháng 3": 130361400,
+          "Tháng 2": 85898880,
+          "Tháng 1": 75672360
+        }
+      },
+      {
+        "row": 41,
+        "chi_tieu": "Công Ty Tnhh Ô Tô Xe Máy Hoàng Cầu",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": null,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": null,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": 20320640
+        }
+      },
+      {
+        "row": 42,
+        "chi_tieu": "Công Ty Cp Công Nghệ Hữu Ích Việt Connect",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 55979300,
+          "Tháng 8": 26752800,
+          "Tháng 7": null,
+          "Tháng 6": 115151200,
+          "Tháng 5": 97416000,
+          "Tháng 4": 41796000,
+          "Tháng 3": 85287600,
+          "Tháng 2": null,
+          "Tháng 1": 43491600
+        }
+      },
+      {
+        "row": 43,
+        "chi_tieu": "Công Ty Tnhh Một Thành Viên Thương Mại Dịch Vụ Phương Quang",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 47250000,
+          "Tháng 9": 47250000,
+          "Tháng 8": null,
+          "Tháng 7": null,
+          "Tháng 6": null,
+          "Tháng 5": 36766000,
+          "Tháng 4": 36882000,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": 47034000
+        }
+      },
+      {
+        "row": 44,
+        "chi_tieu": "Công Ty Tnhh Đông Hải An Group Việt Nam",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": null,
+          "Tháng 8": null,
+          "Tháng 7": null,
+          "Tháng 6": null,
+          "Tháng 5": 0,
+          "Tháng 4": null,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": 23673600
+        }
+      },
+      {
+        "row": 45,
+        "chi_tieu": "Công Ty Tnhh Mtv Tm - Dv - Xnk Trần Vũ Anh",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": null,
+          "Tháng 8": null,
+          "Tháng 7": 72000000,
+          "Tháng 6": 72000000,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": 72000000,
+          "Tháng 2": 72000000,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 46,
+        "chi_tieu": "Công Ty Tnhh Sản Xuất Thương Mại Và Dịch Vụ Hùng Sơn Phát",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 24777576,
+          "Tháng 9": 16080228,
+          "Tháng 8": 18594252,
+          "Tháng 7": 10969452,
+          "Tháng 6": 16163712,
+          "Tháng 5": 17179884,
+          "Tháng 4": 11695428,
+          "Tháng 3": 24006456,
+          "Tháng 2": 12311028,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 47,
+        "chi_tieu": "HỘ KINH DOANH TOÀN SÓNG THẦN",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": 19273543,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 48,
+        "chi_tieu": "CÔNG TY CỔ PHẦN CÔNG NGHỆ TIỆN ÍCH THÔNG MINH",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": 1944000,
+          "Tháng 8": 5346000,
+          "Tháng 7": 4050000,
+          "Tháng 6": 2916000,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 49,
+        "chi_tieu": "CÔNG TY TNHH MTV XDTM VÀ DV NHẤT TÍN AN",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 435225777,
+          "Tháng 9": null,
+          "Tháng 8": null,
+          "Tháng 7": null,
+          "Tháng 6": null,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 50,
+        "chi_tieu": "TỔNG CÔNG NỢ PHẢI THU",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 3551054076.05,
+          "Tháng 9": 3910291636.34,
+          "Tháng 8": 3887333352.63,
+          "Tháng 7": 3030793781.5,
+          "Tháng 6": 3760693616.62,
+          "Tháng 5": 4042703171.87,
+          "Tháng 4": 2705634503.87,
+          "Tháng 3": 402321000,
+          "Tháng 2": 2874017146.37,
+          "Tháng 1": 3094622171.18
+        }
+      },
+      {
+        "row": 51,
+        "chi_tieu": "Phải thu các chương vinfast",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 352500000,
+          "Tháng 9": 779614200,
+          "Tháng 8": 1091676820,
+          "Tháng 7": 174138278.58,
+          "Tháng 6": 2272305725.58,
+          "Tháng 5": 2541683858.58,
+          "Tháng 4": 495885190.58,
+          "Tháng 3": 405641822,
+          "Tháng 2": 1333191640,
+          "Tháng 1": 1540802640
+        }
+      },
+      {
+        "row": 52,
+        "chi_tieu": "Công ty Ô tô xe máy nội bộ",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 1767052500,
+          "Tháng 9": 1578952500,
+          "Tháng 8": 1399452500,
+          "Tháng 7": 1387852500,
+          "Tháng 6": 0,
+          "Tháng 5": 0,
+          "Tháng 4": 708730000,
+          "Tháng 3": 464102200,
+          "Tháng 2": 258374200,
+          "Tháng 1": null
+        }
+      },
+      {
+        "row": 53,
+        "chi_tieu": "Phải thu CN Hoàng Cầu 2 (tiền bán xe nộp thiếu ngày 17/6/2023)",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 193500000,
+          "Tháng 9": 193500000,
+          "Tháng 8": 193500000,
+          "Tháng 7": 193500000,
+          "Tháng 6": 193500000,
+          "Tháng 5": 193500000,
+          "Tháng 4": 193500000,
+          "Tháng 3": 193500000,
+          "Tháng 2": 193500000,
+          "Tháng 1": 193500000
+        }
+      },
+      {
+        "row": 54,
+        "chi_tieu": "Phải thu khoản cho vay khác (Lực)",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 650000000,
+          "Tháng 9": 650000000,
+          "Tháng 8": 650000000,
+          "Tháng 7": 650000000,
+          "Tháng 6": 650000000,
+          "Tháng 5": 650000000,
+          "Tháng 4": 650000000,
+          "Tháng 3": 650000000,
+          "Tháng 2": 650000000,
+          "Tháng 1": 650000000
+        }
+      },
+      {
+        "row": 55,
+        "chi_tieu": "Phải thu khoản lãi tiền vay (Lực)",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 134509452.05,
+          "Tháng 9": 129706575.34,
+          "Tháng 8": 124903698.63,
+          "Tháng 7": 120100821.92,
+          "Tháng 6": 115297945.21,
+          "Tháng 5": 105847123.29,
+          "Tháng 4": 105847123.29,
+          "Tháng 3": 101199178.08,
+          "Tháng 2": 96396301.37,
+          "Tháng 1": 114058219.18
+        }
+      },
+      {
+        "row": 56,
+        "chi_tieu": "Phải thu biển số yamaha (hc8+hc9+hc11+hc4)",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 362326100,
+          "Tháng 9": 372856360,
+          "Tháng 8": 319471680,
+          "Tháng 7": 345090000,
+          "Tháng 6": 300040000,
+          "Tháng 5": 284245000,
+          "Tháng 4": 284245000,
+          "Tháng 3": 402321000,
+          "Tháng 2": 193449000,
+          "Tháng 1": 324231200
+        }
+      },
+      {
+        "row": 57,
+        "chi_tieu": "Phải thu Hoa hồng HD tháng 10",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 15627404,
+          "Tháng 9": 74336841,
+          "Tháng 8": 30644509,
+          "Tháng 7": 38723891,
+          "Tháng 6": 104630891,
+          "Tháng 5": 49489527,
+          "Tháng 4": 49489527,
+          "Tháng 3": 44210848,
+          "Tháng 2": 15053265,
+          "Tháng 1": 34092655
+        }
+      },
+      {
+        "row": 58,
+        "chi_tieu": "Phải thu Hoa hồng Jac",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 1845000,
+          "Tháng 9": 40203000,
+          "Tháng 8": 18378000,
+          "Tháng 7": 26162000,
+          "Tháng 6": 34927200,
+          "Tháng 5": 33097500,
+          "Tháng 4": 33097500,
+          "Tháng 3": 50337000,
+          "Tháng 2": 8874000,
+          "Tháng 1": 13212000
+        }
+      },
+      {
+        "row": 59,
+        "chi_tieu": "Phải thu Hoa hồng HOM",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 12638270,
+          "Tháng 9": 10117160,
+          "Tháng 8": 3711450,
+          "Tháng 7": 25875740.0,
+          "Tháng 6": 17683924.83,
+          "Tháng 5": 68449383,
+          "Tháng 4": 68449383,
+          "Tháng 3": 5470650,
+          "Tháng 2": 10338300,
+          "Tháng 1": 70555067
+        }
+      },
+      {
+        "row": 60,
+        "chi_tieu": "Phải thu Shinhan (SVFC)",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 105350,
+          "Tháng 9": 465000,
+          "Tháng 8": 944695,
+          "Tháng 7": 300550,
+          "Tháng 6": 455930,
+          "Tháng 5": 3282780,
+          "Tháng 4": 3282780,
+          "Tháng 3": 5340190,
+          "Tháng 2": 834440,
+          "Tháng 1": 1120390
+        }
+      },
+      {
+        "row": 61,
+        "chi_tieu": "Phải thu tiền đặt cọc HC4 (TM đặt cọc cho bên Ô Tô)",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 50000000,
+          "Tháng 9": 50000000,
+          "Tháng 8": 50000000,
+          "Tháng 7": 50000000,
+          "Tháng 6": 50000000,
+          "Tháng 5": 50000000,
+          "Tháng 4": 50000000,
+          "Tháng 3": 50000000,
+          "Tháng 2": 50000000,
+          "Tháng 1": 50000000
+        }
+      },
+      {
+        "row": 62,
+        "chi_tieu": "CÔNG NỢ PHẢI THU XE MÁY NĂM 2025",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 10950000,
+          "Tháng 9": 30540000,
+          "Tháng 8": 4650000,
+          "Tháng 7": 14750000,
+          "Tháng 6": 18852000,
+          "Tháng 5": 58808000,
+          "Tháng 4": 58808000,
+          "Tháng 3": 8584000,
+          "Tháng 2": 54726000,
+          "Tháng 1": 91965000
+        }
+      },
+      {
+        "row": 63,
+        "chi_tieu": "Hoàng Cầu 2",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 4000000,
+          "Tháng 9": 4000000,
+          "Tháng 8": 400000,
+          "Tháng 7": 6000000,
+          "Tháng 6": 9000000,
+          "Tháng 5": 27300000,
+          "Tháng 4": 27300000,
+          "Tháng 3": 5509000,
+          "Tháng 2": 38150000,
+          "Tháng 1": 62953000
+        }
+      },
+      {
+        "row": 64,
+        "chi_tieu": "Hoàng Cầu 6",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": 2700000,
+          "Tháng 8": 2400000,
+          "Tháng 7": null,
+          "Tháng 6": null,
+          "Tháng 5": 6000000,
+          "Tháng 4": 6000000,
+          "Tháng 3": 3075000,
+          "Tháng 2": 2226000,
+          "Tháng 1": 2226000
+        }
+      },
+      {
+        "row": 65,
+        "chi_tieu": "Hoàng Cầu 10",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": null,
+          "Tháng 8": null,
+          "Tháng 7": null,
+          "Tháng 6": null,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": 8427000,
+          "Tháng 2": 14350000,
+          "Tháng 1": 26786000
+        }
+      },
+      {
+        "row": 66,
+        "chi_tieu": "Xanh 365 - Dĩ an",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 2400000,
+          "Tháng 9": 13490000,
+          "Tháng 8": null,
+          "Tháng 7": 4500000,
+          "Tháng 6": 3000000,
+          "Tháng 5": 5000000,
+          "Tháng 4": 5000000,
+          "Tháng 3": 36723234297,
+          "Tháng 2": 9826000,
+          "Tháng 1": 8000000
+        }
+      },
+      {
+        "row": 67,
+        "chi_tieu": "Xanh 365 - Linh Xuân",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 1600000,
+          "Tháng 9": 1600000,
+          "Tháng 8": 100000,
+          "Tháng 7": 2500000,
+          "Tháng 6": null,
+          "Tháng 5": 20508000,
+          "Tháng 4": 20508000,
+          "Tháng 3": 16308795760,
+          "Tháng 2": null,
+          "Tháng 1": 48550000
+        }
+      },
+      {
+        "row": 68,
+        "chi_tieu": "Xanh 365 - Bình Chiểu",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 2950000,
+          "Tháng 9": 8750000,
+          "Tháng 8": 1750000,
+          "Tháng 7": 1750000,
+          "Tháng 6": 6852000,
+          "Tháng 5": null,
+          "Tháng 4": null,
+          "Tháng 3": 20414438537,
+          "Tháng 2": 4900000,
+          "Tháng 1": 12500000
+        }
+      },
+      {
+        "row": 69,
+        "chi_tieu": "CÔNG NỢ PHẢI THU PHỤ TÙNG NĂM 2025",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 4300000,
+          "Tháng 6": 3000000,
+          "Tháng 5": 4300000,
+          "Tháng 4": 4300000,
+          "Tháng 3": 8584000,
+          "Tháng 2": 9280000,
+          "Tháng 1": 11085000
+        }
+      },
+      {
+        "row": 70,
+        "chi_tieu": "Hoàng Cầu 2",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": null,
+          "Tháng 9": null,
+          "Tháng 8": null,
+          "Tháng 7": 4300000,
+          "Tháng 6": 0,
+          "Tháng 5": 4300000,
+          "Tháng 4": 4300000,
+          "Tháng 3": 5509000,
+          "Tháng 2": 4380000,
+          "Tháng 1": 6185000
+        }
+      },
+      {
+        "row": 71,
+        "chi_tieu": "Hoàng Cầu 6",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": 0,
+          "Tháng 5": 0,
+          "Tháng 4": 0,
+          "Tháng 3": 3075000,
+          "Tháng 2": 1900000,
+          "Tháng 1": 1900000
+        }
+      },
+      {
+        "row": 72,
+        "chi_tieu": "Hoàng Cầu 10",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": 0,
+          "Tháng 5": 0,
+          "Tháng 4": 0,
+          "Tháng 3": null,
+          "Tháng 2": 3000000,
+          "Tháng 1": 3000000
+        }
+      },
+      {
+        "row": 73,
+        "chi_tieu": "Xanh 365 - Dĩ an",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": 0,
+          "Tháng 5": 0,
+          "Tháng 4": 0,
+          "Tháng 3": 8427000,
+          "Tháng 2": 8427000,
+          "Tháng 1": 0
+        }
+      },
+      {
+        "row": 74,
+        "chi_tieu": "Xanh 365 - Linh Xuân",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": 3000000,
+          "Tháng 5": 0,
+          "Tháng 4": 0,
+          "Tháng 3": 0,
+          "Tháng 2": 1011000,
+          "Tháng 1": 2157000
+        }
+      },
+      {
+        "row": 75,
+        "chi_tieu": "Xanh 365 - Bình Chiểu",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 0,
+          "Tháng 9": 0,
+          "Tháng 8": 0,
+          "Tháng 7": 0,
+          "Tháng 6": 0,
+          "Tháng 5": 0,
+          "Tháng 4": 0,
+          "Tháng 3": null,
+          "Tháng 2": null,
+          "Tháng 1": 5000000
+        }
+      },
+      {
+        "row": 76,
+        "chi_tieu": "TỔNG TIỀN VAY NGẮN HẠN",
+        "ma_so": "0",
+        "monthly": {
+          "Tháng 10": 41392984033,
+          "Tháng 9": 36490622215,
+          "Tháng 8": 37047332625,
+          "Tháng 7": 33913187000,
+          "Tháng 6": 37021784683,
+          "Tháng 5": 37555906852,
+          "Tháng 4": 37555906852,
+          "Tháng 3": 36723234297,
+          "Tháng 2": 32667376458,
+          "Tháng 1": 34642690333
+        }
+      },
+      {
+        "row": 77,
+        "chi_tieu": "Ngân hàng VCB",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 24975737347,
+          "Tháng 9": 18714642347,
+          "Tháng 8": 17495591732,
+          "Tháng 7": 15744613000,
+          "Tháng 6": 16622613000,
+          "Tháng 5": 17641468315,
+          "Tháng 4": 17641468315,
+          "Tháng 3": 16308795760,
+          "Tháng 2": 15028737921,
+          "Tháng 1": 19926997502
+        }
+      },
+      {
+        "row": 78,
+        "chi_tieu": "Ngân hàng BIDV",
+        "ma_so": "",
+        "monthly": {
+          "Tháng 10": 16417246686,
+          "Tháng 9": 17775979868,
+          "Tháng 8": 19551740893,
+          "Tháng 7": 18168574000,
+          "Tháng 6": 20399171683,
+          "Tháng 5": 19914438537,
+          "Tháng 4": 19914438537,
+          "Tháng 3": 20414438537,
+          "Tháng 2": 17638638537,
+          "Tháng 1": 14715692831
+        }
+      }
+    ]
+  },
+  "chi_phi_ban_hang_tk641": {
+    "title": "BÁO CÁO CHI PHÍ QUẢN LÝ BÁN HÀNG (TK 641)",
+    "branches": [
+      "HC2",
+      "HC6",
+      "Xanh 365 Dĩ An",
+      "Xanh 365 Bình Chiểu",
+      "Xanh 365 Linh Xuân",
+      "TOTAL"
+    ],
+    "rows": [
+      {
+        "row": 7,
+        "stt": "",
+        "danh_muc": "Số lượng xe",
+        "values": {
+          "HC2": 35,
+          "HC6": 78,
+          "Xanh 365 Dĩ An": 101,
+          "Xanh 365 Bình Chiểu": 60,
+          "Xanh 365 Linh Xuân": 104,
+          "TOTAL": 378
+        }
+      },
+      {
+        "row": 8,
+        "stt": "1",
+        "danh_muc": "Chi phí khác",
+        "values": {
+          "HC2": 336000,
+          "HC6": 25000,
+          "Xanh 365 Dĩ An": 764000,
+          "Xanh 365 Bình Chiểu": 1260000,
+          "Xanh 365 Linh Xuân": 3156000,
+          "TOTAL": 5541000
+        }
+      },
+      {
+        "row": 9,
+        "stt": "2",
+        "danh_muc": "Chi phí cap,internet",
+        "values": {
+          "HC2": 350000,
+          "HC6": 550000,
+          "Xanh 365 Dĩ An": 425000,
+          "Xanh 365 Bình Chiểu": 425000,
+          "Xanh 365 Linh Xuân": 415000,
+          "TOTAL": 2165000
+        }
+      },
+      {
+        "row": 10,
+        "stt": "3",
+        "danh_muc": "Chi phí nước sinh hoạt",
+        "values": {
+          "HC2": 246015,
+          "HC6": 230000,
+          "Xanh 365 Dĩ An": 72000,
+          "Xanh 365 Bình Chiểu": null,
+          "Xanh 365 Linh Xuân": 0,
+          "TOTAL": 548015
+        }
+      },
+      {
+        "row": 11,
+        "stt": "4",
+        "danh_muc": "Chi phí tiền điện",
+        "values": {
+          "HC2": 5151828,
+          "HC6": 1370000,
+          "Xanh 365 Dĩ An": 5304000,
+          "Xanh 365 Bình Chiểu": 5039000,
+          "Xanh 365 Linh Xuân": 7166000,
+          "TOTAL": 24030828
+        }
+      },
+      {
+        "row": 12,
+        "stt": "5",
+        "danh_muc": "Chi phí nạp mực in",
+        "values": {
+          "HC2": 0,
+          "HC6": 324000,
+          "Xanh 365 Dĩ An": 0,
+          "Xanh 365 Bình Chiểu": 100000,
+          "Xanh 365 Linh Xuân": 0,
+          "TOTAL": 424000
+        }
+      },
+      {
+        "row": 13,
+        "stt": "6",
+        "danh_muc": "Chi tiền rác",
+        "values": {
+          "HC2": null,
+          "HC6": 300000,
+          "Xanh 365 Dĩ An": 150000,
+          "Xanh 365 Bình Chiểu": 100000,
+          "Xanh 365 Linh Xuân": 100000,
+          "TOTAL": 650000
+        }
+      },
+      {
+        "row": 14,
+        "stt": "7",
+        "danh_muc": "Chi phí nước uống",
+        "values": {
+          "HC2": 604500,
+          "HC6": 138000,
+          "Xanh 365 Dĩ An": 140000,
+          "Xanh 365 Bình Chiểu": 284000,
+          "Xanh 365 Linh Xuân": 225000,
+          "TOTAL": 1391500
+        }
+      },
+      {
+        "row": 15,
+        "stt": "8",
+        "danh_muc": "Chi phí nước uống chai",
+        "values": {
+          "HC2": 1100000,
+          "HC6": 1100000,
+          "Xanh 365 Dĩ An": null,
+          "Xanh 365 Bình Chiểu": null,
+          "Xanh 365 Linh Xuân": null,
+          "TOTAL": 2200000
+        }
+      },
+      {
+        "row": 16,
+        "stt": "9",
+        "danh_muc": "Chi phí tiền điện thoại",
+        "values": {
+          "HC2": 160000,
+          "HC6": 160000,
+          "Xanh 365 Dĩ An": 230000,
+          "Xanh 365 Bình Chiểu": 160000,
+          "Xanh 365 Linh Xuân": 214000,
+          "TOTAL": 924000
+        }
+      },
+      {
+        "row": 17,
+        "stt": "10",
+        "danh_muc": "Chi phí giới thiệu khách mua xe",
+        "values": {
+          "HC2": 1200000,
+          "HC6": 1900000,
+          "Xanh 365 Dĩ An": 0,
+          "Xanh 365 Bình Chiểu": 0,
+          "Xanh 365 Linh Xuân": 0,
+          "TOTAL": 3100000
+        }
+      },
+      {
+        "row": 18,
+        "stt": "11",
+        "danh_muc": "Chi phí xăng",
+        "values": {
+          "HC2": 600000,
+          "HC6": 1200000,
+          "Xanh 365 Dĩ An": 0,
+          "Xanh 365 Bình Chiểu": 0,
+          "Xanh 365 Linh Xuân": 0,
+          "TOTAL": 1800000
+        }
+      },
+      {
+        "row": 19,
+        "stt": "12",
+        "danh_muc": "Chi chương trình Vì Tương Lai Xanh 2",
+        "values": {
+          "HC2": 20000000,
+          "HC6": 51000000,
+          "Xanh 365 Dĩ An": 235500000,
+          "Xanh 365 Bình Chiểu": 155000000,
+          "Xanh 365 Linh Xuân": 232500000,
+          "TOTAL": 694000000
+        }
+      },
+      {
+        "row": 20,
+        "stt": "13",
+        "danh_muc": "Giảm giá",
+        "values": {
+          "HC2": 1400000,
+          "HC6": 0,
+          "Xanh 365 Dĩ An": 0,
+          "Xanh 365 Bình Chiểu": 200000,
+          "Xanh 365 Linh Xuân": null,
+          "TOTAL": 1600000
+        }
+      },
+      {
+        "row": 21,
+        "stt": "14",
+        "danh_muc": "Chi phí chạy quảng cáo facebook tháng 10/2026",
+        "values": {
+          "HC2": 1115201.94,
+          "HC6": 2485307.19,
+          "Xanh 365 Dĩ An": 3218154.18,
+          "Xanh 365 Bình Chiểu": 1911774.76,
+          "Xanh 365 Linh Xuân": 3313742.92,
+          "TOTAL": 12044181
+        }
+      },
+      {
+        "row": 22,
+        "stt": "15",
+        "danh_muc": "Chi phí lương cho công nhân viên",
+        "values": {
+          "HC2": 79075066.38,
+          "HC6": 134284293.54,
+          "Xanh 365 Dĩ An": 95458466.08,
+          "Xanh 365 Bình Chiểu": 46744755.55,
+          "Xanh 365 Linh Xuân": 66415235.61,
+          "TOTAL": 421977817.17
+        }
+      },
+      {
+        "row": 23,
+        "stt": "16",
+        "danh_muc": "Chi phí BHXH cho công nhân viên",
+        "values": {
+          "HC2": 7396000,
+          "HC6": 9589800,
+          "Xanh 365 Dĩ An": 7396000,
+          "Xanh 365 Bình Chiểu": 3553950,
+          "Xanh 365 Linh Xuân": 5708250,
+          "TOTAL": 33644000
+        }
+      },
+      {
+        "row": 24,
+        "stt": "17",
+        "danh_muc": "Chi phí khấu hao tài sản cố định",
+        "values": {
+          "HC2": 3967335.39,
+          "HC6": 82655560.08,
+          "Xanh 365 Dĩ An": null,
+          "Xanh 365 Bình Chiểu": null,
+          "Xanh 365 Linh Xuân": null,
+          "TOTAL": 86622895.47
+        }
+      },
+      {
+        "row": 25,
+        "stt": "18",
+        "danh_muc": "Chi phí mặt bằng",
+        "values": {
+          "HC2": 100000000,
+          "HC6": 65000000,
+          "Xanh 365 Dĩ An": 38500000,
+          "Xanh 365 Bình Chiểu": 33000000,
+          "Xanh 365 Linh Xuân": 28000000,
+          "TOTAL": 264500000
+        }
+      },
+      {
+        "row": 26,
+        "stt": "19",
+        "danh_muc": "Chi phí khuyến mãi",
+        "values": {
+          "HC2": 4794130,
+          "HC6": 13481027,
+          "Xanh 365 Dĩ An": 5934202,
+          "Xanh 365 Bình Chiểu": 3651778,
+          "Xanh 365 Linh Xuân": 12162585,
+          "TOTAL": 40023722
+        }
+      },
+      {
+        "row": 27,
+        "stt": "",
+        "danh_muc": "TOTAL",
+        "values": {
+          "HC2": 227496076.72,
+          "HC6": 365792987.82,
+          "Xanh 365 Dĩ An": 393091822.27,
+          "Xanh 365 Bình Chiểu": 251430258.31,
+          "Xanh 365 Linh Xuân": 359375813.53,
+          "TOTAL": 1597186958.64
+        }
+      }
+    ]
+  },
+  "chi_phi_quan_ly_tk642": {
+    "title": "BÁO CÁO CHI PHÍ QUẢN LÝ DOANH NGHIỆP (TK 642) - THÁNG 10/2026",
+    "rows": [
+      {
+        "row": 8,
+        "ngay": "",
+        "pc": "",
+        "dien_giai": "TỔNG CHI QUẢN LÝ DOANH NGHIỆP (10=20+30+40+50+60+70)",
+        "thuyet_minh": "10",
+        "so_tien": 430031854.65
+      },
+      {
+        "row": 9,
+        "ngay": "",
+        "pc": "",
+        "dien_giai": "CHI PHÍ LƯƠNG VĂN PHÒNG THÁNG 10/2026",
+        "thuyet_minh": "20",
+        "so_tien": 123259078.65
+      },
+      {
+        "row": 10,
+        "ngay": "",
+        "pc": "",
+        "dien_giai": "CHI PHÍ BHXH VĂN PHÒNG THÁNG 10/2026",
+        "thuyet_minh": "30",
+        "so_tien": 7970050
+      },
+      {
+        "row": 11,
+        "ngay": "",
+        "pc": "",
+        "dien_giai": "LÃI NGÂN HÀNG THÁNG 10/2026",
+        "thuyet_minh": "50",
+        "so_tien": 246719934
+      },
+      {
+        "row": 12,
+        "ngay": "",
+        "pc": "",
+        "dien_giai": "PHÍ NGÂN HÀNG THÁNG 10/2026",
+        "thuyet_minh": "60",
+        "so_tien": 4763792
+      },
+      {
+        "row": 13,
+        "ngay": "",
+        "pc": "",
+        "dien_giai": "CHI PHÍ QUẢN LÝ DOANH NGHIỆP",
+        "thuyet_minh": "70",
+        "so_tien": 47319000
+      },
+      {
+        "row": 14,
+        "ngay": "2026-10-03 00:00:00",
+        "pc": "PC0003479",
+        "dien_giai": "Thanh toán tiền kho bãi tháng 10.2026",
+        "thuyet_minh": "111",
+        "so_tien": 800000
+      },
+      {
+        "row": 15,
+        "ngay": "2026-10-03 00:00:00",
+        "pc": "PC0003480",
+        "dien_giai": "Phí cầu đường tới hiện tại",
+        "thuyet_minh": "111",
+        "so_tien": 154000
+      },
+      {
+        "row": 16,
+        "ngay": "2026-10-05 00:00:00",
+        "pc": "PC0003481",
+        "dien_giai": "Sửa xe tải để đi đăng kiểm(hđ: 354)",
+        "thuyet_minh": "111",
+        "so_tien": 1026000
+      },
+      {
+        "row": 17,
+        "ngay": "2026-10-08 00:00:00",
+        "pc": "PC0003483",
+        "dien_giai": "Thanh toán tiền KPI tháng 08.2026 cho HC10",
+        "thuyet_minh": "111",
+        "so_tien": 601000
+      },
+      {
+        "row": 18,
+        "ngay": "2026-10-08 00:00:00",
+        "pc": "PC0003485",
+        "dien_giai": "Phí đăng kiểm xe tải(6 tháng/lần)",
+        "thuyet_minh": "111",
+        "so_tien": 1856000
+      },
+      {
+        "row": 19,
+        "ngay": "2026-10-08 00:00:00",
+        "pc": "PC0003486",
+        "dien_giai": "Thẻ ghi nhận tài xế lái xe",
+        "thuyet_minh": "111",
+        "so_tien": 700000
+      },
+      {
+        "row": 20,
+        "ngay": "2026-10-09 00:00:00",
+        "pc": "PC0003487",
+        "dien_giai": "Dầu xe tải(hđ: 00137261)",
+        "thuyet_minh": "111",
+        "so_tien": 1500000
+      },
+      {
+        "row": 21,
+        "ngay": "2026-10-09 00:00:00",
+        "pc": "PC0003488",
+        "dien_giai": "Đóng tiền cho Vihat",
+        "thuyet_minh": "111",
+        "so_tien": 10000000
+      },
+      {
+        "row": 22,
+        "ngay": "2026-10-13 00:00:00",
+        "pc": "PC0003490",
+        "dien_giai": "Xăng xe tải(hđ số 455635)",
+        "thuyet_minh": "111",
+        "so_tien": 1500000
+      },
+      {
+        "row": 23,
+        "ngay": "2026-10-13 00:00:00",
+        "pc": "PC0003491",
+        "dien_giai": "Thanh toán tiền mua Café Trần Quang (hđ:4325)",
+        "thuyet_minh": "111",
+        "so_tien": 1800000
+      },
+      {
+        "row": 24,
+        "ngay": "2026-10-13 00:00:00",
+        "pc": "PC0003492",
+        "dien_giai": "Thanh toán tiền chuyển phát nhanh cho Viettel tháng 08+09.2026",
+        "thuyet_minh": "111",
+        "so_tien": 4562000
+      },
+      {
+        "row": 25,
+        "ngay": "2026-10-13 00:00:00",
+        "pc": "PC0003493",
+        "dien_giai": "Mua 9 hộp đựng ly giấy cho các cửa hàng(mua trên shopee, không có hđ vat)",
+        "thuyet_minh": "111",
+        "so_tien": 695000
+      },
+      {
+        "row": 26,
+        "ngay": "2026-10-20 00:00:00",
+        "pc": "PC0003494",
+        "dien_giai": "Mua 5kg trà bắc tiếp khách",
+        "thuyet_minh": "111",
+        "so_tien": 1250000
+      },
+      {
+        "row": 27,
+        "ngay": "2026-10-21 00:00:00",
+        "pc": "PC0003495",
+        "dien_giai": "Mua hàng siêu thị Winmax",
+        "thuyet_minh": "111",
+        "so_tien": 2125000
+      },
+      {
+        "row": 28,
+        "ngay": "2026-10-27 00:00:00",
+        "pc": "PC0003498",
+        "dien_giai": "Phí cầu đường xe tải",
+        "thuyet_minh": "111",
+        "so_tien": 150000
+      },
+      {
+        "row": 29,
+        "ngay": "2026-10-30 00:00:00",
+        "pc": "PC0003499",
+        "dien_giai": "Thanh toán cước thuê bao cskh của Xanh 365 tháng 8+tháng 9(0908293737)",
+        "thuyet_minh": "111",
+        "so_tien": 100000
+      },
+      {
+        "row": 30,
+        "ngay": "2026-10-30 00:00:00",
+        "pc": "PC0003500",
+        "dien_giai": "Xăng xe Van (hđ: 471990)",
+        "thuyet_minh": "111",
+        "so_tien": 500000
+      },
+      {
+        "row": 31,
+        "ngay": "2026-10-31 00:00:00",
+        "pc": "PC0003501",
+        "dien_giai": "Thanh toán tiền dầu xe tải",
+        "thuyet_minh": "111",
+        "so_tien": 1500000
+      },
+      {
+        "row": 32,
+        "ngay": "2026-08-28 00:00:00",
+        "pc": "PC2026014719",
+        "dien_giai": "Chị tiền mặt bằng thuê kho xe VinFast Tháng 10/2026",
+        "thuyet_minh": "1124",
+        "so_tien": 16500000
+      },
+      {
+        "row": 34,
+        "ngay": "",
+        "pc": "",
+        "dien_giai": "TP Hồ Chí Minh ngày 31 tháng 10 năm 2026",
+        "thuyet_minh": "",
+        "so_tien": null
+      }
+    ]
+  },
+  "cong_no_phai_thu_vf": {
+    "title": "BÁO CÁO CÔNG NỢ PHẢI THU VINFAST (CLAIM XANH 365)",
+    "summary": {
+      "tong_cong_duoc_tru": 4321904238.18,
+      "con_lai_tong": 1773953642.54,
+      "da_can_tru_t10_t1_2026": 2547950595.64,
+      "con_lai_phai_thu_tu_vf": 1773953642.54,
+      "can_thanh_toan_de_mo_don_14_11_2025": 417984253
+    },
+    "claims_count": 70,
+    "claims": [
+      {
+        "row": 6,
+        "stt": "1",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 1",
+        "ngay_gui": "2025-08-25",
+        "so_tien": 112070000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 7,
+        "stt": "2",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 2",
+        "ngay_gui": "2025-08-25",
+        "so_tien": 41304000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 8,
+        "stt": "3",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 3",
+        "ngay_gui": "2025-08-25",
+        "so_tien": 14180000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 9,
+        "stt": "4",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 4",
+        "ngay_gui": "2025-08-25",
+        "so_tien": 25944000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 10,
+        "stt": "5",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 5",
+        "ngay_gui": "2025-08-25",
+        "so_tien": 45020000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 11,
+        "stt": "6",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 6",
+        "ngay_gui": "2025-08-25",
+        "so_tien": 49992000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 12,
+        "stt": "7",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 7",
+        "ngay_gui": "2025-09-12",
+        "so_tien": 91872000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 13,
+        "stt": "8",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 8",
+        "ngay_gui": "2025-09-12",
+        "so_tien": 16824000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 14,
+        "stt": "9",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 9",
+        "ngay_gui": "2025-09-12",
+        "so_tien": 65208000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 15,
+        "stt": "10",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 10",
+        "ngay_gui": "2025-10-10",
+        "so_tien": 51972000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 16,
+        "stt": "11",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 11",
+        "ngay_gui": "2025-10-10",
+        "so_tien": 152832000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 17,
+        "stt": "12",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 12",
+        "ngay_gui": "2025-10-10",
+        "so_tien": 66612000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 18,
+        "stt": "13",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 13",
+        "ngay_gui": "online",
+        "so_tien": 142908000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 19,
+        "stt": "14",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 14",
+        "ngay_gui": "online",
+        "so_tien": 145356000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 20,
+        "stt": "15",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 15",
+        "ngay_gui": "online",
+        "so_tien": 208980000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 21,
+        "stt": "16",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 15",
+        "ngay_gui": "2025-11-28",
+        "so_tien": 85692000,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 22,
+        "stt": "17",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 15",
+        "ngay_gui": "2025-11-28",
+        "so_tien": 44292000,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 23,
+        "stt": "18",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 15",
+        "ngay_gui": "2025-11-28",
+        "so_tien": 67584000,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 24,
+        "stt": "19",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 15",
+        "ngay_gui": "2025-12-06",
+        "so_tien": 74172000,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 25,
+        "stt": "20",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 15",
+        "ngay_gui": "2025-12-06",
+        "so_tien": 62928000,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 26,
+        "stt": "21",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 10% ĐỢT 15",
+        "ngay_gui": "2025-12-06",
+        "so_tien": 43260000,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 27,
+        "stt": "22",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 7",
+        "ngay_gui": "2025-12-18",
+        "so_tien": 122772000,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 28,
+        "stt": "23",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 7",
+        "ngay_gui": "2025-12-18",
+        "so_tien": 107304000,
+        "ghi_chu": "",
+        "con_lai": 107304000
+      },
+      {
+        "row": 29,
+        "stt": "24",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 7",
+        "ngay_gui": "2025-12-18",
+        "so_tien": 34032000,
+        "ghi_chu": "",
+        "con_lai": 34032000
+      },
+      {
+        "row": 30,
+        "stt": "25",
+        "code": "S37901",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 8",
+        "ngay_gui": "2025-12-31",
+        "so_tien": 81276000,
+        "ghi_chu": "",
+        "con_lai": 81276000
+      },
+      {
+        "row": 31,
+        "stt": "26",
+        "code": "S37902",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 8",
+        "ngay_gui": "2025-12-31",
+        "so_tien": 123516000,
+        "ghi_chu": "",
+        "con_lai": 123516000
+      },
+      {
+        "row": 32,
+        "stt": "27",
+        "code": "S37903",
+        "noi_dung": "KHÁCH LẺ 12% ĐỢT 8",
+        "ngay_gui": "2025-12-31",
+        "so_tien": 59856000,
+        "ghi_chu": "",
+        "con_lai": 59856000
+      },
+      {
+        "row": 33,
+        "stt": "28",
+        "code": "",
+        "noi_dung": "CÔNG CHUYỂN ĐỔI XANH CHỐT 31.12.2025",
+        "ngay_gui": "",
+        "so_tien": 2137758000,
+        "ghi_chu": "",
+        "con_lai": 405984000
+      },
+      {
+        "row": 34,
+        "stt": "1",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT",
+        "ngay_gui": "2025-05-12",
+        "so_tien": 19869400,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 35,
+        "stt": "2",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT",
+        "ngay_gui": "2025-05-22",
+        "so_tien": 4890700,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 4890700
+      },
+      {
+        "row": 36,
+        "stt": "3",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT",
+        "ngay_gui": "2025-06-20",
+        "so_tien": 47617340,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 4606000
+      },
+      {
+        "row": 37,
+        "stt": "4",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT",
+        "ngay_gui": "2025-07-19",
+        "so_tien": 103685980,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 5423680
+      },
+      {
+        "row": 38,
+        "stt": "5",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT",
+        "ngay_gui": "2025-07-30",
+        "so_tien": 23068480,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 39,
+        "stt": "6",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT",
+        "ngay_gui": "2025-07-30",
+        "so_tien": 15567760,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 40,
+        "stt": "7",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT",
+        "ngay_gui": "2025-09-05",
+        "so_tien": 5558080,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 41,
+        "stt": "8",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "2025-09-11",
+        "so_tien": 16631761,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 0
+      },
+      {
+        "row": 42,
+        "stt": "9",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "2025-09-11",
+        "so_tien": 55167259,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 43,
+        "stt": "10",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "",
+        "so_tien": 108020219,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 108020219
+      },
+      {
+        "row": 44,
+        "stt": "11",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "2025-11-26",
+        "so_tien": 73529163,
+        "ghi_chu": "",
+        "con_lai": 73529163
+      },
+      {
+        "row": 45,
+        "stt": "12",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "2025-11-26",
+        "so_tien": 1231000,
+        "ghi_chu": "",
+        "con_lai": 1231000
+      },
+      {
+        "row": 46,
+        "stt": "13",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "2025-11-26",
+        "so_tien": 37253000,
+        "ghi_chu": "",
+        "con_lai": 37253000
+      },
+      {
+        "row": 47,
+        "stt": "14",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "2025-12-05",
+        "so_tien": 29463120,
+        "ghi_chu": "",
+        "con_lai": 29463120
+      },
+      {
+        "row": 48,
+        "stt": "15",
+        "code": "",
+        "noi_dung": "CHƯƠNG TRÌNH MUA XMĐ QUA KÊNH KD O2O-CHIẾN DỊCH: 90 NGÀY QUYẾT LIỆT-ƯU ĐÃI CHUYỂN ĐỔI XANH",
+        "ngay_gui": "2025-12-31",
+        "so_tien": 130540199,
+        "ghi_chu": "",
+        "con_lai": 130540199
+      },
+      {
+        "row": 49,
+        "stt": "",
+        "code": "",
+        "noi_dung": "CÔNG O2O CHỐT 31.12.2025",
+        "ngay_gui": "",
+        "so_tien": 672093461,
+        "ghi_chu": "0",
+        "con_lai": 394957081
+      },
+      {
+        "row": 50,
+        "stt": "1",
+        "code": "",
+        "noi_dung": "Kết quả thưởng MUA VÀO Quý 1.2025 - VinFast Xanh 365",
+        "ngay_gui": "",
+        "so_tien": 113808701.18,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 51,
+        "stt": "2",
+        "code": "",
+        "noi_dung": "Kết quả thưởng Thưởng bán ra ĐLPP Tháng 1,2,3.2025 - VinFast Xanh 365 - Dĩ An",
+        "ngay_gui": "",
+        "so_tien": 45419000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 52,
+        "stt": "3",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 4.2025 - VinFast Xanh 365 - Dĩ An",
+        "ngay_gui": "",
+        "so_tien": 10812360,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 53,
+        "stt": "4",
+        "code": "",
+        "noi_dung": "THƯỞNG MKT THÁNG 5.2025",
+        "ngay_gui": "",
+        "so_tien": 24847920,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 0
+      },
+      {
+        "row": 54,
+        "stt": "5",
+        "code": "",
+        "noi_dung": "THƯỞNG MKT THÁNG 6.2025",
+        "ngay_gui": "",
+        "so_tien": 23620000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 55,
+        "stt": "6",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 5.2025 - VinFast Xanh 365 - Dĩ An",
+        "ngay_gui": "",
+        "so_tien": 9049000,
+        "ghi_chu": "Đã cấn trừ CN",
+        "con_lai": 0
+      },
+      {
+        "row": 56,
+        "stt": "7",
+        "code": "",
+        "noi_dung": "Thanh toán theo CS xe lái thử Code S37901",
+        "ngay_gui": "",
+        "so_tien": 33395000,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 33395000
+      },
+      {
+        "row": 57,
+        "stt": "8",
+        "code": "",
+        "noi_dung": "Thanh toán theo CS xe lái thử Code S37902+S37903",
+        "ngay_gui": "",
+        "so_tien": 41351000,
+        "ghi_chu": "",
+        "con_lai": 41351000
+      },
+      {
+        "row": 58,
+        "stt": "9",
+        "code": "",
+        "noi_dung": "DVBH",
+        "ngay_gui": "",
+        "so_tien": 8223354,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": -51412880.46
+      },
+      {
+        "row": 59,
+        "stt": "10",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 8.2025 - VinFast Xanh 365 - Dĩ An",
+        "ngay_gui": "",
+        "so_tien": 21272360,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 0
+      },
+      {
+        "row": 60,
+        "stt": "11",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 9.2025. 901",
+        "ngay_gui": "2025-11-20",
+        "so_tien": 46785680,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 0
+      },
+      {
+        "row": 61,
+        "stt": "12",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 9.2025. 902",
+        "ngay_gui": "2025-11-20",
+        "so_tien": 32416480,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 0
+      },
+      {
+        "row": 62,
+        "stt": "13",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 9.2025. 903",
+        "ngay_gui": "2025-11-20",
+        "so_tien": 33570000,
+        "ghi_chu": "Hồ sơ vf đang KT",
+        "con_lai": 0
+      },
+      {
+        "row": 63,
+        "stt": "14",
+        "code": "",
+        "noi_dung": "Hỗ trợ Thanh lý Pin",
+        "ngay_gui": "2025-12-05",
+        "so_tien": 6242400,
+        "ghi_chu": "",
+        "con_lai": 6242400
+      },
+      {
+        "row": 64,
+        "stt": "15",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 10.2025. 901",
+        "ngay_gui": "2025-12-20",
+        "so_tien": 35865960,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 65,
+        "stt": "16",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 10.2025. 902",
+        "ngay_gui": "2025-12-20",
+        "so_tien": 29320400,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 66,
+        "stt": "17",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 10 .2025. 903",
+        "ngay_gui": "2025-12-20",
+        "so_tien": 52616120,
+        "ghi_chu": "",
+        "con_lai": 0
+      },
+      {
+        "row": 67,
+        "stt": "18",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 11.2025. 901",
+        "ngay_gui": "2025-12-03",
+        "so_tien": 38556800,
+        "ghi_chu": "",
+        "con_lai": 38556800
+      },
+      {
+        "row": 68,
+        "stt": "19",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 11.2025. 902",
+        "ngay_gui": "2025-12-03",
+        "so_tien": 31243200,
+        "ghi_chu": "",
+        "con_lai": 31243200
+      },
+      {
+        "row": 69,
+        "stt": "20",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 12.2025. 901",
+        "ngay_gui": "",
+        "so_tien": 112186560,
+        "ghi_chu": "",
+        "con_lai": 112186560
+      },
+      {
+        "row": 70,
+        "stt": "",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 12.2025. 902",
+        "ngay_gui": "",
+        "so_tien": 117886640,
+        "ghi_chu": "",
+        "con_lai": 117886640
+      },
+      {
+        "row": 71,
+        "stt": "",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Tháng 12.2025. 903",
+        "ngay_gui": "",
+        "so_tien": 208391040,
+        "ghi_chu": "",
+        "con_lai": 208391040
+      },
+      {
+        "row": 72,
+        "stt": "",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Quý 4.2025 .901",
+        "ngay_gui": "",
+        "so_tien": 133120978,
+        "ghi_chu": "",
+        "con_lai": 133120978
+      },
+      {
+        "row": 73,
+        "stt": "",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Quý 4.2025 .902",
+        "ngay_gui": "",
+        "so_tien": 131760038,
+        "ghi_chu": "",
+        "con_lai": 131760038
+      },
+      {
+        "row": 74,
+        "stt": "21",
+        "code": "",
+        "noi_dung": "Thông báo kết quả thưởng Thưởng ĐLPP Quý 4.2025 .903",
+        "ngay_gui": "",
+        "so_tien": 170291786,
+        "ghi_chu": "",
+        "con_lai": 170291786
+      },
+      {
+        "row": 75,
+        "stt": "",
+        "code": "",
+        "noi_dung": "CÔNG O2O CHỐT 31.12.2025",
+        "ngay_gui": "",
+        "so_tien": 1512052777.18,
+        "ghi_chu": "0",
+        "con_lai": 855772561.54
+      }
+    ]
+  },
+  "cong_no_phai_tra_331": {
+    "title": "TỔNG HỢP CÔNG NỢ PHẢI TRẢ TK 331 (01/01/2024 - 31/11/2024)",
+    "suppliers_count": 18,
+    "total": {
+      "dau_ky_co": 1058704551.61,
+      "phat_sinh_no": 258627000,
+      "phat_sinh_co": 245291000,
+      "cuoi_ky_co": 1045368551.61
+    },
+    "suppliers": [
+      {
+        "ma_ncc": "0004023",
+        "ten_ncc": "Cty TNHH TM-DV Giải Pháp Việt Z0Z",
+        "tk": "3312",
+        "dau_ky_co": 21840000,
+        "phat_sinh_no": 6360000,
+        "phat_sinh_co": 7685000,
+        "cuoi_ky_co": 23165000
+      },
+      {
+        "ma_ncc": "C23THC2682",
+        "ten_ncc": "CTY HỒNG HẠNH ( CN BÌNH DƯƠNG",
+        "tk": "3312",
+        "dau_ky_co": 113782997,
+        "phat_sinh_no": 113783000,
+        "phat_sinh_co": 85050000,
+        "cuoi_ky_co": 85049997
+      },
+      {
+        "ma_ncc": "NCC009",
+        "ten_ncc": "Công ty TNHH SX TM DV Phú Gia Khang",
+        "tk": "3312",
+        "dau_ky_co": 89910000,
+        "phat_sinh_no": 34020000,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 55890000
+      },
+      {
+        "ma_ncc": "NCC073",
+        "ten_ncc": "CTY TNHH TM DV SX Nguyên Ngọc",
+        "tk": "3312",
+        "dau_ky_co": 11401000,
+        "phat_sinh_no": 0,
+        "phat_sinh_co": 11000000,
+        "cuoi_ky_co": 22401000
+      },
+      {
+        "ma_ncc": "NCC085",
+        "ten_ncc": "CÔNG TY TNHH MTV TM - DV - XNK TRẦN VŨ ANH",
+        "tk": "3312",
+        "dau_ky_co": 87240000,
+        "phat_sinh_no": null,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 87240000
+      },
+      {
+        "ma_ncc": "NCC090",
+        "ten_ncc": "Công ty tnhh mtv viêt connect",
+        "tk": "3312",
+        "dau_ky_co": 47975000,
+        "phat_sinh_no": 19335000,
+        "phat_sinh_co": 15250000,
+        "cuoi_ky_co": 43890000
+      },
+      {
+        "ma_ncc": "NCC113",
+        "ten_ncc": "Công ty Kim Phụng",
+        "tk": "3312",
+        "dau_ky_co": 72588000,
+        "phat_sinh_no": 37549000,
+        "phat_sinh_co": 28661000,
+        "cuoi_ky_co": 63700000
+      },
+      {
+        "ma_ncc": "NCC120",
+        "ten_ncc": "CÔNG TY TNHH Ô TÔ XE MÁY HOÀNG CẦU",
+        "tk": "3312",
+        "dau_ky_co": 185527072,
+        "phat_sinh_no": null,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 185527072
+      },
+      {
+        "ma_ncc": "NCC120",
+        "ten_ncc": "CÔNG TY TNHH Ô TÔ XE MÁY HOÀNG CẦU",
+        "tk": "TG",
+        "dau_ky_co": 99900000,
+        "phat_sinh_no": null,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 99900000
+      },
+      {
+        "ma_ncc": "NCC120",
+        "ten_ncc": "CÔNG TY TNHH Ô TÔ XE MÁY HOÀNG CẦU",
+        "tk": "xe lẻ",
+        "dau_ky_co": null,
+        "phat_sinh_no": null,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 0
+      },
+      {
+        "ma_ncc": "NCC257",
+        "ten_ncc": "CÔNG TY TNHH TM DV DRAGON TB",
+        "tk": "3312",
+        "dau_ky_co": 17760000,
+        "phat_sinh_no": 9360000,
+        "phat_sinh_co": 27100000,
+        "cuoi_ky_co": 35500000
+      },
+      {
+        "ma_ncc": "NCC376",
+        "ten_ncc": "Cty TNHH Tài Vân Long ( Phượng Asiro)",
+        "tk": "3312",
+        "dau_ky_co": 9450000,
+        "phat_sinh_no": 9450000,
+        "phat_sinh_co": 10800000,
+        "cuoi_ky_co": 10800000
+      },
+      {
+        "ma_ncc": "NCC377",
+        "ten_ncc": "Công ty CP Công Nghệ Tiện ích Thông Minh (Ctrộm IKY BIKE)",
+        "tk": "3312",
+        "dau_ky_co": 5100000,
+        "phat_sinh_no": 5100000,
+        "phat_sinh_co": 4800000,
+        "cuoi_ky_co": 4800000
+      },
+      {
+        "ma_ncc": "NCC384",
+        "ten_ncc": "TIỆM SƠN PHƯƠNG QUANG",
+        "tk": "3312",
+        "dau_ky_co": null,
+        "phat_sinh_no": null,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 0
+      },
+      {
+        "ma_ncc": "NCC385",
+        "ten_ncc": "Công Ty TNHH Kĩ Thuật Số Ưu Việt",
+        "tk": "3312",
+        "dau_ky_co": 11670000,
+        "phat_sinh_no": 11670000,
+        "phat_sinh_co": 10320000,
+        "cuoi_ky_co": 10320000
+      },
+      {
+        "ma_ncc": "NCC391",
+        "ten_ncc": "CÔNG TY TNHH MTV Ô TÔ XE MÁY TRƯỜNG THÀNH",
+        "tk": "3312",
+        "dau_ky_co": 272560482.61,
+        "phat_sinh_no": null,
+        "phat_sinh_co": 44625000,
+        "cuoi_ky_co": 317185482.61
+      },
+      {
+        "ma_ncc": "NCC394",
+        "ten_ncc": "CÔNG TY TNHH XNK VINABIKE",
+        "tk": "3312",
+        "dau_ky_co": 0,
+        "phat_sinh_no": null,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 0
+      },
+      {
+        "ma_ncc": "",
+        "ten_ncc": "Lương Đình Tú",
+        "tk": "3312",
+        "dau_ky_co": 12000000,
+        "phat_sinh_no": 12000000,
+        "phat_sinh_co": null,
+        "cuoi_ky_co": 0
+      }
+    ]
+  },
+  "bu_ton_vinfast_2026": {
+    "title": "BÙ TỒN VINFAST 2026 (Sheet bu ton2026)",
+    "total_vins": 845,
+    "calculated_total_bu_ton": 1277615600,
+    "sheet_reported_total": 262974000,
+    "by_site": {
+      "S37903": {
+        "count": 376,
+        "amount": 755072800
+      },
+      "S37901": {
+        "count": 205,
+        "amount": 262974000
+      },
+      "S37902": {
+        "count": 262,
+        "amount": 259568800
+      },
+      "Chưa rõ": {
+        "count": 1,
+        "amount": 0
+      },
+      "Mã ĐLPP ( 6 số)": {
+        "count": 1,
+        "amount": 0
+      }
+    },
+    "by_model": {
+      "Evo Grand Lite +1": {
+        "count": 76,
+        "amount": 208288000
+      },
+      "Viper": {
+        "count": 41,
+        "amount": 180810000
+      },
+      "Feliz 2025": {
+        "count": 157,
+        "amount": 166796000
+      },
+      "EVO": {
+        "count": 113,
+        "amount": 123712400
+      },
+      "Amio": {
+        "count": 51,
+        "amount": 107916000
+      },
+      "Feliz II": {
+        "count": 61,
+        "amount": 106628000
+      },
+      "EVO Lite": {
+        "count": 30,
+        "amount": 74520000
+      },
+      "Amio S": {
+        "count": 33,
+        "amount": 69828000
+      },
+      "EVO GRAND LITE": {
+        "count": 35,
+        "amount": 68172000
+      },
+      "Flazz Max": {
+        "count": 19,
+        "amount": 43525200
+      },
+      "Evo Grand +1": {
+        "count": 138,
+        "amount": 43148000
+      },
+      "ZGOO": {
+        "count": 16,
+        "amount": 37352000
+      },
+      "FLAZZ": {
+        "count": 17,
+        "amount": 37260000
+      },
+      "EVO GRAND": {
+        "count": 53,
+        "amount": 9660000
+      },
+      "Chưa rõ": {
+        "count": 1,
+        "amount": 0
+      },
+      "Số tiền được bù tồn": {
+        "count": 1,
+        "amount": 0
+      },
+      "262974000": {
+        "count": 1,
+        "amount": 0
+      },
+      "259568800": {
+        "count": 1,
+        "amount": 0
+      },
+      "755072800": {
+        "count": 1,
+        "amount": 0
+      }
+    },
+    "by_status": {
+      "ok": {
+        "count": 663,
+        "amount": 918140400
+      },
+      "HC8": {
+        "count": 5,
+        "amount": 9936000
+      },
+      "Chưa rõ": {
+        "count": 5,
+        "amount": 0
+      },
+      "9706": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9960": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9571": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9809": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10268": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9964": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "10007": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9372": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9832": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "10205": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9998": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9589": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9606": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "10033": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9961": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9659": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "10151": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9834": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9413": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9391": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9435": {
+        "count": 1,
+        "amount": 276000
+      },
+      "10154": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9687": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9410": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9603": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9438": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "10276": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9810": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9709": {
+        "count": 1,
+        "amount": 828000
+      },
+      "10157": {
+        "count": 1,
+        "amount": 828000
+      },
+      "10272": {
+        "count": 1,
+        "amount": 0
+      },
+      "10230": {
+        "count": 1,
+        "amount": 2290800
+      },
+      "9662": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9658": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9509": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9812": {
+        "count": 1,
+        "amount": 276000
+      },
+      "10271": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9604": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9816": {
+        "count": 1,
+        "amount": 276000
+      },
+      "10174": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9821": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9379": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9771": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9813": {
+        "count": 1,
+        "amount": 276000
+      },
+      "10201": {
+        "count": 1,
+        "amount": 276000
+      },
+      "9371": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9963": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "10046": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "10273": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9842": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9511": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9841": {
+        "count": 1,
+        "amount": 828000
+      },
+      "10176": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9996": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9770": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9818": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9586": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9373": {
+        "count": 1,
+        "amount": 828000
+      },
+      "10209": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9830": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9605": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9817": {
+        "count": 1,
+        "amount": 828000
+      },
+      "10298": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9707": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9572": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10267": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9825": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10255": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9591": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10464": {
+        "count": 1,
+        "amount": 1094800
+      },
+      "10043": {
+        "count": 1,
+        "amount": 1094800
+      },
+      "9578": {
+        "count": 1,
+        "amount": 1094800
+      },
+      "9407": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9440": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9594": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9408": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9433": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9461": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9702": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9406": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9409": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9597": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9374": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9665": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9424": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9381": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9704": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9930": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9443": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9595": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9815": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9590": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9434": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9396": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9425": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9570": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9213": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9441": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9700": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9179": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9602": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9075": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9463": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9378": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9577": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9444": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9383": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9375": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9380": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9460": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "10042": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9822": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9392": {
+        "count": 1,
+        "amount": 3128000
+      },
+      "9820": {
+        "count": 1,
+        "amount": 1288000
+      },
+      "9903": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9432": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10045": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9431": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9836": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10008": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9902": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10044": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9664": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9429": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9689": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10299": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "10030": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9663": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "8817": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9510": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9405": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9592": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9824": {
+        "count": 1,
+        "amount": 2116000
+      },
+      "9772": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9660": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9368": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9490": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9587": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "8993": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9886": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9710": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9833": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9889": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9811": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9819": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9394": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "10301": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9914": {
+        "count": 1,
+        "amount": 4410000
+      },
+      "9367": {
+        "count": 1,
+        "amount": 4410000
+      },
+      "9569": {
+        "count": 1,
+        "amount": 4410000
+      },
+      "9804": {
+        "count": 1,
+        "amount": 4410000
+      },
+      "8997": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9805": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9588": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9426": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9010": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9430": {
+        "count": 1,
+        "amount": 2208000
+      },
+      "9650": {
+        "count": 1,
+        "amount": 1380000
+      },
+      "9839": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "HC10": {
+        "count": 1,
+        "amount": 2484000
+      },
+      "9593": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9599": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9439": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "10229": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9837": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9835": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9015": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "10303": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "10204": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "10156": {
+        "count": 1,
+        "amount": 1748000
+      },
+      "9442": {
+        "count": 1,
+        "amount": 828000
+      },
+      "9412": {
+        "count": 1,
+        "amount": 276000
+      }
+    }
+  },
+  "doanh_thu_chi_tiet_511": {
+    "title": "CHI TIẾT BÁN HÀNG TK 511 (THÁNG 10/2026)",
+    "total_transactions": 384,
+    "totals_vnd": {
+      "so_tien_xe": 10581624000,
+      "so_tien_dang_ky": 779494000,
+      "tong_tien_xe": 11402518000,
+      "tien_tra_gop": 2028758000,
+      "tien_phu_kien": 172568600.0
+    },
+    "by_status": {
+      "4.Hoàn thành": {
+        "count": 375,
+        "tong_tien_xe": 9961458000
+      },
+      "Chưa rõ": {
+        "count": 6,
+        "tong_tien_xe": 1381160000
+      },
+      "3.Đã xác nhận": {
+        "count": 3,
+        "tong_tien_xe": 59900000
+      }
+    },
+    "by_store": {
+      "Xanh 365 Linh Xuân": {
+        "count": 105,
+        "tien_xe": 2243600000,
+        "tong_tien_xe": 2406500000,
+        "tien_tra_gop": 593034000
+      },
+      "Xanh 365 Dĩ An": {
+        "count": 102,
+        "tien_xe": 2200300000,
+        "tong_tien_xe": 2413550000,
+        "tien_tra_gop": 350865000
+      },
+      "HC6": {
+        "count": 79,
+        "tien_xe": 2396254000,
+        "tong_tien_xe": 2569668000,
+        "tien_tra_gop": 301200000
+      },
+      "Xanh 365 Bình Chiểu": {
+        "count": 61,
+        "tien_xe": 1269100000,
+        "tong_tien_xe": 1372110000,
+        "tien_tra_gop": 363795000
+      },
+      "HC2": {
+        "count": 36,
+        "tien_xe": 1181970000,
+        "tong_tien_xe": 1259530000,
+        "tien_tra_gop": 61990000
+      },
+      "Khác / Không mã chi nhánh": {
+        "count": 1,
+        "tien_xe": 1290400000,
+        "tong_tien_xe": 1381160000,
+        "tien_tra_gop": 357874000
+      }
+    },
+    "by_bank": {
+      "Trả thẳng / Không qua NH": {
+        "count": 297,
+        "tien_tra_gop": 357874000,
+        "tien_xe": 8451344000
+      },
+      "HDSaison": {
+        "count": 65,
+        "tien_tra_gop": 1238699000,
+        "tien_xe": 1563190000
+      },
+      "HomeCredit": {
+        "count": 14,
+        "tien_tra_gop": 274145000,
+        "tien_xe": 358100000
+      },
+      "Payoo": {
+        "count": 4,
+        "tien_tra_gop": 87490000,
+        "tien_xe": 116990000
+      },
+      "Shinhanbank": {
+        "count": 3,
+        "tien_tra_gop": 50050000,
+        "tien_xe": 72000000
+      },
+      "Jaccs": {
+        "count": 1,
+        "tien_tra_gop": 20500000,
+        "tien_xe": 20000000
+      }
+    },
+    "top_staff": [
+      {
+        "staff": "Võ Hữu Hiệp",
+        "count": 52,
+        "tien_xe": 1131000000,
+        "tien_phu_kien": 17455500.0
+      },
+      {
+        "staff": "Nguyễn Phan Nhân",
+        "count": 50,
+        "tien_xe": 1141500000,
+        "tien_phu_kien": 12269500
+      },
+      {
+        "staff": "Chu Minh Thành",
+        "count": 49,
+        "tien_xe": 975600000,
+        "tien_phu_kien": 10537000
+      },
+      {
+        "staff": "Nguyễn Ngọc Tuấn",
+        "count": 43,
+        "tien_xe": 955600000,
+        "tien_phu_kien": 17153000.0
+      },
+      {
+        "staff": "Nguyễn Cát Lợi",
+        "count": 40,
+        "tien_xe": 848800000,
+        "tien_phu_kien": 9065800
+      },
+      {
+        "staff": "Nguyễn Văn Bảy",
+        "count": 39,
+        "tien_xe": 1155464000,
+        "tien_phu_kien": 36693000
+      },
+      {
+        "staff": "Trần Danh Nam",
+        "count": 39,
+        "tien_xe": 1240790000,
+        "tien_phu_kien": 34789000
+      },
+      {
+        "staff": "Ngô Văn Chính",
+        "count": 20,
+        "tien_xe": 612980000,
+        "tien_phu_kien": 1684000
+      },
+      {
+        "staff": "Hà Văn Lộc",
+        "count": 15,
+        "tien_xe": 568990000,
+        "tien_phu_kien": 7778000
+      },
+      {
+        "staff": "Trần Đỗ Thái Trân",
+        "count": 12,
+        "tien_xe": 245900000,
+        "tien_phu_kien": 1007000
+      },
+      {
+        "staff": "Đặng Lê Kim Anh",
+        "count": 5,
+        "tien_xe": 109600000,
+        "tien_phu_kien": 299000
+      },
+      {
+        "staff": "Lê Thế Khánh",
+        "count": 4,
+        "tien_xe": 90800000,
+        "tien_phu_kien": 787500
+      },
+      {
+        "staff": "Nguyễn Thị Thu",
+        "count": 2,
+        "tien_xe": 39500000,
+        "tien_phu_kien": 210000
+      },
+      {
+        "staff": "CTV - Nguyễn Thị Mỹ Châu",
+        "count": 2,
+        "tien_xe": 52000000,
+        "tien_phu_kien": 0
+      },
+      {
+        "staff": "CTV - Nguyễn NGọc Minh Châu",
+        "count": 2,
+        "tien_xe": 48500000,
+        "tien_phu_kien": 673000
+      }
+    ]
+  },
+  "thu_chi_tien_mat": {
+    "thang_09_2026": {
+      "label": "THU - CHI TIỀN MẶT THÁNG 09/2026",
+      "opening_balance": 400597000,
+      "total_thu": 1999044077,
+      "total_chi": 1905414000,
+      "closing_balance": 20009000,
+      "entries_count": 60,
+      "sample_entries": [
+        {
+          "stt": "1",
+          "ngay": "2026-09-01",
+          "thu": null,
+          "chi": null,
+          "ton_cuoi": 400597000,
+          "ghi_chu": "Tồn đầu kỳ"
+        },
+        {
+          "stt": "2",
+          "ngay": "2026-09-03",
+          "thu": 68666000,
+          "chi": null,
+          "ton_cuoi": 469263000,
+          "ghi_chu": "HC6 nộp tiền bán xe từ ngày 31.08 đến 02.09"
+        },
+        {
+          "stt": "3",
+          "ngay": "2026-09-03",
+          "thu": null,
+          "chi": 500000,
+          "ton_cuoi": 468763000,
+          "ghi_chu": "Thanh toán tiền xăng xe Van(hđ:373327)"
+        },
+        {
+          "stt": "4",
+          "ngay": "2026-09-03",
+          "thu": null,
+          "chi": 800000,
+          "ton_cuoi": 467963000,
+          "ghi_chu": "Thanh toán tiền kho bãi tháng 9.2026"
+        },
+        {
+          "stt": "5",
+          "ngay": "2026-09-03",
+          "thu": null,
+          "chi": 900000000,
+          "ton_cuoi": -432037000,
+          "ghi_chu": "Nộp tiền vào tk công ty(vcb)"
+        },
+        {
+          "stt": "6",
+          "ngay": "2026-09-03",
+          "thu": 11580000,
+          "chi": null,
+          "ton_cuoi": -420457000,
+          "ghi_chu": "Xanh LX nộp tiền bán xe từ ngày 31.08 đến 02.09"
+        },
+        {
+          "stt": "7",
+          "ngay": "2026-09-04",
+          "thu": null,
+          "chi": 440000,
+          "ton_cuoi": -420897000,
+          "ghi_chu": "Cước đt thanh toán theo số hđ SGVO19210(từ ngày 01/07 đến 31/07, hđ số 38490)"
+        },
+        {
+          "stt": "8",
+          "ngay": "2026-09-04",
+          "thu": null,
+          "chi": 45000,
+          "ton_cuoi": -420942000,
+          "ghi_chu": "Cước đt thanh toán theo số hđ SGVO06476(từ ngày 01/07 đến 31/08, hđ số 44574)"
+        },
+        {
+          "stt": "9",
+          "ngay": "",
+          "thu": null,
+          "chi": null,
+          "ton_cuoi": -420942000,
+          "ghi_chu": ""
+        },
+        {
+          "stt": "10",
+          "ngay": "2026-09-05",
+          "thu": 18054000,
+          "chi": null,
+          "ton_cuoi": -402888000,
+          "ghi_chu": "HC6 nộp tiền bán xe ngày 03 và ngày 04.09"
+        },
+        {
+          "stt": "11",
+          "ngay": "2026-09-05",
+          "thu": 12314000,
+          "chi": null,
+          "ton_cuoi": -390574000,
+          "ghi_chu": "HC2 nộp tiền bán xe từ ngày 25.08 đến 04.09"
+        },
+        {
+          "stt": "12",
+          "ngay": "2026-09-05",
+          "thu": null,
+          "chi": 3400000,
+          "ton_cuoi": -393974000,
+          "ghi_chu": "Thay bình ắc quy xe tải"
+        },
+        {
+          "stt": "13",
+          "ngay": "2026-09-05",
+          "thu": 23982000,
+          "chi": null,
+          "ton_cuoi": -369992000,
+          "ghi_chu": "Xanh LX nộp tiền ngày 03 và 04.09"
+        },
+        {
+          "stt": "14",
+          "ngay": "2026-09-05",
+          "thu": 22468000,
+          "chi": null,
+          "ton_cuoi": -347524000,
+          "ghi_chu": "Xanh BC nộp tiền bán xe từ ngày 31.08 đến 03.09"
+        },
+        {
+          "stt": "15",
+          "ngay": "2026-09-07",
+          "thu": null,
+          "chi": 900000,
+          "ton_cuoi": -348424000,
+          "ghi_chu": "Đặt 1 thùng cf Trần Quang(21 bịch lớn)"
+        }
+      ]
+    },
+    "thang_02_2026": {
+      "label": "THU - CHI TIỀN MẶT THÁNG 02/2026",
+      "opening_balance": 26416000,
+      "total_thu": 1005446374,
+      "total_chi": 1094742000,
+      "closing_balance": 13507000,
+      "entries_count": 40,
+      "sample_entries": [
+        {
+          "stt": "1",
+          "ngay": "2026-01-01",
+          "thu": null,
+          "chi": null,
+          "ton_cuoi": 26416000,
+          "ghi_chu": ""
+        },
+        {
+          "stt": "2",
+          "ngay": "2026-02-02",
+          "thu": null,
+          "chi": 1052000,
+          "ton_cuoi": 25364000,
+          "ghi_chu": "Thanh toán tiền phí cầu đường, kho bãi…từ ngày 11 đến ngày 29.01.2026"
+        },
+        {
+          "stt": "3",
+          "ngay": "2026-02-02",
+          "thu": 61642000,
+          "chi": null,
+          "ton_cuoi": 87006000,
+          "ghi_chu": "Công ty oto trả nợ bh tháng 1.2026"
+        },
+        {
+          "stt": "4",
+          "ngay": "2026-02-02",
+          "thu": 31153000,
+          "chi": null,
+          "ton_cuoi": 118159000,
+          "ghi_chu": "HC2 nộp tiền ngày 30,31 tháng 01 và ngày 01.02.2026"
+        },
+        {
+          "stt": "5",
+          "ngay": "2026-02-02",
+          "thu": null,
+          "chi": 5000000,
+          "ton_cuoi": 113159000,
+          "ghi_chu": "Nguyễn Thị Trang ứng lương tháng 1.2026"
+        },
+        {
+          "stt": "6",
+          "ngay": "2026-02-02",
+          "thu": null,
+          "chi": 10000000,
+          "ton_cuoi": 103159000,
+          "ghi_chu": "Đóng tiền Vhat"
+        },
+        {
+          "stt": "7",
+          "ngay": "2026-02-03",
+          "thu": 29941000,
+          "chi": null,
+          "ton_cuoi": 133100000,
+          "ghi_chu": "HC2 nộp tiền bán xe ngày 02.02.2026"
+        },
+        {
+          "stt": "8",
+          "ngay": "2026-02-04",
+          "thu": null,
+          "chi": 4875000,
+          "ton_cuoi": 128225000,
+          "ghi_chu": "Thanh toán tiền giấy in(30 gam A5+ 50 gam A4)"
+        },
+        {
+          "stt": "9",
+          "ngay": "2026-02-05",
+          "thu": null,
+          "chi": 5000000,
+          "ton_cuoi": 123225000,
+          "ghi_chu": "Chi làm hs pccc chi nhánh Xanh BC(Ngự nhận)"
+        },
+        {
+          "stt": "10",
+          "ngay": "2026-02-08",
+          "thu": null,
+          "chi": 4065000,
+          "ton_cuoi": 119160000,
+          "ghi_chu": "Thanh toán tiền sửa máy chấm công, máy tính(a Cẩn)"
+        },
+        {
+          "stt": "11",
+          "ngay": "2026-01-09",
+          "thu": null,
+          "chi": 35000000,
+          "ton_cuoi": 84160000,
+          "ghi_chu": "anh Cầu lấy tiền mới"
+        },
+        {
+          "stt": "12",
+          "ngay": "2026-01-09",
+          "thu": null,
+          "chi": 1200000,
+          "ton_cuoi": 82960000,
+          "ghi_chu": "Dầu xe Van(17784)"
+        },
+        {
+          "stt": "13",
+          "ngay": "2026-01-09",
+          "thu": null,
+          "chi": 3475000,
+          "ton_cuoi": 79485000,
+          "ghi_chu": "Mua bổ sung thêm 7 phần quà tết còn thiếu"
+        },
+        {
+          "stt": "14",
+          "ngay": "2026-01-09",
+          "thu": null,
+          "chi": 28500000,
+          "ton_cuoi": 50985000,
+          "ghi_chu": "Chi lương tháng 13.2025"
+        },
+        {
+          "stt": "15",
+          "ngay": "2026-02-10",
+          "thu": null,
+          "chi": 30000000,
+          "ton_cuoi": 20985000,
+          "ghi_chu": "Thu mua lại xe Vision cao cấp xanh("
+        }
+      ]
+    },
+    "thang_10_2025": {
+      "label": "THU - CHI TIỀN MẶT THÁNG 10/2025",
+      "opening_balance": 8234000,
+      "total_thu": 106218000,
+      "total_chi": 70848000,
+      "closing_balance": -9451000,
+      "entries_count": 25,
+      "sample_entries": [
+        {
+          "stt": "1",
+          "ngay": "",
+          "thu": null,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": ""
+        },
+        {
+          "stt": "2",
+          "ngay": "2025-10-03",
+          "thu": 274000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "mua bánh tiếp khách anh Cầu"
+        },
+        {
+          "stt": "3",
+          "ngay": "2025-10-04",
+          "thu": 90000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Thanh toán tiền grab mua 8 hộp gà cơm lam Trần Chung"
+        },
+        {
+          "stt": "4",
+          "ngay": "2025-10-07",
+          "thu": 1070000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Chi trả tiền phí sửa chữa đồng hồ xe Theon S(đã trừ lương nv Nguyễn Hoài Thương)"
+        },
+        {
+          "stt": "5",
+          "ngay": "2025-10-07",
+          "thu": 2585000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Thanh toán tiền cước chuyển phát nhanh tháng 9/2025"
+        },
+        {
+          "stt": "6",
+          "ngay": "2025-10-09",
+          "thu": 2076000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Thanh toán tiền kho bãi, phí cầu đường, xăng dầu… xe tải từ ngày 27/09 đến 04/10"
+        },
+        {
+          "stt": "7",
+          "ngay": "2025-10-10",
+          "thu": 398000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Cước đt từ ngày 1/08 đến ngày 30/08/2025"
+        },
+        {
+          "stt": "8",
+          "ngay": "2025-10-11",
+          "thu": 2228000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Mua hàng siêu thị go"
+        },
+        {
+          "stt": "9",
+          "ngay": "2025-10-15",
+          "thu": null,
+          "chi": 34224000,
+          "ton_cuoi": null,
+          "ghi_chu": "Thu tiền bán hàng Xanh 365 Bình Chiếu từ ngày 10 đến 14/10/2025"
+        },
+        {
+          "stt": "10",
+          "ngay": "2025-10-15",
+          "thu": 30979000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Thanh toán tiền lương tháng 9.2025 cho nv"
+        },
+        {
+          "stt": "11",
+          "ngay": "2025-10-20",
+          "thu": 800000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Thanh toán tiền xăng xe Van(hđ vat ngày 19/10)"
+        },
+        {
+          "stt": "12",
+          "ngay": "2025-10-20",
+          "thu": null,
+          "chi": 1200000,
+          "ton_cuoi": null,
+          "ghi_chu": "Thu tiền quỹ HC4(Thảo nghỉ việc)"
+        },
+        {
+          "stt": "13",
+          "ngay": "2025-10-20",
+          "thu": 1200000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Chi tiền dầu xe tải(hđ ngày 15/10)"
+        },
+        {
+          "stt": "14",
+          "ngay": "2025-10-23",
+          "thu": 51000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Phí nhận thùng hàng 17 tai nghe từ Thanh Sơn"
+        },
+        {
+          "stt": "15",
+          "ngay": "2025-10-24",
+          "thu": 70000,
+          "chi": null,
+          "ton_cuoi": null,
+          "ghi_chu": "Mua 10 miếng keo dính chuột"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "company": "CÔNG TY TNHH Ô TÔ XE MÁY HOÀNG CẦU",
+    "address": "196 Nguyễn Trãi - P. Dĩ An - Tp. HCM",
+    "report_title": "Báo cáo Kết quả Kinh doanh Quản trị Năm 2026 (Lũy kế Tháng 01 - Tháng 09)",
+    "prepared_by": "Lê Thị Huệ",
+    "audited_by": "CCO / Ban Kiểm Soát Điều Hành",
+    "audit_date": "2026-11-11",
+    "saved_memory_date": "2026-12-02",
+    "pptx_report_path": "reports/2026_Q4/BAO_CAO_THAM_DINH_KDKD_HOANG_CAU_2026.pptx",
+    "generator_script": "scripts/generate_ppt_report.py",
+    "currency": "VND"
+  },
+  "units_sold_9m": {
+    "total_company": 5633,
+    "by_store": {
+      "HC8": 4445,
+      "HC9": 412,
+      "HC11": 367,
+      "HC4": 409
+    },
+    "by_segment": {
+      "retail_yamaha_ev_hc4": 1155,
+      "retail_other_brands_non_import": 618,
+      "retail_import": 78,
+      "wholesale_tmhc": 560,
+      "wholesale_other_businesses": 3222
+    }
+  },
+  "store_pnl_9m_vnd": {
+    "HC8": {
+      "revenue": 154080652302,
+      "cogs": 131430660248,
+      "gross_profit": 22601042054,
+      "interest_expense": 1261847009.66,
+      "opex": 11159717872,
+      "other_income": 3901564371,
+      "ebt": 14083070037.34,
+      "cit": 184839757,
+      "eat_reported_in_total_col": 14083070037.34,
+      "eat": 13898230280.34
+    },
+    "HC9": {
+      "revenue": 18588180336,
+      "cogs": 15722969111,
+      "gross_profit": 2827411225,
+      "interest_expense": 656821703.10,
+      "opex": 2466392578,
+      "other_income": 461601287,
+      "ebt": 165798230.90,
+      "cit": 0,
+      "eat": 165798230.90
+    },
+    "HC11": {
+      "revenue": 17953272084,
+      "cogs": 15561381596,
+      "gross_profit": 2280140488,
+      "interest_expense": 383964826.30,
+      "opex": 2324826800,
+      "other_income": 102767438,
+      "ebt": -325883700.30,
+      "cit": 0,
+      "eat": -325883700.30
+    },
+    "HC4": {
+      "revenue": 7078965245,
+      "cogs": 6281190645,
+      "gross_profit": 797774600,
+      "interest_expense": 140266377.94,
+      "opex": 913016980,
+      "other_income": 49827824,
+      "ebt": -205680933.94,
+      "cit": 0,
+      "eat": -205680933.94
+    }
+  },
+  "profit_bright_spots_vnd": {
+    "parts_gross_profit": 3132585563,
+    "service_gross_profit": 1621359053,
+    "installment_commission_total": 1042911422,
+    "installment_commission_by_partner": {
+      "HD_Saison": 441861596,
+      "Home_Credit": 421620196,
+      "Jaccs": 174137038,
+      "FE_Credit": 5292592
+    },
+    "installment_commission_by_store": {
+      "HC8": 485896476,
+      "HC9": 449795683,
+      "HC11": 73810918,
+      "HC4": 45410424
+    }
+  },
+  "critical_anomalies": [
+    {
+      "id": "ANOM-01",
+      "title": "Chi phí tiếp khách bất thường tại HC8",
+      "amount_vnd": 2911024921,
+      "company_total_vnd": 2915524921,
+      "risk": "Khả năng cao là hoa hồng cắt lại cho lái buôn sỉ; nguy cơ bị Thuế xuất toán 100%, truy thu 20% TNDN (~582 triệu VNĐ) và phạt chậm nộp."
+    },
+    {
+      "id": "ANOM-02",
+      "title": "Bẫy tồn kho và lãi vay ngân hàng",
+      "inventory_peak_aug_vnd": 32902800000,
+      "inventory_sep_vnd": 31370000000,
+      "interest_9m_total_vnd": 2442899917,
+      "interest_sep_vnd": 332512786,
+      "risk": "Tồn kho tăng từ 22.67 tỷ (T2) lên đỉnh 32.90 tỷ (T8), lãi vay bào mòn lợi nhuận."
+    },
+    {
+      "id": "ANOM-03",
+      "title": "Chi phí thuê mặt bằng tăng sốc 42.8% từ Tháng 4",
+      "rent_q1_monthly_vnd": 247550000,
+      "rent_from_apr_monthly_vnd": 353500000,
+      "risk": "Đẩy HC11 (thuê 90tr/tháng) và HC4 (thuê 38.5tr/tháng) vào tình trạng lỗ liên tục."
+    },
+    {
+      "id": "ANOM-04",
+      "title": "Bán sỉ nội bộ cho TMHC bị âm lợi nhuận",
+      "vehicle_wholesale_tmhc_aug_vnd": -107995042,
+      "parts_wholesale_tmhc_9m_vnd": -10507402,
+      "risk": "Cần giải trình công thức tính giá vốn, kiểm tra nguy cơ chuyển giá hoặc thất thoát."
+    },
+    {
+      "id": "ANOM-05",
+      "title": "9 phiếu chi tiền mặt khuyến mãi Exciter 155",
+      "amount_vnd": 26000000,
+      "voucher_dates": "2025-09-14 đến 2025-09-30",
+      "risk": "Sai lệch năm chứng từ (2025 trong báo cáo 2026), cần đối chiếu chữ ký tươi, CCCD và cà vẹt xe."
+    },
+    {
+      "id": "ANOM-06",
+      "title": "Lỗi kỹ thuật bảng tính gốc",
+      "details": "Nhiều ô tổng cộng công ty hiển thị #NaN; Tháng 10 chưa chốt số (chỉ có 1 xe tại HC8); đánh số mục X/ bị trùng lặp."
+    }
+  ]
+}
