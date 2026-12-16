@@ -914,6 +914,10 @@
     if (q.includes('showroom') && (q.includes('danh sach') || q.includes('quan ly') || q.includes('dia chi'))) {
       return formatShowrooms(d);
     }
+    if (q.includes('doanh thu') || q.includes('sau thue') || q.includes('loi nhuan') || q.includes('kqkd') || q.includes('10 thang')) {
+      if (kb.tmdv_data) return answerTmdvOffline(query, agent);
+      return formatSalesReport(d);
+    }
     if (q.includes('doanh so') || q.includes('ban hang') || q.includes('chuyen doi') || q.includes('tra gop')) {
       return formatSalesReport(d);
     }
@@ -1027,8 +1031,21 @@
     return JSON.stringify(slices);
   }
 
+  async function callGeminiEndpoint(model, systemText, query, apiKey) {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    return fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        system_instruction: { parts: [{ text: systemText }] },
+        contents: [{ role: 'user', parts: [{ text: query }] }],
+        generationConfig: { temperature: 0.2 }
+      })
+    });
+  }
+
   async function answerWithGemini(query, agent, apiKey) {
-    const model = el.modelSelect.value || 'gemini-2.5-flash';
+    let model = el.modelSelect.value || 'gemini-3.5-flash-lite';
     const contextJson = buildRagContext(query);
     const systemText = [
       agent.system_prompt,
@@ -1041,16 +1058,14 @@
       contextJson
     ].join('\n');
 
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-    const resp = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        system_instruction: { parts: [{ text: systemText }] },
-        contents: [{ role: 'user', parts: [{ text: query }] }],
-        generationConfig: { temperature: 0.2 }
-      })
-    });
+    let resp = await callGeminiEndpoint(model, systemText, query, apiKey);
+    if (resp.status === 404 && model !== 'gemini-3.5-flash-lite') {
+      model = 'gemini-3.5-flash-lite';
+      el.modelSelect.value = model;
+      localStorage.setItem(STORAGE_KEY_MODEL, model);
+      updateModeBadge();
+      resp = await callGeminiEndpoint(model, systemText, query, apiKey);
+    }
 
     if (!resp.ok) {
       const errText = await resp.text();
@@ -1110,7 +1125,11 @@
 
   async function init() {
     const savedKey = localStorage.getItem(STORAGE_KEY_API) || '';
-    const savedModel = localStorage.getItem(STORAGE_KEY_MODEL) || 'gemini-2.5-flash';
+    let savedModel = localStorage.getItem(STORAGE_KEY_MODEL) || 'gemini-3.5-flash-lite';
+    if (savedModel === 'gemini-2.5-flash' || savedModel === 'gemini-2.0-flash' || savedModel === 'gemini-2.5-pro') {
+      savedModel = 'gemini-3.5-flash-lite';
+      localStorage.setItem(STORAGE_KEY_MODEL, savedModel);
+    }
     el.apiKeyInput.value = savedKey;
     el.modelSelect.value = savedModel;
     updateModeBadge();
@@ -1168,7 +1187,7 @@
     }
 
     try {
-      const res = await fetch('./chatbot_kb.json?v=20261216_2');
+      const res = await fetch('./chatbot_kb.json?v=20261216_3');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       kb = await res.json();
       switchCompany('tmdv_xanh365');
