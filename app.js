@@ -2,46 +2,22 @@
   const STORAGE_KEY_API = 'hcx365_gemini_api_key';
   const STORAGE_KEY_MODEL = 'hcx365_gemini_model';
 
-  const QUICK_PROMPTS = {
-    'giam-doc-kinh-doanh': [
-      'Tổng hợp tình hình kinh doanh & đối soát tháng 10/2026',
-      'Kiểm tra các rủi ro lớn nhất hiện tại (tồn kho, pin, lệch số liệu)',
-      'Tóm tắt tồn kho & đơn đặt hàng VinFast (09/11/2026)'
+  const COMPANY_QUICK_PROMPTS = {
+    tmdv_xanh365: [
+      'Tóm tắt KQKD Tháng 10/2026 so với Tháng 9/2026',
+      'Chi tiết KQKD của Xanh 365 Linh Xuân, Dĩ An, Bình Chiểu T10/2026',
+      'Tại sao HC2 và HC6 bị lỗ trong Tháng 10/2026?',
+      'Chi tiết chi phí bán hàng TK 641 & TK 642 T10/2026',
+      'Tình hình công nợ phải thu VinFast & Bù tồn 845 VIN',
+      'Thống kê doanh số chi tiết TK 511 & trả góp ngân hàng T10/2026'
     ],
-    'tp-kinh-doanh-ban-le': [
-      'Báo cáo doanh số từng showroom tháng 10/2026',
-      'Danh sách các showroom và quản lý phụ trách',
-      'Phân tích tỷ lệ chuyển đổi & trả góp tại showroom'
-    ],
-    'tp-kho-van-cung-ung': [
-      'Kiểm tra tồn kho VinFast theo dòng xe (tìm Evo 200)',
-      'Tình trạng sức khỏe pin lưu kho & hàng tồn trên 45 ngày',
-      'Những mẫu xe VinFast nào đang hết hàng (tồn = 0)?'
-    ],
-    'tp-dich-vu-ky-thuat': [
-      'Báo cáo xưởng dịch vụ, chỉ số CSI & tỷ lệ sửa chữa lần đầu',
-      'Phân tích lỗi kỹ thuật xe điện tại trạm bảo hành'
-    ],
-    'tp-marketing-cskh': [
-      'Hiệu quả các kênh quảng cáo (TikTok, Lead, CPL, NPS)',
-      'Tỷ lệ chuyển đổi lái thử (test drive) sang mua xe'
-    ],
-    'tp-du-lieu-website-san-pham': [
-      'Tra cứu bảng giá nhập đại lý & chiết khấu VinFast',
-      'Danh sách sản phẩm đang đồng bộ trên website hoangcau.com'
-    ],
-    'tp-nghien-cuu-thi-truong-chien-luoc': [
-      'Báo cáo nghiên cứu thị trường miền Nam & đối thủ',
-      'So sánh giá thị trường trong survey đối thủ'
-    ],
-    'tham-dinh-kqkd-9t': [
-      'Tổng hợp KQKD 9 tháng 2026 các chi nhánh HC8, HC9, HC11, HC4',
-      'Điểm bất thường (chi phí tiếp khách HC8, lãi vay) cần lưu ý',
-      'Điểm sáng lợi nhuận phụ tùng, dịch vụ & hoa hồng trả góp'
-    ],
-    'doi-chieu-hop-dong-vf': [
-      'So sánh Hợp đồng ĐLPP VinFast 2025 vs 2026',
-      'Các điều khoản phạt, bảo lãnh và cấn trừ công nợ VinFast'
+    oto_hoang_cau: [
+      'Tóm tắt KQKD 9 tháng đầu năm 2026 của Ô Tô Hoàng Cầu',
+      'So sánh hiệu quả 4 chi nhánh HC8, HC9, HC11, HC4 trong 9T/2026',
+      'Tại sao Tháng 09/2026 toàn công ty bị lỗ -251 triệu đồng?',
+      'Bảng phân bổ lãi vay theo tồn kho các chi nhánh T1–T9/2026',
+      'Top các khoản chi phí hoạt động & Hoa hồng trả góp 9T/2026',
+      'Đối chiếu công nợ nội bộ Ô Tô Hoàng Cầu <-> TMHC tháng 10/2026'
     ]
   };
 
@@ -166,15 +142,25 @@
       : 'Chế độ: Tra cứu Nội bộ';
   }
 
-  function getModuleAgents() {
-    if (!kb) return [];
-    if (activeModule === 'oto') return kb.oto_agents || [];
-    return kb.tmdv_agents || [];
-  }
-
   function getActiveAgent() {
-    const list = getModuleAgents();
-    return list.find((a) => a.agent_id === activeAgentId) || list[0];
+    if (activeCompany === 'oto_hoang_cau') {
+      return {
+        agent_id: 'oto_hoang_cau',
+        role_title: 'Trợ lý Dữ liệu — Công ty TNHH Ô Tô Xe Máy Hoàng Cầu',
+        system_prompt:
+          'Bạn là Trợ lý Điều hành AI chuyên trách của Công ty TNHH Ô Tô Xe Máy Hoàng Cầu (196 Nguyễn Trãi - P. Dĩ An - Tp. HCM). Chỉ trả lời dựa trên dữ liệu thực tế trong thư mục QUẢN LÝ CONG TY OTO HOÀNG CẦU.',
+        description:
+          'Tra cứu toàn bộ KQKD 9 tháng 2026 (HC8, HC9, HC11, HC4), phân bổ lãi vay & tồn kho, chi phí hoạt động, hoa hồng trả góp, CTKM Bản lĩnh Exciter, lịch thuê mặt bằng và công nợ nội bộ TMHC.'
+      };
+    }
+    return {
+      agent_id: 'tmdv_xanh365',
+      role_title: 'Trợ lý Dữ liệu — Công ty TNHH MTV TM DV Hoàng Cầu',
+      system_prompt:
+        'Bạn là Trợ lý Điều hành AI chuyên trách của Công ty TNHH MTV TM DV Hoàng Cầu (MSDN: 3700789258, bao gồm chuỗi Xanh 365). Chỉ trả lời dựa trên dữ liệu thực tế trong thư mục QUẢN LÝ CTY TMDV HOÀNG CẦU.',
+      description:
+        'Tra cứu toàn bộ KQKD T9 & T10/2026 (HC2, HC6, Xanh 365 Dĩ An, Bình Chiểu, Linh Xuân, VP), chi phí TK 641/642, công nợ Claim VinFast, bù tồn 845 VIN, bán hàng TK 511, quỹ tiền mặt TK 111 và công nợ NCC TK 331.'
+    };
   }
 
   function fmtBillion(val) {
@@ -244,11 +230,7 @@
 
   function switchModule(mod) {
     activeModule = mod;
-    const list = getModuleAgents();
-    if (list.length > 0) {
-      activeAgentId = list[0].agent_id;
-    }
-    renderAgents();
+    activeAgentId = activeCompany;
     renderHeader();
     renderQuickPrompts();
     renderMessages();
@@ -256,22 +238,8 @@
   }
 
   function renderAgents() {
+    if (!el.agentList) return;
     el.agentList.innerHTML = '';
-    for (const agent of getModuleAgents()) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'agent-btn' + (agent.agent_id === activeAgentId ? ' active' : '');
-      btn.innerHTML = `<span class="agent-name">${escapeHtml(agent.role_title)}</span><span class="agent-id">${escapeHtml(agent.agent_id)}</span>`;
-      btn.addEventListener('click', () => {
-        activeAgentId = agent.agent_id;
-        renderAgents();
-        renderHeader();
-        renderQuickPrompts();
-        renderMessages();
-        closeSidebarMobile();
-      });
-      el.agentList.appendChild(btn);
-    }
   }
 
   function renderHeader() {
@@ -280,14 +248,13 @@
     el.activeAgentTitle.textContent = agent.role_title;
     const modLabel =
       activeModule === 'oto'
-        ? 'QUẢN LÝ Ô TÔ HOÀNG CẦU (Dữ liệu 9T/2026)'
-        : 'QUẢN LÝ CTY TMDV HOÀNG CẦU (Bao gồm Xanh 365 • T9–T10/2026)';
-    el.activeAgentMeta.textContent = `${modLabel} • Mã: ${agent.agent_id}`;
+        ? 'Nguồn: Thư mục QUẢN LÝ CONG TY OTO HOÀNG CẦU (9T/2026)'
+        : 'Nguồn: Thư mục QUẢN LÝ CTY TMDV HOÀNG CẦU (Bao gồm Xanh 365 • T9–T10/2026)';
+    el.activeAgentMeta.textContent = modLabel;
   }
 
   function renderQuickPrompts() {
-    const agent = getActiveAgent();
-    const list = (agent && agent.quick_prompts) || QUICK_PROMPTS[activeAgentId] || QUICK_PROMPTS['giam-doc-kinh-doanh'];
+    const list = COMPANY_QUICK_PROMPTS[activeCompany] || COMPANY_QUICK_PROMPTS.tmdv_xanh365;
     el.quickPrompts.innerHTML = '';
     for (const q of list) {
       const btn = document.createElement('button');
@@ -1073,7 +1040,7 @@
     }
 
     try {
-      const res = await fetch('./chatbot_kb.json?v=20261216_4');
+      const res = await fetch('./chatbot_kb.json?v=20261216_5');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       kb = await res.json();
       switchCompany('tmdv_xanh365');
