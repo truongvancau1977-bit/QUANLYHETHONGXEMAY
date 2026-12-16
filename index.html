@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Trợ lý Điều hành AI — Tập đoàn Hoàng Cầu & Xe Điện Xanh 365</title>
-  <link rel="stylesheet" href="styles.css?v=20261216_3" />
+  <title>Trợ lý Điều hành AI — Hệ thống Công ty Hoàng Cầu</title>
+  <link rel="stylesheet" href="styles.css?v=20261216_4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -20,54 +20,44 @@
         <div class="brand-logo" id="brandLogo">🏢</div>
         <div class="brand-text">
           <h1>Hệ thống Hoàng Cầu</h1>
-          <p>Trợ lý Điều hành Đa Công ty</p>
+          <p>Trợ lý Dữ liệu Độc lập theo Công ty</p>
         </div>
         <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Đóng menu">✕</button>
       </div>
 
-      <!-- 2 MỤC CÔNG TY CHÍNH -->
+      <!-- 2 MỤC CÔNG TY ĐỘC LẬP -->
       <div class="sidebar-section">
-        <div class="section-label">Chọn Công ty / Đơn vị</div>
+        <div class="section-label">Chọn Công ty</div>
         <div id="companySwitcher" class="company-switcher" role="tablist" aria-label="Chọn Công ty">
           <button type="button" class="company-card active" data-company="tmdv_xanh365">
-            <span class="company-icon">⚡</span>
+            <span class="company-icon">🏢</span>
             <span class="company-info">
-              <strong>Cty TMDV Hoàng Cầu</strong>
-              <small>Bao gồm Chuỗi Xanh 365 • T10/2026</small>
+              <strong>QUẢN LÝ CTY TMDV HOÀNG CẦU</strong>
+              <small>MSDN: 3700789258 • Gồm Xanh 365 • T9–T10/2026</small>
             </span>
           </button>
           <button type="button" class="company-card" data-company="oto_hoang_cau">
             <span class="company-icon">🏍️</span>
             <span class="company-info">
-              <strong>Cty Ô Tô Hoàng Cầu</strong>
+              <strong>QUẢN LÝ Ô TÔ HOÀNG CẦU</strong>
               <small>HC8, HC9, HC11, HC4 • KQKD 9T/2026</small>
             </span>
           </button>
         </div>
       </div>
 
-      <!-- Phân hệ con (hiển thị khi chọn Cty TMDV Hoàng Cầu Bao Xanh 365) -->
-      <div class="sidebar-section" id="subModuleSection">
-        <div class="section-label">Phân hệ TMDV &amp; Xanh 365</div>
-        <div id="moduleSwitcher" class="module-switcher-pills" role="tablist" aria-label="Chọn phân hệ">
-          <button type="button" class="module-tab active" data-module="chain">⚡ Chuỗi Xanh 365</button>
-          <button type="button" class="module-tab" data-module="tmdv">📊 KQKD T10/2026</button>
-          <button type="button" class="module-tab" data-module="audit">📑 HĐ VF &amp; Đối chiếu</button>
-        </div>
-      </div>
-
       <div class="sidebar-section">
-        <div class="section-label">Chọn Trợ lý Điều hành</div>
+        <div class="section-label">Chọn Trợ lý Chuyên trách</div>
         <div id="agentList" class="agent-list"></div>
       </div>
 
       <div class="sidebar-section">
-        <div class="section-label">Gợi ý câu hỏi nhanh</div>
+        <div class="section-label">Gợi ý tra cứu nhanh</div>
         <div id="quickPrompts" class="quick-prompts"></div>
       </div>
 
       <div class="sidebar-section settings-box">
-        <div class="section-label">Cấu hình AI (Tùy chọn)</div>
+        <div class="section-label">Cấu hình Gemini AI (Tùy chọn)</div>
         <label class="field-label" for="apiKeyInput">Gemini API Key (lưu tại trình duyệt)</label>
         <div class="key-row">
           <input id="apiKeyInput" type="password" placeholder="AIza... (để trống = chạy Offline)" autocomplete="off" />
@@ -81,7 +71,7 @@
           <option value="gemini-2.5-flash">gemini-2.5-flash (Tài khoản cũ)</option>
         </select>
         <p class="hint-text">
-          Chạy Offline 100% không cần API Key, hoặc nhập Gemini API Key để phân tích sâu theo dữ liệu thật của từng công ty.
+          Chạy Offline 100% không cần API Key, hoặc nhập Gemini API Key để phân tích sâu trên dữ liệu riêng của từng công ty.
         </p>
       </div>
     </aside>
@@ -117,12 +107,12 @@
           <button id="sendBtn" class="btn-primary" type="submit">Gửi</button>
         </form>
         <div class="composer-note">
-          Nguyên tắc Zero-Assumption: Chỉ trích xuất từ số liệu thực tế của Cty TMDV Hoàng Cầu (Bao Xanh 365) &amp; Cty Ô Tô Hoàng Cầu.
+          Nguyên tắc Zero-Assumption: Chỉ trích xuất từ 2 thư mục QUẢN LÝ CTY TMDV HOÀNG CẦU &amp; QUẢN LÝ CONG TY OTO HOÀNG CẦU.
         </div>
       </footer>
     </main>
   </div>
 
-  <script src="app.js?v=20261216_3"></script>
+  <script src="app.js?v=20261216_4"></script>
 </body>
 </html>

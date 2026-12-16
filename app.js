@@ -47,9 +47,8 @@
 
   let kb = null;
   let activeCompany = 'tmdv_xanh365';
-  let lastTmdvSubModule = 'chain';
-  let activeModule = 'chain';
-  let activeAgentId = 'giam-doc-kinh-doanh';
+  let activeModule = 'tmdv';
+  let activeAgentId = 'giam-doc-dieu-hanh';
   const histories = {};
 
   const el = {
@@ -59,8 +58,6 @@
     closeSidebarBtn: document.getElementById('closeSidebarBtn'),
     brandLogo: document.getElementById('brandLogo'),
     companySwitcher: document.getElementById('companySwitcher'),
-    subModuleSection: document.getElementById('subModuleSection'),
-    moduleSwitcher: document.getElementById('moduleSwitcher'),
     kpiStrip: document.getElementById('kpiStrip'),
     agentList: document.getElementById('agentList'),
     quickPrompts: document.getElementById('quickPrompts'),
@@ -171,10 +168,8 @@
 
   function getModuleAgents() {
     if (!kb) return [];
-    if (activeModule === 'tmdv') return kb.tmdv_agents || [];
     if (activeModule === 'oto') return kb.oto_agents || [];
-    if (activeModule === 'audit') return kb.audit_agents || [];
-    return kb.agents || [];
+    return kb.tmdv_agents || [];
   }
 
   function getActiveAgent() {
@@ -238,27 +233,17 @@
         btn.classList.toggle('active', btn.dataset.company === comp);
       });
     }
-    if (el.subModuleSection) {
-      el.subModuleSection.hidden = comp === 'oto_hoang_cau';
+    if (el.userInput) {
+      el.userInput.placeholder =
+        comp === 'oto_hoang_cau'
+          ? 'Hỏi dữ liệu Ô Tô Hoàng Cầu (vd: KQKD 9 tháng, Tháng 09, HC8, HC11, Lãi vay, Chi phí, Công nợ TMHC...)'
+          : 'Hỏi dữ liệu CTY TMDV Hoàng Cầu (vd: KQKD tháng 10, HC2, Xanh Linh Xuân, TK 641, Bù tồn VinFast, TK 511...)';
     }
-    if (comp === 'oto_hoang_cau') {
-      switchModule('oto');
-    } else {
-      switchModule(lastTmdvSubModule || 'chain');
-    }
-    renderKpiStrip();
+    switchModule(comp === 'oto_hoang_cau' ? 'oto' : 'tmdv');
   }
 
   function switchModule(mod) {
     activeModule = mod;
-    if (mod !== 'oto') {
-      lastTmdvSubModule = mod;
-    }
-    if (el.moduleSwitcher) {
-      el.moduleSwitcher.querySelectorAll('.module-tab').forEach((btn) => {
-        btn.classList.toggle('active', btn.dataset.module === mod);
-      });
-    }
     const list = getModuleAgents();
     if (list.length > 0) {
       activeAgentId = list[0].agent_id;
@@ -293,16 +278,11 @@
     const agent = getActiveAgent();
     if (!agent) return;
     el.activeAgentTitle.textContent = agent.role_title;
-    const sla = agent.sla_hours ? Object.entries(agent.sla_hours).map(([k, v]) => `${k}: ${v}h`).join(' · ') : '';
     const modLabel =
       activeModule === 'oto'
-        ? 'Cty TNHH Ô Tô Xe Máy Hoàng Cầu (9T/2026)'
-        : activeModule === 'tmdv'
-          ? 'Cty TMDV Hoàng Cầu • KQKD T10/2026'
-          : activeModule === 'audit'
-            ? 'Cty TMDV Hoàng Cầu • HĐ VF & Đối chiếu'
-            : 'Cty TMDV Hoàng Cầu • Chuỗi Xanh 365';
-    el.activeAgentMeta.textContent = `${modLabel} • Mã: ${agent.agent_id}${sla ? ' | SLA: ' + sla : ''}`;
+        ? 'QUẢN LÝ Ô TÔ HOÀNG CẦU (Dữ liệu 9T/2026)'
+        : 'QUẢN LÝ CTY TMDV HOÀNG CẦU (Bao gồm Xanh 365 • T9–T10/2026)';
+    el.activeAgentMeta.textContent = `${modLabel} • Mã: ${agent.agent_id}`;
   }
 
   function renderQuickPrompts() {
@@ -899,69 +879,14 @@
   }
 
   function answerOffline(query, agent) {
-    if (activeModule === 'tmdv') return answerTmdvOffline(query, agent);
     if (activeModule === 'oto') return answerOtoOffline(query);
-    if (activeModule === 'audit') return answerAuditOffline(query);
-    const q = normalize(query);
-    const d = kb.data;
-
-    if (q.includes('vinfast') && (q.includes('gia') || q.includes('chiet khau') || q.includes('nhap'))) {
-      return formatVinFastPricing(d, q);
-    }
-    if (q.includes('vinfast') || q.includes('evo') || q.includes('feliz') || q.includes('klara') || q.includes('vento') || q.includes('theon') || q.includes('het hang')) {
-      return formatVinFastInventory(d, q);
-    }
-    if (q.includes('showroom') && (q.includes('danh sach') || q.includes('quan ly') || q.includes('dia chi'))) {
-      return formatShowrooms(d);
-    }
-    if (q.includes('doanh thu') || q.includes('sau thue') || q.includes('loi nhuan') || q.includes('kqkd') || q.includes('10 thang')) {
-      if (kb.tmdv_data) return answerTmdvOffline(query, agent);
-      return formatSalesReport(d);
-    }
-    if (q.includes('doanh so') || q.includes('ban hang') || q.includes('chuyen doi') || q.includes('tra gop')) {
-      return formatSalesReport(d);
-    }
-    if (q.includes('pin') || q.includes('45 ngay') || q.includes('kiem ke') || q.includes('ton kho')) {
-      return formatInventoryGeneral(d);
-    }
-    if (q.includes('dich vu') || q.includes('bao hanh') || q.includes('csi') || q.includes('xuong') || q.includes('sua chua') || q.includes('loi')) {
-      return formatServiceReport(d);
-    }
-    if (q.includes('marketing') || q.includes('tiktok') || q.includes('lead') || q.includes('cpl') || q.includes('nps') || q.includes('lai thu')) {
-      return formatMarketingReport(d);
-    }
-    if (q.includes('website') || q.includes('hoangcau.com')) {
-      return formatWebsiteProducts(d);
-    }
-    if (q.includes('thi truong') || q.includes('mien nam') || q.includes('doi thu') || q.includes('survey')) {
-      return formatMarketResearch(d);
-    }
-    if (q.includes('tong hop') || q.includes('rui ro') || q.includes('doi soat') || q.includes('tinh hinh')) {
-      return [
-        formatSalesReport(d),
-        '\n---\n',
-        formatInventoryGeneral(d)
-      ].join('\n');
-    }
-
-    return [
-      `Tôi là **${agent.role_title}** (\`${agent.agent_id}\`) đang chạy ở **Chế độ Tra cứu Nội bộ (Offline)**.`,
-      '',
-      'Hiện câu hỏi của bạn chưa khớp từ khóa tra cứu trực tiếp. Bạn có thể hỏi về:',
-      '- **Doanh số & Showroom:** "Báo cáo doanh số tháng 10/2026", "Danh sách showroom"',
-      '- **Tồn kho & Pin:** "Tình trạng pin lưu kho", "Tồn kho VinFast Evo 200", "Xe VinFast hết hàng"',
-      '- **Giá VinFast:** "Tra cứu bảng giá nhập đại lý & chiết khấu VinFast"',
-      '- **Dịch vụ & Marketing:** "Chỉ số CSI xưởng dịch vụ", "Hiệu quả kênh TikTok & Lead"',
-      '- **Thị trường & Website:** "Nghiên cứu thị trường miền Nam", "Sản phẩm website hoangcau.com"',
-      '',
-      '*Hoặc nhập **Gemini API Key** ở thanh bên trái để trò chuyện tự do với AI trên toàn bộ dữ liệu hệ thống.*'
-    ].join('\n');
+    return answerTmdvOffline(query, agent);
   }
 
   // =========================================================================
   // GEMINI AI MODE (GROUNDED WITH LOCAL KB)
   // =========================================================================
-  function buildRagContext(query) {
+  function buildRagContext() {
     if (activeModule === 'oto') {
       const od = kb.oto_data || {};
       return JSON.stringify({
@@ -978,57 +903,18 @@
         cong_no_noi_bo_tmhc: od.cong_no_noi_bo_tmhc
       });
     }
-    if (activeModule === 'tmdv') {
-      return JSON.stringify({
-        company: kb.tmdv_meta?.company,
-        msdn: kb.tmdv_meta?.msdn,
-        kqkd_9_key: kb.tmdv_data?.kqkd_thang_9_2026?.key_metrics,
-        kqkd_10_key: kb.tmdv_data?.kqkd_thang_10_2026?.key_metrics,
-        tk641: kb.tmdv_data?.chi_phi_ban_hang_tk641,
-        tk642: kb.tmdv_data?.chi_phi_quan_ly_tk642,
-        vf_claims: kb.tmdv_data?.cong_no_phai_thu_vf?.summary,
-        bu_ton_2026: kb.tmdv_data?.bu_ton_vinfast_2026,
-        tk511: kb.tmdv_data?.doanh_thu_chi_tiet_511
-      });
-    }
-    if (activeModule === 'audit') {
-      return JSON.stringify({
-        financial_audit_2026_9m: kb.data.financial_audit_2026_9m,
-        vinfast_dealer_contracts_master: kb.data.vinfast_dealer_contracts_master
-      });
-    }
-    const q = normalize(query);
-    const d = kb.data;
-    const slices = {
-      showrooms: d.showrooms,
-      sales_summary: d.sales_records,
-      inventory_summary: d.inventory_records,
-      service_maintenance: d.service_maintenance,
-      marketing_crm: d.marketing_crm
-    };
-
-    if (q.includes('vinfast') || q.includes('evo') || q.includes('feliz') || q.includes('klara') || q.includes('gia') || q.includes('ton')) {
-      slices.vinfast_pricing_summary = {
-        summary_metrics: d.vinfast_pricing_master?.summary_metrics,
-        models: (Array.isArray(d.vinfast_pricing_master?.models) ? d.vinfast_pricing_master.models : Object.values(d.vinfast_pricing_master?.models || {})).slice(0, 30)
-      };
-      slices.vinfast_inventory_summary = {
-        snapshot_date: d.vinfast_inventory_20261109?.snapshot_date,
-        total_stock_units: d.vinfast_inventory_20261109?.total_stock_units,
-        in_stock_skus: d.vinfast_inventory_20261109?.in_stock_skus,
-        out_of_stock_skus: d.vinfast_inventory_20261109?.out_of_stock_skus,
-        top_records: (d.vinfast_inventory_20261109?.all_records || []).slice(0, 40)
-      };
-    }
-    if (q.includes('website') || q.includes('san pham')) {
-      slices.website_products = d.website_products;
-    }
-    if (q.includes('thi truong') || q.includes('mien nam') || q.includes('doi thu')) {
-      slices.market_research = d.market_research_southern_intelligence;
-      slices.market_survey = d.market_intelligence_survey;
-    }
-
-    return JSON.stringify(slices);
+    return JSON.stringify({
+      company: kb.tmdv_meta?.company,
+      msdn: kb.tmdv_meta?.msdn,
+      address: kb.tmdv_meta?.address,
+      kqkd_9_key: kb.tmdv_data?.kqkd_thang_9_2026?.key_metrics,
+      kqkd_10_key: kb.tmdv_data?.kqkd_thang_10_2026?.key_metrics,
+      tk641: kb.tmdv_data?.chi_phi_ban_hang_tk641,
+      tk642: kb.tmdv_data?.chi_phi_quan_ly_tk642,
+      vf_claims: kb.tmdv_data?.cong_no_phai_thu_vf?.summary,
+      bu_ton_2026: kb.tmdv_data?.bu_ton_vinfast_2026,
+      tk511: kb.tmdv_data?.doanh_thu_chi_tiet_511
+    });
   }
 
   async function callGeminiEndpoint(model, systemText, query, apiKey) {
@@ -1187,7 +1073,7 @@
     }
 
     try {
-      const res = await fetch('./chatbot_kb.json?v=20261216_3');
+      const res = await fetch('./chatbot_kb.json?v=20261216_4');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       kb = await res.json();
       switchCompany('tmdv_xanh365');
